@@ -31,3 +31,14 @@ If there is no workable u-boot in the internal storage (eMMC), in this case the 
 2. Install the SD card to the board.
 3. Connect the board with a PC via USB and then power on the board.
 4. Then, the board will boot into the UMS mode automatically. (You may need to enable the MASKROM jumper to force the device to boot from SD, jump out the eMMC.)
+
+#### Without UMS mode
+Recovery from SD’s image system & without the PC mode 
+
+1. Plug the Jumper on the Maskrom mode.
+(force to boot from SD, jump out the eMMC)
+2. Flash the Image (any can bootable) to SD card.
+3. Plug the SD card to the board.
+4. Booting the board.
+It would booting to the RootFS.
+Then dd or other ways to flash new image file to eMMC(mmcblk1).
