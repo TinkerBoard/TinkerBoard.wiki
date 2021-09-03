@@ -40,5 +40,5 @@ Recovery from SD’s image system & without the PC mode
 2. Flash the Image (any can bootable) to SD card.
 3. Plug the SD card to the board.
 4. Booting the board.
-It would booting to the RootFS.
-Then dd or other ways to flash new image file to eMMC(mmcblk1).
+It would boot up to the RootFS.
+5. use either command dd or methods to flash new image file to eMMC(mmcblk1).
