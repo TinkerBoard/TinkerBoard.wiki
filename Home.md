@@ -12,7 +12,12 @@ You can use the software such as balenaEthcher to flash the images into the SD c
 Alternatively, you can also use the command dd. Run the following command, replacing /dev/sdx with your drive, e.g. /dev/sdc. (Do not append a partition number, so do not use something like /dev/sdc1. You can use the command lsblk to find out the target. Make sure that it is not mounted.)
 
     dd bs=4M if=/path/to/image of=/dev/sdx status=progress && sync
+### Establish a build environment
+Please refer to [Install Docker Engine](https://docs.docker.com/engine/install/) to install Docker engine.
 
+Please refer to [Installing Repo](https://source.android.com/setup/develop#installing-repo) to install Repo. 
+
+Please refer to [Downloading the Source](https://source.android.com/setup/build/downloading) to understand how to download the Android source.
 ## Boot modes
 ### UMS mode
 The USB mass storage class is a USB function which can be used to export and share the storage. When the board is booted into the UMS mode, it shares the internal storage (eMMC) to the connected PC just like a hard drive connected to the PC. Then, the users can use the software such as balenaEtcher to flash the image into the internal storage (eMMC).
