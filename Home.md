@@ -80,7 +80,7 @@ or
 To download the Android source tree to your working directory from the repositories as specified in the default manifest, run:
 
     repo sync
-#### Build Android
+### Build Android
 Go to to the directory where you have downloaded the Android source and execute the script as the following. This will take a while to install the necessary packages on the host, build the Docker image, and start the container:
 
     ./docker_builder/docker-builder-run.sh
