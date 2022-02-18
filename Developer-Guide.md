@@ -58,3 +58,7 @@ Applications can be automatically started in a couple of ways:
     For example: Add LXTerminal app on startup, enter “@lxterminal” in the end of the line.
 
     ![image](https://user-images.githubusercontent.com/5523365/154648336-7edf36e4-42db-44af-8a22-464fc4e67ea3.png)
+
+Reference:
+
+https://wiki.archlinux.org/title/LXDE#Autostart
