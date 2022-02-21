@@ -449,6 +449,12 @@
 </table>
 
 ## Sample code for controlling GPIO
+For GPIO API, please refer to the documentation on the Tinker Board website: https://tinker-board.asus.com/doc_tbs.html#gpio
+
+WiringPi C: https://github.com/TinkerBoard/gpio_lib_c
+
+WiringPi Python: https://github.com/TinkerBoard/gpio_lib_python
+
 ## Power management tool
 
 ### Debian only
