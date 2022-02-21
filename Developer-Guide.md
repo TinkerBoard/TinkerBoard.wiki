@@ -344,15 +344,526 @@ This instruction is applicable for Tinker Board, Tinker Board S Tinker Board R2.
 
 3.	Push bootanimation.zip to Tinker Board 2/S
 
-      `$ adb root`
+      ```
+      $ adb root
+      $ adb remount 
+      $ adb push bootanimation.zip product/media/bootanimation.zip 
+      $ adb reboot
 
-      `$ adb remount`
- 
-      `$ adb push bootanimation.zip product/media/bootanimation.zip`
- 
-      `$ adb reboot`
-
+      ```
 4.	After reboot, you can get your own Android boot animation.
+
+
+## How to configure GPIO as an individual function and the function work? 
+**Tinker Board 2S**: 
+   * The IO mapping can be found at: https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2s
+
+
+  * Class
+	  
+| class | constructor | class | constructor |
+| --- | --- | --- | --- |
+| Gpio | Gpio(int pin_index) | Pwm | Pwm (int pin_index) |
+| I2c | I2c (int i2c_index) | Uart | Uart(int uart_index) | 
+| Spi | Spi (int spi_index)	| --- | --- | 
+
+
+  * Index Class
+	  
+| Tinker Board | Field | Index Value |
+|--- | --- | --- |
+| Tinker Board | TINKERBOARD_PIN3	 | 3 |
+| Tinker Board | TINKERBOARD_PIN3	 | 5 |
+| Tinker Board | TINKERBOARD_PIN3	 | 7 |
+| Tinker Board | TINKERBOARD_PIN3	 | 8 |
+| Tinker Board | TINKERBOARD_PIN3	 | 10 |
+| Tinker Board | TINKERBOARD_PIN3	 | 11 |
+| Tinker Board | TINKERBOARD_PIN3	 | 12 |
+| Tinker Board | TINKERBOARD_PIN3	 | 13 |
+| Tinker Board | TINKERBOARD_PIN3	 | 15 |
+| Tinker Board | TINKERBOARD_PIN3	 | 16 |
+| Tinker Board | TINKERBOARD_PIN3	 | 18 |
+| Tinker Board | TINKERBOARD_PIN3	 | 19 |
+| Tinker Board | TINKERBOARD_PIN3	 | 21 |
+| Tinker Board | TINKERBOARD_PIN3	 | 22 |
+| Tinker Board | TINKERBOARD_PIN3	 | 23 |
+| Tinker Board | TINKERBOARD_PIN3	 | 24 |
+| Tinker Board | TINKERBOARD_PIN3	 | 26 |
+| Tinker Board | TINKERBOARD_PIN3	 | 27 |
+| Tinker Board | TINKERBOARD_PIN3	 | 28 |
+| Tinker Board | TINKERBOARD_PIN3	 | 29 |
+| Tinker Board | TINKERBOARD_PIN3	 | 31 |
+| Tinker Board | TINKERBOARD_PIN3	 | 32 |
+| Tinker Board | TINKERBOARD_PIN3	 | 33 |
+| Tinker Board | TINKERBOARD_PIN3	 | 35 |
+| Tinker Board | TINKERBOARD_PIN3	 | 36 |
+| Tinker Board | TINKERBOARD_PIN3	 | 37 |
+| Tinker Board | TINKERBOARD_PIN3	 | 38 |
+| Tinker Board | TINKERBOARD_PIN3	 | 40 |
+
+* I2c
+
+| TinkerBoard2I2C |	Field |	Index Value | The Uart Interface |
+|--- | --- | --- | --- |
+| TinkerBoard2I2C | TINKERBOARD_2_I2C6 | 0 | I2c6 |
+| TinkerBoard2I2C | TINKERBOARD_2_I2C7 | 1 | I2c7 |
+
+* Spi
+
+| TinkerBoard2UART | Field | Index Value | The Uart Interface |
+|--- | --- | --- | --- |
+| TinkerBoard2UART | TINKERBOARD_2_SPI1 | 0 | Spi1 |
+| TinkerBoard2UART | TINKERBOARD_2_SPI5 | 1	| Spi5 |
+ 
+* Uart
+
+| TinkerBoard2UART | Field | Index Value | The Uart Interface |
+|--- | --- | --- | --- |
+| TinkerBoard2UART | TINKERBOARD_2_UART0 | 0 | uart0 |
+| TinkerBoard2UART | TINKERBOARD_2_UART4 | 1 | uart4 |
+
+* Reference the Mraa API link: http://iotdk.intel.com/docs/master/mraa/python/index.html
+
+TinkerBoard2S_Mraa_lib_for_Debian.zip: https://github.com/TinkerBoard/TinkerBoard/files/8109654/TinkerBoard2S_Mraa_lib_for_Debian.zip
+
+
+ **How to test the 40 pin functions**
+
+   Gpio
+           -> mraa-gpio tools
+
+
+```
+Check mraa-gpio tools functions
+root@linaro-alip:/# mraa-gpio --help
+Invalid command, options are:
+list              List pins
+set pin level     Set pin to level (0/1)
+setraw pin level  Set pin to level (0/1) via mmap (if available)
+get pin           Get pin level
+getraw pin        Get pin level via mmap (if available)
+monitor pin       Monitor pin level changes
+version           Get mraa version and board name
+
+```
+
+
+```
+List 40 GPIO functions
+root@linaro-alip:/# mraa-gpio list
+01         3V3: 
+02          5V: 
+03        SDA6: GPIO I2C  
+04          5V: 
+05        SCL6: GPIO I2C  
+06         GND: 
+07   TEST_CLK2: GPIO 
+08        TXD0: GPIO UART 
+09         GND: 
+10        RXD0: GPIO UART 
+11       RTSN0: GPIO UART 
+12   I2S0_SCLK: GPIO 
+13      SPI5TX: GPIO SPI  
+14         GND: 
+15      SPI5RX: GPIO SPI  
+16     SPI5CLK: GPIO SPI  
+17         3V3: 
+18     SPI5CS0: GPIO SPI  
+19 SPI1TX,TXD4: GPIO SPI  UART 
+20         GND: 
+21 SPI1RX,RXD4: GPIO SPI  UART 
+22   I2S0_SDO3: GPIO 
+23     SPI1CLK: GPIO SPI  
+24     SPI1CS0: GPIO SPI  
+25         GND: 
+26       PWM3A: GPIO PWM  
+27        SDA7: GPIO I2C  
+28        SCL7: GPIO I2C  
+29   I2S0_SDO1: GPIO 
+30         GND: 
+31   I2S0_SDO2: GPIO 
+32        PWM0: GPIO PWM  
+33        PWM1: GPIO PWM  
+34         GND: 
+35     I2S0_FS: GPIO 
+36       CTSN0: GPIO UART 
+37     SPDIFTX: GPIO 
+38   I2S0_SDI0: GPIO 
+39         GND: 
+40   I2S0_SDO0: GPIO 
+
+
+```
+
+
+```
+
+Set the GPIO PIN3
+root@linaro-alip:/# sudo mraa-gpio set 3 1    //PIN3 pull high
+root@linaro-alip:/# sudo mraa-gpio set 3 0    //PIN3 pull low
+
+```
+
+
+           -> Python3 API
+
+```
+
+root@linaro-alip:/# python3 gpio.py
+
+gpio.py:
+=============================================================================
+# Example Usage: Toggles GPIO 3 and 5 continuously in an alternative pattern
+
+import mraa
+import time
+
+# initialise gpio 3
+gpio_1 = mraa.Gpio(mraa.TINKERBOARD_PIN3)
+
+# initialise gpio 5
+gpio_2 = mraa.Gpio(mraa.TINKERBOARD_PIN5)
+
+# set gpio 3 to output
+gpio_1.dir(mraa.DIR_OUT)
+
+# set gpio 5 to output
+gpio_2.dir(mraa.DIR_OUT)
+
+# toggle both gpio's
+while True:
+    gpio_1.write(1)
+    gpio_2.write(0)
+
+    time.sleep(1)
+
+    gpio_1.write(0)
+    gpio_2.write(1)
+
+    time.sleep(1)
+=============================================================================
+
+```
+
+
+-> I2c 
+            -> Firstly, modify the /boot/config.txt file as following and then reboot to enable I2C6 and I2C7.
+
+
+```
+
+##### Hardware Interface Config #####
+
+## Note: uart4 and spi1 are the same pins. Set the latter one while both on. ##
+
+intf:fiq_debugger=on
+#intf:uart0=off
+#intf:uart4=off
+intf:i2c6=on
+intf:i2c7=on
+#intf:i2s0=off
+#intf:spdif=off
+#intf:spi1=off
+#intf:spi5=off
+#intf:pwm0=off
+#intf:pwm1=off
+#intf:pwm3a=off
+#intf:test_clkout2=off
+
+```
+
+
+           -> mraa-i2c tools
+
+```
+
+Check mraa-i2c tools functions
+root@linaro-alip:/# mraa-i2c --help
+Invalid command, options are:
+version                   Get mraa version and board name
+list                      List available busses
+detect bus                List detected devices on specified bus
+get bus device reg        Get value from specified device register
+set bus device reg value  Set specified device register to value
+
+```
+
+
+```
+
+Test by DS3231 RTC device for i2c6
+root@linaro-alip:/# sudo mraa-i2c detect 0
+00: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+50: -- -- -- -- -- -- -- 57 -- -- -- -- -- -- -- --
+60: -- -- -- -- -- -- -- -- 68 -- -- -- -- -- -- --
+70: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+root@linaro-alip:/# sudo mraa-i2c set 0 0x68 0x7 0x3B
+Device 68, Register = 07, Value = 3B
+root@linaro-alip:/# sudo mraa-i2c get 0 0x68 0x7
+Register 0X7 = 0X3B
+
+```
+
+
+      -> Pwm
+
+            -> Firstly, modify the /boot/config.txt file as following and then reboot to enable PWM0, PWM1 and PWM3a.
+
+
+```
+
+##### Hardware Interface Config #####
+
+## Note: uart4 and spi1 are the same pins. Set the latter one while both on. ##
+
+intf:fiq_debugger=on
+#intf:uart0=off
+#intf:uart4=off
+#intf:i2c6=off
+#intf:i2c7=off
+#intf:i2s0=off
+#intf:spdif=off
+#intf:spi1=off
+#intf:spi5=off
+intf:pwm0=on
+intf:pwm1=on
+intf:pwm3a=on
+#intf:test_clkout2=off
+
+```
+
+
+           -> Python3 API
+
+
+```
+
+root@linaro-alip:/# python3 pwm.py
+
+pwm.py:
+=============================================================================
+# Example Usage: Generates PWM0 at a step rate of 0.01 continuously.
+
+import mraa
+import time
+
+# initialise PWM
+x = mraa.Pwm(mraa.TINKERBOARD_PIN32)
+
+# set PWM period
+x.period_us(700)
+
+# enable PWM
+x.enable(True)
+
+value= 0.0
+
+while True:
+    # write PWM value
+    x.write(value)
+
+    time.sleep(0.05)
+
+    value = value + 0.01
+    if value >= 1:
+        value = 0.0
+=============================================================================
+
+```
+
+
+-> Spi
+
+            -> Firstly, modify the /boot/config.txt file as following and then reboot to enable SPI1 and SPI5.
+
+```
+
+##### Hardware Interface Config #####
+
+## Note: uart4 and spi1 are the same pins. Set the latter one while both on. ##
+
+intf:fiq_debugger=on
+#intf:uart0=off
+#intf:uart4=off
+#intf:i2c6=off
+#intf:i2c7=off
+#intf:i2s0=off
+#intf:spdif=off
+intf:spi1=on
+intf:spi5=on
+#intf:pwm0=off
+#intf:pwm1=off
+#intf:pwm3a=off
+#intf:test_clkout2=off
+
+```
+
+
+           -> Python3 API
+
+
+```
+
+root@linaro-alip:/# python3 spi_loopback.py
+
+spi_loopback.py:
+=============================================================================
+# Example Usage: Loopbacks data between SPI1 MISO and MOSI 100 times
+
+import mraa as m
+import random as rand
+
+# intialise SPI
+dev = m.Spi(m.TINKERBOARD_2_SPI1)
+
+for x in range(0,100):
+    txbuf = bytearray(4)
+    for y in range(0,4):
+        txbuf[y] = rand.randrange(0, 256)
+
+    print("txbuf=",txbuf)
+
+    # send and receive data through SPI
+    rxbuf = dev.write(txbuf)
+    print("rxbuf=",rxbuf)
+    if rxbuf != txbuf:
+        print("Data mismatch!")
+        exit(1)
+============================================================================
+
+```
+
+
+ -> Uart
+
+            -> Firstly, modify the /boot/config.txt file as following and then reboot to enable UART0 and UART4.
+
+```
+
+##### Hardware Interface Config #####
+
+## Note: uart4 and spi1 are the same pins. Set the latter one while both on. ##
+
+intf:fiq_debugger=on
+intf:uart0=on
+intf:uart4=on
+#intf:i2c6=off
+#intf:i2c7=off
+#intf:i2s0=off
+#intf:spdif=off
+#intf:spi1=off
+#intf:spi5=off
+#intf:pwm0=off
+#intf:pwm1=off
+#intf:pwm3a=off
+#intf:test_clkout2=off
+
+```
+
+           -> mraa-uart tools
+
+
+```
+
+Check mraa-gpio tool functions
+root@linaro-alip:/# mraa-uart --help
+Usage: mraa-uart { list | dev device } [ baud bps ] [ databits d ] [ parity p ] [ stopbits s ] [ ctsrts mode ] [ send string ] [ recv timeout ] [ show ]
+
+Simple tool to test UART functionality. Needs either list or dev arguments, the others are optional
+   list     : lists uarts on the system (non intrusive)
+   dev      : select uart device, can be by name, by device name or by index (as listed in list)
+   baud     : set the baudrate to given parameter, in bits per second
+   parity   : set parity mode to given parameter - can be E, O, or N
+   stopbits : set the number of stopbits - can be 1 or 2
+   ctsrts   : set CTS/RTS flow control to either on or off
+   send     : transmits a string
+   recv     : reads data on uart for timeout seconds, and displays the result on stdout
+   show     : show settings of selected uart
+
+```
+
+
+```
+
+List UART device infromation by mraa-uart
+root@linaro-alip:/# mraa-uart --help
+0. /dev/ttyS0   <undefined>       115200 8N1 (none) (none) 
+1. /dev/ttyS4   <undefined>         9600 8N1 (none) XONXOFF
+
+```
+
+Test UART0 TX and RX with UART cable and putty app.
+// Wait 10 seconds to listen the "HELLO" String from the Host putty.
+root@linaro-alip:/# mraa-uart dev 0 baud 115200 recv 10
+H
+E
+L
+L
+O
+
+// The Host putty console will print "HELLO_SEND" messages.
+root@linaro-alip:/# mraa-uart dev 0 baud 115200 send HELLO_SEND
+
+```
+
+![MRAA_UART_PUTTY](https://user-images.githubusercontent.com/89904531/154967679-3ffe2a70-ccc0-4305-bd97-475f993c4d56.png)
+
+
+
+           -> Python3 API
+
+
+```
+
+Test UART0 interface by python3 mraa API.
+root@linaro-alip:/# python3 uart_send_write.py
+
+uart_send_write.py:
+=============================================================================
+# Example Usage: Sends some info messages in the form of bytearray and strings
+#                along with `X` flag and prints the response from other end.
+#                This example requires uart_receiver.py to be running on the
+#                other end.
+
+import mraa
+import sys
+
+sys.stdout.write("Initializing UART...")
+u = mraa.Uart(mraa.TINKERBOARD_2_UART0)
+print("...done")
+
+print("Setting UART parameters: baudrate 115200, 8N1, no flow control")
+u.setBaudRate(115200)
+u.setMode(8, mraa.UART_PARITY_NONE, 1)
+#u.setFlowcontrol(False, False)
+
+msg_b = bytearray("Hello, mraa byte array!", "ascii")
+print("Sending message as a byte array: '{0}'".format(msg_b))
+u.write(msg_b)
+# Make sure the message gets out to the line.
+# It's generally unnecessary (and performance-degrading) to do this explicitly,
+# UART driver normally takes care of that, but it may be useful with specific
+# half-duplex endpoints, like Dynamixel servos.
+u.flush()
+
+print("...sent, awaiting response...")
+while True:
+    if u.dataAvailable():
+        # We are doing 1-byte reads here
+        data_byte = u.readStr(1)
+        print(data_byte)
+
+        # Just a two-way half-duplex communication example, "X" is a flag
+        if data_byte == "X":
+            u.writeStr("Yes, master!")
+=============================================================================
+
+```
+
 
 
 ## How to control the reserved LED? 
