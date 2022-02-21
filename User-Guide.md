@@ -499,7 +499,25 @@ WiringPi Python: https://github.com/TinkerBoard/gpio_lib_python
 
 4. Press "Ctrl" + "C" to exit Tinker Power Management anytime. 
 
-## swapfile
+## Swapfile
+Follow along the steps to use eMMC as swap: 
+1.   ```sudo mkdir /media/linaro/emmc ```
+2.  add command line below in  ```sudo vi /etc/fstab```
+         ```/dev/mmcblk1p1  /media/linaro/emmc           ext4        defaults      1      1 ```
+3.   ```sudo mount -a ```
+4.   ```df  ```
+
+5.  ``` sudo vi /etc/dphys-swapfile  ``` to adjust the size and location of the swap
+         ```CONF_SWAPFILE=/media/linaro/emmc/swap ```
+        ``` CONF_SWAPSIZE=1000 ``` (Unit = MB, so it'd be 1G) 
+6.   ```sudo service dphys-swapfile restart ```
+7.   ```sudo swapon ```
+     and the result prints
+      ```linaro@tinkerboard:/media/linaro/emmc$ sudo swapon
+     NAME                    TYPE  SIZE USED PRIO
+     /var/swap               file  100M   0B   -1
+     /media/linaro/emmc/swap file 1000M   0B   -2 ```
+     Success
 ## OpenCV how to install
 
 ### Debian
