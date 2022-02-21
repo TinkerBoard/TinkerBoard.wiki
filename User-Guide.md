@@ -75,23 +75,23 @@
 
     b. Take CPU as example:
 
-    When CPU Governor = manual, options for CPU frequency adjustment will be highlighted.
+        When CPU Governor = manual, options for CPU frequency adjustment will be highlighted.
 
-    There are 4 options: "min.freq for A53", "max.freq for A53", "min.freq for A72", and "max.freq for A72".
+        There are 4 options: "min.freq for A53", "max.freq for A53", "min.freq for A72", and "max.freq for A72".
 
-    Use the arrow keys to select. Option selected is shown in bold.
+        Use the arrow keys to select. Option selected is shown in bold.
 
-    Press the space bar to confirm and open the selected CPU frequency menu.
+        Press the space bar to confirm and open the selected CPU frequency menu.
 
-    Follow step 2. to adjust CPU or GPU Governor.
+        Follow step 2. to adjust CPU or GPU Governor.
 
     c. Once the frequency menu is shown
 
-    Use the left or right arrow key to select. Option selected is shown in bold.
+        Use the left or right arrow key to select. Option selected is shown in bold.
 
-    Press the space bar to confirm, or press 'Q' to cancel. 
+        Press the space bar to confirm, or press 'Q' to cancel. 
 
-    # Frequency menu needs to be confirmed or closed before adjusting CPU or GPU Governor again.
+    Frequency menu needs to be confirmed or closed before adjusting CPU or GPU Governor again.
 
 4. Press "Ctrl" + "C" to exit Tinker Power Management anytime. 
 
