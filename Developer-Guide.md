@@ -314,6 +314,7 @@ GPU(T76X) Governor setting: `/sys/class/devfreq/ffa30000.gpu/governor`
 Note: Check available parameter for GPU(T76X) in `/sys/class/devfreq/ffa30000.gpu` before setting.
 
 ## Changing the Android Boot Animation
+This instruction is applicable for Tinker Board, Tinker Board S Tinker Board R2.0, Tinker Board 2S with Android 11 OS
 1.	Requirements
 
       a. Type-C USB cable
