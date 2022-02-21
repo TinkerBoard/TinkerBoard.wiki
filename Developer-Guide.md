@@ -8,18 +8,18 @@
 
 2. Go to the directory where you have downloaded the code base and execute the script. This will take a while to install the necessary packages on the host and build the Docker image.
 
-`$ ./docker_builder/docker-builder-run.sh`
+    `$ ./docker_builder/docker-builder-run.sh`
 
-Once the above is done, you are in the shell of the newly started Docker
+    Once the above is done, you are in the shell of the newly started Docker
 
 3. Build full image
 
-```
-$ source build/envsetup.sh
-$ lunch WW_Tinker_Board_2-userdebug
-$ ./build.sh -UCKAu
-```
-It will generate a file which named WW_Tinker_Board_2-raw.img and located at [source tree]/rockdev/Image-WW_Tinker_Board_2/WW_Tinker_Board_2-raw.img
+    ```
+    $ source build/envsetup.sh
+    $ lunch WW_Tinker_Board_2-userdebug
+    $ ./build.sh -UCKAu
+    ```
+    It will generate a file which named WW_Tinker_Board_2-raw.img and located at [source tree]/rockdev/Image-WW_Tinker_Board_2/WW_Tinker_Board_2-raw.img
 
 4. Compiling u-boot/Kernel separately
 
