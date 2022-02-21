@@ -78,8 +78,6 @@
 
 ### GPIO Config Table for Tinker Board 2S:
 
-
-
 | Chip,line | Device Path | Function2 | Function1 | GPIO| Pin# | Pin# | GPIO | Function1 | Function2 | Device Path |  Chip,line | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 | --- | --- | --- | VCC3.3V_IO | --- | 1 | 2 | --- | VCC5V_SYS | --- | --- | --- |
@@ -104,11 +102,196 @@
 
 
 ## Sample code for controlling GPIO
+### Tinker Board and Tinker Board S:
+
 For GPIO API, please refer to the documentation on the Tinker Board website: https://tinker-board.asus.com/doc_tbs.html#gpio
 
 WiringPi C: https://github.com/TinkerBoard/gpio_lib_c
 
 WiringPi Python: https://github.com/TinkerBoard/gpio_lib_python
+
+### Tinker Board 2S:
+**C:**
+
+C is a general-purpose, imperative computer programming language, supporting structured programming, lexical variable scope and recursion, while a static type system prevents many unintended operations.
+
+Ps: The GPIO WiringPi for C library has been installed in Tinker Board 2S by deafult. Step 1 and 2 can be ignored.
+
+1. Navigate to folder
+
+`cd /usr/local/share/gpio_lib_c_rk3399`
+
+2. Install C GPIO library for Tinker Board 2
+
+`sudo ./build`
+
+3. Check install success or not
+
+`gpio readall`
+
+![Tinker 2S_GPIO](https://user-images.githubusercontent.com/89904531/154948131-d2750741-b174-4a2a-add4-d81e8bfe6945.png)
+
+4. Reference codes
+
+There’re few sample codes under this folder
+
+`/usr/local/share/gpio_lib_c_rk3399/examples`
+
+To make a simple script create a file with ‘nano blink.c’ and input the following code.
+
+Sample LED blink: Please reference the pin map results about gpio readall.
+
+ - GPIO
+
+```
+#include <stdio.h>
+
+#include <wiringPi.h>
+
+
+// LED Pin - wiringPi pin 30 is GPIO2A7 71.
+
+#define LED     30
+
+int main (void)
+
+{
+
+  printf ("Tinker board 2 blink\n") ;
+
+  wiringPiSetup () ;
+
+  pinMode (LED, OUTPUT) ;
+
+
+  for (;;)
+
+  {
+
+    digitalWrite (LED, HIGH) ;  // On
+
+    delay (500) ;               // mS
+
+    digitalWrite (LED, LOW) ;   // Off
+
+    delay (500) ;
+
+  }
+
+  return 0 ;
+
+
+}
+
+```
+
+To run the script run the command:
+
+`sudo gcc -o blink blink.c -lwiringPi`
+
+To run the newly compiled led run the command ‘`sudo ./blink`’ 
+
+.sh file for Tinker_2S_Test_input_gpio: https://github.com/TinkerBoard/TinkerBoard/files/8109019/Tinker_2S_Test_input_gpio.zip
+
+
+**I2C wiringPi for C library**: 
+
+
+Firstly, modify the /boot/config.txt file as following and then reboot to enable I2C6 (wiringPi only support 1 I2C interface).
+
+```
+##### Hardware Interface Config #####
+
+## Note: uart4 and spi1 are the same pins. Set the latter one while both on. ##
+
+intf:fiq_debugger=on
+#intf:uart0=off
+#intf:uart4=off
+intf:i2c6=on
+#intf:i2c7=off
+#intf:i2s0=off
+#intf:spdif=off
+#intf:spi1=off
+#intf:spi5=off
+#intf:pwm0=off
+#intf:pwm1=off
+#intf:pwm3a=off
+#intf:test_clkout2=off
+
+```
+*    Compiler the followng sample codes for DS3231 RTC device
+
+```
+1. Sample codes ds3231.c
+==============================================================
+#include <wiringPi.h>
+#include <wiringPiI2C.h>  
+#include <stdio.h>
+ 
+#define DS3231_Address 0x68
+//seconds,minutes,hours,weekdays,days,months,yeas
+char  buf[]={0x00,0x00,0x22,0x06,0x27,0x12,0x19};
+char  *str[]  ={"SUN","Mon","Tues","Wed","Thur","Fri","Sat"};
+int fd,i;
+ 
+void pcf8563SetTime()
+{
+    for(i = 0;i < 7;i++)
+    {
+        wiringPiI2CWriteReg8(fd,i,buf[i]);
+    }
+}
+ 
+void pcf8563ReadTime() 
+{   
+    for(i = 0;i < 7;i++)
+    {
+        buf[i] = (char)wiringPiI2CReadReg8(fd,i);
+    }
+} 
+ 
+int main(int argc, char **argv)  
+{  
+    if(wiringPiSetup() < 0)return 1;  
+       fd = wiringPiI2CSetup(DS3231_Address);
+    printf("DS3231 Test Program ...\n\n"); 
+ 
+    pcf8563SetTime(); 
+    while(1)  
+    {  
+           pcf8563ReadTime();
+        buf[0] = buf[0]&0x7F; //sec
+        buf[1] = buf[1]&0x7F; //min
+        buf[2] = buf[2]&0x3F; //hour
+        buf[3] = buf[3]&0x07; //week
+        buf[4] = buf[4]&0x3F; //day
+        buf[5] = buf[5]&0x1F; //mouth
+        //year/month/day
+        printf("20%02x/%02x/%02x  ",buf[6],buf[5],buf[4]);
+        //hour:minute/second
+        printf("%02x:%02x:%02x  ",buf[2],buf[1],buf[0]);
+        //weekday
+        printf("%s\n",str[(unsigned char)buf[3]]);
+        delay(1000); 
+    } 
+    return 0;  
+}
+==============================================================
+
+```
+1. Compiler sample code by wiringPi library and then get the ds3231 binary file
+  
+` $ gcc -o ds3231 ds3231.c -lwiringPi`
+
+2. Execute the ds3231 file to get the RTC time
+
+` $ ./ds3231`
+
+.C file of ds3231: https://github.com/TinkerBoard/TinkerBoard/files/8108998/ds3231.zip
+
+
+Reference of the wiringPi API:  http://wiringpi.com/reference/i2c-library/
+
 
 ## Power management tool
 
