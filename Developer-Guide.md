@@ -202,6 +202,16 @@ confirm the size -- After setting the size, click “Resize/Move”. (This step 
 
     ![Tinker_serialconsole2](https://user-images.githubusercontent.com/89904531/154913008-feb44131-401b-4f9c-aa3e-ef14578ad4d7.jpg)
 
+## How to control the reserved LED? 
+
+### Use the terminal to enter commands
+* Bright on the reserved led
+
+    echo 1 > /sys/devices/platform/gpio-leds/leds/led1-led/brightness
+* Bright off the reserved led
+
+    echo 0 > /sys/devices/platform/gpio-leds/leds/led1-led/brightness
+
 
 
 ## How to run the application at startup
