@@ -182,9 +182,11 @@ confirm the size -- After setting the size, click “Resize/Move”. (This step 
 
 ## How to use Serial console? Debug?
 
-1. 	Prepare an USB to TTL(UART) cable
+### Tinker Board (S)
 
-2.	Connect cable to Tinker Board.
+1.  Prepare an USB to TTL(UART) cable
+
+2. Connect cable to Tinker Board.
 
     a. Connect TXD pin on the converter to pin 36 on the Tinker Board.
 
@@ -194,13 +196,27 @@ confirm the size -- After setting the size, click “Resize/Move”. (This step 
 
     [[https://user-images.githubusercontent.com/89904531/154911411-171aa68e-9eb8-40c4-b21e-78822d87cd0b.jpg|width=300px]]
 
-3.	Connect Tinker Board to PC with a USB serial cable
+3. Connect Tinker Board to PC with a USB serial cable
 
-4.	On PC, open Putty and select Serial. 
+4. On PC, open Putty and select Serial. 
 
 	The Serial line can be checked from Windows >Device Manager >Ports (COM & LPT). The speed is 115200 baud.
 
     ![Tinker_serialconsole2](https://user-images.githubusercontent.com/89904531/154913008-feb44131-401b-4f9c-aa3e-ef14578ad4d7.jpg)
+
+### Tinker Board 2/S
+
+1.  Prepare an USB to TTL(UART) cable
+
+2. Connect cable to Tinker Board.
+
+    a. Connect TXD pin on the converter to RX pin on the J6 header.
+
+    b. Connect RXD pin on the converter to TX pin on the J6 header.
+
+    c. Connect GND pin on the converter to Tinker Board 2.
+
+    ![image](https://user-images.githubusercontent.com/5523365/154926945-29259782-8593-4dfc-91a2-62a1a485c44d.png)
 
 ## How to control the reserved LED? 
 
