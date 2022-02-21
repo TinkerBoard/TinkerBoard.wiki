@@ -180,6 +180,29 @@ confirm the size -- After setting the size, click “Resize/Move”. (This step 
  9. Then the created image could be restored back to the whole storage of the next board, without resizing the capacity again.
 
 
+## How to use Serial console? Debug?
+
+1. 	Prepare an USB to TTL(UART) cable
+
+2.	Connect cable to Tinker Board.
+
+    a. Connect TXD pin on the converter to pin 36 on the Tinker Board.
+
+    b. Connect RXD pin on the converter to pin 37 on the Tinker Board.
+
+    c. Connect GND pin on the converter to pin 39 on the Tinker Board.
+
+    [[https://user-images.githubusercontent.com/89904531/154911411-171aa68e-9eb8-40c4-b21e-78822d87cd0b.jpg|width=300px]]
+
+3.	Connect Tinker Board to PC with a USB serial cable
+
+4.	On PC, open Putty and select Serial. 
+
+	The Serial line can be checked from Windows >Device Manager >Ports (COM & LPT). The speed is 115200 baud.
+
+    ![Tinker_serialconsole2](https://user-images.githubusercontent.com/89904531/154913008-feb44131-401b-4f9c-aa3e-ef14578ad4d7.jpg)
+
+
 
 ## How to run the application at startup
 
