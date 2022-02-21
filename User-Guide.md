@@ -50,6 +50,404 @@
     5. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board 2S to boot up.
 
 ## GPIO Config Table
+<h1>GPIO Config table</h1>
+
+<ul>
+	<li>
+	<h2>The IO Mapping of 40 Pin</h2>
+	</li>
+</ul>
+
+<table border="1">
+	<tbody>
+		<tr>
+			<th>Chip,line</th>
+			<th>Device Path</th>
+			<th>GPIO number</th>
+			<th>Function2</th>
+			<th>Function1</th>
+			<th>GPIO</th>
+			<th>Pin#</th>
+			<th>&nbsp;</th>
+			<th>Pin#</th>
+			<th>GPIO</th>
+			<th>Function1</th>
+			<th>Function2</th>
+			<th>GPIO number</th>
+			<th>Device Path</th>
+			<th>Chip,line</th>
+		</tr>
+		<tr>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>VCC3.3V_IO</td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(255, 255, 0);">1</td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(255, 0, 0);"><span style="color:#FFFFFF;">2</span></td>
+			<td>&nbsp;</td>
+			<td>VCC5V_SYS</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>8,4</td>
+			<td>GPIO:/sys/class/gpio/gpio252<br />
+			I2C:/dev/i2c-1</td>
+			<td>252</td>
+			<td>&nbsp;</td>
+			<td>I2C1_SDA</td>
+			<td>GPIO8_A4</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">3</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(255, 0, 0);"><span style="color:#FFFFFF;">4</span></td>
+			<td>&nbsp;</td>
+			<td>VCC5V_SYS</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>8,5</td>
+			<td>GPIO:/sys/class/gpio/gpio253<br />
+			I2C:/dev/i2c-1</td>
+			<td>253</td>
+			<td>&nbsp;</td>
+			<td>I2C1_SCL</td>
+			<td>GPIO8_A5</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">5</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 0, 0);"><span style="color:#FFFFFF;">6</span></td>
+			<td>&nbsp;</td>
+			<td>GND</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>0,17</td>
+			<td>GPIO:/sys/class/gpio/gpio17</td>
+			<td>17</td>
+			<td>&nbsp;</td>
+			<td>TEST_CLKOUT</td>
+			<td>GPIO0_C1</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">7</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">8</span></td>
+			<td>GPIO5_B1</td>
+			<td>UART1_TXD</td>
+			<td>&nbsp;</td>
+			<td>161</td>
+			<td>GPIO:/sys/class/gpio/gpio161<br />
+			UART:/dev/ttyS1</td>
+			<td>5,9</td>
+		</tr>
+		<tr>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>GND</td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 0, 0);"><span style="color:#FFFFFF;">9</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">10</span></td>
+			<td>GPIO5_B0</td>
+			<td>UART1_RXD</td>
+			<td>&nbsp;</td>
+			<td>160</td>
+			<td>GPIO:/sys/class/gpio/gpio160<br />
+			UART:/dev/ttyS1</td>
+			<td>5,8</td>
+		</tr>
+		<tr>
+			<td>5,12</td>
+			<td>GPIO:/sys/class/gpio/gpio164<br />
+			SPI:/dev/spidev0<br />
+			UART:/dev/ttyS4</td>
+			<td>164</td>
+			<td>UART4_CTSN</td>
+			<td>SPI0_CLK</td>
+			<td>GPIO5_B4</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">11</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">12</span></td>
+			<td>GPIO6_A0</td>
+			<td>I2S_SCLK</td>
+			<td>&nbsp;</td>
+			<td>184</td>
+			<td>GPIO:/sys/class/gpio/gpio184</td>
+			<td>6,0</td>
+		</tr>
+		<tr>
+			<td>5,14</td>
+			<td>GPIO:/sys/class/gpio/gpio166<br />
+			SPI:/dev/spidev0<br />
+			UART:/dev/ttyS4</td>
+			<td>166</td>
+			<td>UART4_TXD</td>
+			<td>SPI0_TXD</td>
+			<td>GPIO5_B6</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">13</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 0, 0);"><span style="color:#FFFFFF;">14</span></td>
+			<td>&nbsp;</td>
+			<td>GND</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>5,15</td>
+			<td>GPIO:/sys/class/gpio/gpio167<br />
+			SPI:/dev/spidev0<br />
+			UART:/dev/ttyS4</td>
+			<td>167</td>
+			<td>UART4_RXD</td>
+			<td>SPI0_RXD</td>
+			<td>GPIO5_B7</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">15</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">16</span></td>
+			<td>GPIO5_B2</td>
+			<td>UART1_CTSN</td>
+			<td>&nbsp;</td>
+			<td>162</td>
+			<td>GPIO:/sys/class/gpio/gpio162<br />
+			UART:/dev/ttyS1</td>
+			<td>5,10</td>
+		</tr>
+		<tr>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>VCC3.3V_IO</td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(255, 255, 0);">17</td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">18</span></td>
+			<td>GPIO5_B3</td>
+			<td>UART1_RTSN</td>
+			<td>&nbsp;</td>
+			<td>163</td>
+			<td>GPIO:/sys/class/gpio/gpio163<br />
+			UART:/dev/ttyS1</td>
+			<td>5,11</td>
+		</tr>
+		<tr>
+			<td>8,9</td>
+			<td>GPIO:/sys/class/gpio/gpio257<br />
+			SPI:/dev/spidev2</td>
+			<td>257</td>
+			<td>&nbsp;</td>
+			<td>SPI2_TXD</td>
+			<td>GPIO8_B1</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">19</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 0, 0);"><span style="color:#FFFFFF;">20</span></td>
+			<td>&nbsp;</td>
+			<td>GND</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>8,8</td>
+			<td>GPIO:/sys/class/gpio/gpio256<br />
+			SPI:/dev/spidev2</td>
+			<td>256</td>
+			<td>&nbsp;</td>
+			<td>SPI2_RXD</td>
+			<td>GPIO8_B0</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">21</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">22</span></td>
+			<td>GPIO5_C3</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>171</td>
+			<td>GPIO:/sys/class/gpio/gpio171</td>
+			<td>5,19</td>
+		</tr>
+		<tr>
+			<td>8,6</td>
+			<td>GPIO:/sys/class/gpio/gpio254<br />
+			SPI:/dev/spidev2</td>
+			<td>254</td>
+			<td>&nbsp;</td>
+			<td>SPI2_CLK</td>
+			<td>GPIO8_A6</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">23</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">24</span></td>
+			<td>GPIO8_A7</td>
+			<td>SPI2_CSN0</td>
+			<td>&nbsp;</td>
+			<td>255</td>
+			<td>GPIO:/sys/class/gpio/gpio255<br />
+			SPI:/dev/spidev2.0</td>
+			<td>8,7</td>
+		</tr>
+		<tr>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>GND</td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 0, 0);"><span style="color:#FFFFFF;">25</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">26</span></td>
+			<td>GPIO8_A3</td>
+			<td>SPI2_CSN1</td>
+			<td>&nbsp;</td>
+			<td>251</td>
+			<td>GPIO:/sys/class/gpio/gpio251<br />
+			SPI:/dev/spidev2.1</td>
+			<td>8,3</td>
+		</tr>
+		<tr>
+			<td>7,17</td>
+			<td>GPIO:/sys/class/gpio/gpio233<br />
+			I2C:/dev/i2c-4</td>
+			<td>233</td>
+			<td>&nbsp;</td>
+			<td>I2C4_SDA</td>
+			<td>GPIO7_C1</td>
+			<td style="background-color: rgb(0, 0, 255);"><span style="color:#FFFFFF;">27</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 0, 255);"><span style="color:#FFFFFF;">28</span></td>
+			<td>GPIO7_C2</td>
+			<td>I2C4_SCL</td>
+			<td>&nbsp;</td>
+			<td>234</td>
+			<td>GPIO:/sys/class/gpio/gpio234<br />
+			I2C:/dev/i2c-4</td>
+			<td>7,18</td>
+		</tr>
+		<tr>
+			<td>5,13</td>
+			<td>GPIO:/sys/class/gpio/gpio165<br />
+			SPI:/dev/spidev0.0<br />
+			UART:/dev/ttyS4</td>
+			<td>165</td>
+			<td>UART4_RTSN</td>
+			<td>SPI0_CSN0</td>
+			<td>GPIO5_B5</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">29</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 0, 0);"><span style="color:#FFFFFF;">30</span></td>
+			<td>&nbsp;</td>
+			<td>GND</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>5,16</td>
+			<td>GPIO:/sys/class/gpio/gpio168<br />
+			SPI:/dev/spidev0.1</td>
+			<td>168</td>
+			<td>&nbsp;</td>
+			<td>SPI0_CSN1</td>
+			<td>GPIO5_C0</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">31</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">32</span></td>
+			<td>GPIO7_C7</td>
+			<td>UART2_TXD</td>
+			<td>PWM3</td>
+			<td>239</td>
+			<td>GPIO:/sys/class/gpio/gpio239<br />
+			UART:/dev/ttyS2<br />
+			PWM:/sys/class/pwm/pwmchip3</td>
+			<td>7,23</td>
+		</tr>
+		<tr>
+			<td>7,22</td>
+			<td>GPIO:/sys/class/gpio/gpio238<br />
+			UART:/dev/ttyS2<br />
+			PWM:/sys/class/pwm/pwmchip2</td>
+			<td>238</td>
+			<td>PWM2</td>
+			<td>UART2_RXD</td>
+			<td>GPIO7_C6</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">33</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 0, 0);"><span style="color:#FFFFFF;">34</span></td>
+			<td>&nbsp;</td>
+			<td>GND</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>6,1</td>
+			<td>GPIO:/sys/class/gpio/gpio185</td>
+			<td>185</td>
+			<td>&nbsp;</td>
+			<td>I2S_LRCKRX</td>
+			<td>GPIO6_A1</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">35</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">36</span></td>
+			<td>GPIO7_A7</td>
+			<td style="background-color: rgb(204, 204, 0);">UART3_RXD</td>
+			<td>&nbsp;</td>
+			<td>223</td>
+			<td>GPIO:/sys/class/gpio/gpio223<br />
+			UART:/dev/ttyS3</td>
+			<td>7,7</td>
+		</tr>
+		<tr>
+			<td>7,8</td>
+			<td>GPIO:/sys/class/gpio/gpio224<br />
+			UART:/dev/ttyS3</td>
+			<td>224</td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(204, 204, 0);">UART3_TXD</td>
+			<td>GPIO7_B0</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">37</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">38</span></td>
+			<td>GPIO6_A3</td>
+			<td>I2S_SDI</td>
+			<td>&nbsp;</td>
+			<td>187</td>
+			<td>GPIO:/sys/class/gpio/gpio187</td>
+			<td>6,3</td>
+		</tr>
+		<tr>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>GND</td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 0, 0);"><span style="color:#FFFFFF;">39</span></td>
+			<td>&nbsp;</td>
+			<td style="background-color: rgb(0, 204, 0);"><span style="color:#FFFFFF;">40</span></td>
+			<td>GPIO6_A4</td>
+			<td>I2S_SDO0</td>
+			<td>&nbsp;</td>
+			<td>188</td>
+			<td>GPIO:/sys/class/gpio/gpio188</td>
+			<td>6,4</td>
+		</tr>
+	</tbody>
+</table>
+
 ## Sample code for controlling GPIO
 ## Power management tool
 
