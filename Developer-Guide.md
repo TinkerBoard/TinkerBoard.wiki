@@ -71,6 +71,14 @@
     $ sudo reboot
     ```
 
+## How to check image version?
+
+You can execute the following command to get the version of the image:
+
+`$ cat /etc/version`
+
+
+
 ## Get log file thru adb
 ### Android only
 
