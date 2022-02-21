@@ -78,6 +78,18 @@ You can execute the following command to get the version of the image:
 `$ cat /etc/version`
 
 
+## How to get the SN? 
+
+For Tinker Board 2S
+
+1. Copy the tinker_2_read_sn.zip file to device: https://github.com/TinkerBoard/TinkerBoard/files/8109960/tinker_2_read_sn.zip
+
+2. Unzip tinker_2_read_sn.zip and execute the following command to get the serial number: 
+`$ sudo bash tinker_2_read_sn.sh`
+
+
+
+
 
 ## Get log file thru adb
 ### Android only
@@ -248,6 +260,28 @@ Hardware:
 
 
 ## How to use adb? 
+
+1. Prepare an USB Type-C to Type-A cable
+
+2. Enable USB debugging in the device system settings, under Developer options.
+
+3. The Developer options screen is hidden by default. To make it visible, go to Settings > About tablet and tap Build number seven times. Return to the previous screen to find Developer options at the System > Advanced.
+
+4. You can now connect your device with USB. Connect cable Type-C side to Tinker Board 2 and Type-A side to PC.
+
+5. You can verify that your device is connected by check Device Manager.
+
+![Tinker Board 2_UsingAdb_1](https://user-images.githubusercontent.com/89904531/154975660-5f5d3d0f-264e-4613-b2f9-8ef06c493146.png)
+
+6. If you have ever installed the ASUS_Android_USB_drivers_for_Windows, the device will appear as ASUS Android device.
+
+![Tinker Board 2_UsingAdb_2](https://user-images.githubusercontent.com/89904531/154975793-4028b9d7-286a-4bb0-bd4f-8df0c4872044.png)
+
+7. Executing adb devices from the android_sdk/platform-tools/ directory. If connected, you'll see the device name listed as a device. The platform-tools can download from android website.
+
+![Tinker Board 2_UsingAdb_3](https://user-images.githubusercontent.com/89904531/154975871-002fa24a-07e0-4be7-ba3b-d5fd7a6fa0bb.png)
+
+[Ref: Android Debug Bridge (adb)  |  Android Developers](https://developer.android.com/studio/command-line/adb)
 
 Please visit Android's official website for more information: https://developer.android.com/studio/command-line/adb
 
