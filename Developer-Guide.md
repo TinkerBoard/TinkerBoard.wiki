@@ -313,6 +313,28 @@ GPU(T76X) Governor setting: `/sys/class/devfreq/ffa30000.gpu/governor`
 
 Note: Check available parameter for GPU(T76X) in `/sys/class/devfreq/ffa30000.gpu` before setting.
 
+## Changing the Android Boot Animation
+1.	Requirements
+
+      a. Type-C USB cable
+
+      b. bootanimation.zip file 
+      You can create a bootanimation.zip by yourself or download it from the Internet.
+
+2.	Connect Tinker Board 2 to PC with Type-C USB cable.
+
+3.	Push bootanimation.zip to Tinker Board 2/S
+
+      `$ adb root`
+
+      `$ adb remount`
+ 
+      `$ adb push bootanimation.zip product/media/bootanimation.zip`
+ 
+      `$ adb reboot`
+
+4.	After reboot, you can get your own Android boot animation.
+
 
 ## How to control the reserved LED? 
 
