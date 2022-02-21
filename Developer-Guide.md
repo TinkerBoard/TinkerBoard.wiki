@@ -204,7 +204,7 @@ confirm the size -- After setting the size, click “Resize/Move”. (This step 
 
 ## How to control the reserved LED? 
 
-### Use the terminal to enter commands
+**Use the terminal to enter commands**
 * Bright on the reserved led
 
     echo 1 > /sys/devices/platform/gpio-leds/leds/led1-led/brightness
