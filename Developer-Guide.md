@@ -505,7 +505,11 @@ root@linaro-alip:/# sudo mraa-gpio set 3 0    //PIN3 pull low
 ```
 
 
-           -> Python3 API
+
+
+-> Python3 API
+
+
 
 ```
 
@@ -546,8 +550,16 @@ while True:
 ```
 
 
+
+
+
+
+
+
 -> I2c 
-            -> Firstly, modify the /boot/config.txt file as following and then reboot to enable I2C6 and I2C7.
+
+     -> Firstly, modify the /boot/config.txt file as following and then reboot to enable I2C6 and I2C7. 
+
 
 
 ```
@@ -573,7 +585,9 @@ intf:i2c7=on
 ```
 
 
-           -> mraa-i2c tools
+-> mraa-i2c tools
+
+
 
 ```
 
@@ -609,13 +623,14 @@ Register 0X7 = 0X3B
 ```
 
 
-      -> Pwm
 
-            -> Firstly, modify the /boot/config.txt file as following and then reboot to enable PWM0, PWM1 and PWM3a.
+
+->  Pwm
+    -> Firstly, modify the /boot/config.txt file as following and then reboot to enable PWM0, PWM1 and PWM3a.
+
 
 
 ```
-
 ##### Hardware Interface Config #####
 
 ## Note: uart4 and spi1 are the same pins. Set the latter one while both on. ##
@@ -637,7 +652,8 @@ intf:pwm3a=on
 ```
 
 
-           -> Python3 API
+-> Python3 API
+
 
 
 ```
@@ -678,7 +694,11 @@ while True:
 
 -> Spi
 
-            -> Firstly, modify the /boot/config.txt file as following and then reboot to enable SPI1 and SPI5.
+->    Firstly, modify the /boot/config.txt file as following and then reboot to enable SPI1 and SPI5.
+
+
+
+
 
 ```
 
@@ -703,7 +723,7 @@ intf:spi5=on
 ```
 
 
-           -> Python3 API
+-> Python3 API
 
 
 ```
@@ -737,10 +757,12 @@ for x in range(0,100):
 
 ```
 
+-> Uart
 
- -> Uart
+->    Firstly, modify the /boot/config.txt file as following and then reboot to enable UART0 and UART4.
 
-            -> Firstly, modify the /boot/config.txt file as following and then reboot to enable UART0 and UART4.
+
+
 
 ```
 
@@ -764,7 +786,10 @@ intf:uart4=on
 
 ```
 
-           -> mraa-uart tools
+
+
+-> mraa-uart tools
+
 
 
 ```
@@ -796,6 +821,8 @@ root@linaro-alip:/# mraa-uart --help
 
 ```
 
+
+```
 Test UART0 TX and RX with UART cable and putty app.
 // Wait 10 seconds to listen the "HELLO" String from the Host putty.
 root@linaro-alip:/# mraa-uart dev 0 baud 115200 recv 10
@@ -814,7 +841,8 @@ root@linaro-alip:/# mraa-uart dev 0 baud 115200 send HELLO_SEND
 
 
 
-           -> Python3 API
+-> Python3 API
+
 
 
 ```
