@@ -50,7 +50,7 @@
     5. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board 2S to boot up.
 
 ## GPIO Config Table
-<h1>GPIO Config table</h1>
+
 
 <ul>
 	<li>
