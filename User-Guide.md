@@ -192,5 +192,29 @@ Success
     ```
 
 Reference:
-
 https://linuxize.com/post/how-to-install-opencv-on-debian-10/
+
+**Install Opencv library by the following command**
+
+OpenCV for Python:
+ ```
+$ sudo apt-get update 
+$ sudo apt-get install python-dev python-opencv
+ ```
+
+OpenCV for Python3:
+ ```
+$ sudo apt-get update
+$ sudo apt-get install python3-dev python3-opencv
+ ```
+
+Confirm the Opencv library
+
+OpenCV for Python:
+```
+$ python -c "import cv2; print(cv2.__version__)"
+```
+OpenCV for Python3:
+```
+$ python3 -c "import cv2; print(cv2.__version__)"
+```
