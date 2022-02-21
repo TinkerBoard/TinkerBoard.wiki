@@ -215,11 +215,12 @@ confirm the size -- After setting the size, click “Resize/Move”. (This step 
 ## How to set WIFI as a Hotspot 
    1. Install dnsmasq & hostapd package: 
  
-    ` sudo apt install dnsmasq hostapd `
+     sudo apt install dnsmasq hostapd 
 
    2. Unzip SoftAP.zip:
+      https://github.com/TinkerBoard/TinkerBoard/files/8107749/SoftAP_debian10_20220127.zip
 
-     [SoftAP_debian10_20220127.zip](https://github.com/TinkerBoard/TinkerBoard/files/8107749/SoftAP_debian10_20220127.zip)
+
 
    3. Open terminal and go to SoftAP folder, then execute the command line: 
     ` chmod 755 Enable_SoftAP.sh Disable_SoftAP.sh `
