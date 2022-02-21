@@ -220,6 +220,25 @@ confirm the size -- After setting the size, click “Resize/Move”. (This step 
 
     ![image](https://user-images.githubusercontent.com/5523365/154926945-29259782-8593-4dfc-91a2-62a1a485c44d.png)
 
+## Setting up a serial port console on Tinker Board 2S
+
+Hardware:
+
+![TinkerBoard2S_serialportconsole_1](https://user-images.githubusercontent.com/89904531/154971537-c9ae65e3-025e-47a2-8d4d-7b3cc9ab05c3.png)
+
+![Tinker Board 2S Block diagram](https://tinker-board.asus.com/images/doc/tb2_qsg_05.jpg)
+
+1.	Connect Tinker Board 2S to PC with a USB serial cable
+
+2.	On PC, open Putty and select Serial. 
+
+3.	The Serial line can be checked from Windows >Device Manager >Ports (COM & LPT). The speed is 115200 baud.
+
+![TinkerBoard2S_serialportconsole_2](https://user-images.githubusercontent.com/89904531/154972496-06c7b06d-6c68-4793-9126-cfc155e5fdf8.png)
+
+4.	Click the Open button on Putty and power the board, and some boot logs will be printed on Putty from PC:
+
+
 ## How to use adb? 
 
 Please visit Android's official website for more information: https://developer.android.com/studio/command-line/adb
