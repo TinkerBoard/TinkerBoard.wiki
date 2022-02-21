@@ -51,6 +51,8 @@
 
 ## GPIO Config Table
 
+### GPIO Config Table for Tinker Board and Tinker Board S:
+
 | Chip,line | Device Path | GPIO number | Function2 | Function1 | GPIO | Pin# | Pin# | GPIO | Function1 | Function2 | GPIO number | Device Path | Chip,line | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | --- | --- | --- | --- | VCC3.3V_IO | --- |  1   |   2  | --- | VCC5V_SYS | --- | --- | --- | --- |
