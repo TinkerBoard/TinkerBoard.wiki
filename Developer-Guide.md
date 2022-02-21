@@ -247,7 +247,7 @@ This instruction describes behaviors with the new version - AsusdeDugger v3.10 (
 1. In Debugger, the logcat logs and kernel logs have been separated, if you need "Enable capture logcat" and "Enable capture kernel", make sure those toggles are checked. 
 2. To enable tcpdump log for debugging internet related issue, make sure "Enable tcpdump" toggle is checked.
 
-![AsusDebugger_3](https://user-images.githubusercontent.com/89904531/154931191-249d17d3-703a-494c-aebf-d74f2461bca1.png)
+![AsusDebugger_3](https://user-images.githubusercontent.com/89904531/154935572-dcd6e5b7-3929-488b-8596-057cef13313c.png)
 
 **4. Collecting Logs**:
 1. When a bug is found, please press "COLLECT LOGS" button in AsusDebugger. You can describe your findings with short log or simply leave it blank.
@@ -297,6 +297,21 @@ PS. GPU usage cannot be shown on Tinker Board.
 ![AsusDebugger_7-5](https://user-images.githubusercontent.com/89904531/154933632-2af4eedf-7fab-4b32-b73f-70aa8c8abbde.png)
 
 
+## How to use power manager APP? 
+
+CPU(A17) Governor setting is in `/sys/devices/system/cpu/cpufreq/policy0/scaling_governor`, use '**echo**' to change.
+EX: `echo ondemand > /sys/devices/system/cpu/cpufreq/policy0/scaling_governor`
+
+`CPU minimum frequency: /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq`
+`CPU maximum frequency: /sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq`
+
+Note: Check available parameter for CPU(A17) in /sys/devices/system/cpu/cpufreq/policy0 before setting.
+
+GPU(T76X) Governor setting: `/sys/class/devfreq/ffa30000.gpu/governor`
+`GPU minimum frequency: /sys/class/devfreq/ffa30000.gpu/min_freq`
+`GPU maximum frequency: /sys/class/devfreq/ffa30000.gpu/max_fre`q
+
+Note: Check available parameter for GPU(T76X) in `/sys/class/devfreq/ffa30000.gpu` before setting.
 
 
 ## How to control the reserved LED? 
