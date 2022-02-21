@@ -517,7 +517,8 @@ Follow along the steps to use eMMC as swap:
      NAME                    TYPE  SIZE USED PRIO
      /var/swap               file  100M   0B   -1
      /media/linaro/emmc/swap file 1000M   0B   -2 ```
-     Success
+     
+Success
 ## OpenCV how to install
 
 ### Debian
