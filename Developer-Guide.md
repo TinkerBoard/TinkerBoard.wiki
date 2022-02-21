@@ -1,4 +1,44 @@
 ## Build OS, Kernel & Uboot instruction
+
+### **Tinker Board 2/S**
+
+### For Android 11
+
+1. Make sure Docker is ready for the build environment.
+
+2. Go to the directory where you have downloaded the code base and execute the script. This will take a while to install the necessary packages on the host and build the Docker image.
+
+`$ ./docker_builder/docker-builder-run.sh`
+
+Once the above is done, you are in the shell of the newly started Docker
+
+3. Build full image
+
+```
+$ source build/envsetup.sh
+$ lunch WW_Tinker_Board_2-userdebug
+$ ./build.sh -UCKAu
+```
+It will generate a file which named WW_Tinker_Board_2-raw.img and located at [source tree]/rockdev/Image-WW_Tinker_Board_2/WW_Tinker_Board_2-raw.img
+
+4. Compiling u-boot/Kernel separately
+
+    a. u-boot
+    ```
+    $ cd [source tree]/u-boot
+    $ ./make.sh tinker_board_2
+    ```
+    It will generate a file which named uboot.img and located at [source tree]/u-boot/uboot.img
+
+    b. Kernel
+    ```
+    $ cd [source tree]/kernel
+    $ ADDON_ARGS="CC=../prebuilts/clang/host/linux-x86/clang-r383902b/bin/clang LD=../prebuilts/clang/host/linux-x86/clang-r383902b/bin/ld.lld"
+    $ make $ADDON_ARGS ARCH=arm64 tinker_board_2_defconfig android-11.config
+    $ make $ADDON_ARGS ARCH=arm64 rk3399-tinker-board-2.img -j24
+    ```
+    It will generate a file which named boot.img and located at [source tree]/kernel/boot.img
+
 ## Get log file thru adb
 ### Android only
 
