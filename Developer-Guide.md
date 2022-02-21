@@ -39,6 +39,38 @@
     ```
     It will generate a file which named boot.img and located at [source tree]/kernel/boot.img
 
+### For Debian
+
+### Build and Install Kernel
+
+1. Installing the build tools
+    ```
+    $ sudo apt-get install git-core gitk git-gui gcc-arm-linux-gnueabihf device-tree-compiler gcc-aarch64-linux-gnu mtools parted libssl-dev
+    ```
+2. Build Kernel
+    ```
+    $ cd [source code]
+    $ make ARCH=arm64 tinker2_defconfig
+    $ make ARCH=arm64 rk3399-tinker_board_2.img CROSS_COMPILE=aarch64-linux-gnu- -j8
+    ```
+    You will get boot.img in the directory of kernel after build success. 
+3. Install Kernel
+
+    Copy the boot.img to Tinker Board 2.
+
+    Use the command to install boot.img.
+
+    a. For eMMC image
+    ```
+    $ sudo dd if=boot.img of=/dev/mmcblk1p4 status=progress && sync
+    $ sudo reboot
+    ```
+    b. For SD card image
+    ```
+    $ sudo dd if=boot.img of=/dev/mmcblk0p4 status=progress && sync
+    $ sudo reboot
+    ```
+
 ## Get log file thru adb
 ### Android only
 
