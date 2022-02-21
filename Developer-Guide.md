@@ -204,6 +204,10 @@ confirm the size -- After setting the size, click “Resize/Move”. (This step 
 
     ![Tinker_serialconsole2](https://user-images.githubusercontent.com/89904531/154913008-feb44131-401b-4f9c-aa3e-ef14578ad4d7.jpg)
 
+## How to use adb? 
+
+Please visit Android's official website for more information: https://developer.android.com/studio/command-line/adb
+
 ### Tinker Board 2/S
 
 1.  Prepare an USB to TTL(UART) cable
