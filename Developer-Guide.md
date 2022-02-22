@@ -591,7 +591,7 @@ b.   Use the following command install app: `$ adb install TinkerConfig_1.0.2_20
 **Tinker Board 2S**: 
    * The IO mapping can be found at: https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2s
 
-**I2C wiringPi for C library**: 
+### **I2C WiringPi for C library for Debian** 
 
 
 Firstly, modify the /boot/config.txt file as following and then reboot to enable I2C6 (wiringPi only support 1 I2C interface).
