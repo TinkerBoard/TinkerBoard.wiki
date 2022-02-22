@@ -528,212 +528,12 @@ b.   Use the following command install app: `$ adb install TinkerConfig_1.0.2_20
 **Tinker Board 2S**: 
    * The IO mapping can be found at: https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2s
 
-
-  * Class
-	  
-| class | constructor | class | constructor |
-| --- | --- | --- | --- |
-| Gpio | Gpio(int pin_index) | Pwm | Pwm (int pin_index) |
-| I2c | I2c (int i2c_index) | Uart | Uart(int uart_index) | 
-| Spi | Spi (int spi_index)	| --- | --- | 
+**I2C wiringPi for C library**: 
 
 
-  * Index Class
-	  
-| Tinker Board | Field | Index Value |
-|--- | --- | --- |
-| Tinker Board | TINKERBOARD_PIN3	 | 3 |
-| Tinker Board | TINKERBOARD_PIN3	 | 5 |
-| Tinker Board | TINKERBOARD_PIN3	 | 7 |
-| Tinker Board | TINKERBOARD_PIN3	 | 8 |
-| Tinker Board | TINKERBOARD_PIN3	 | 10 |
-| Tinker Board | TINKERBOARD_PIN3	 | 11 |
-| Tinker Board | TINKERBOARD_PIN3	 | 12 |
-| Tinker Board | TINKERBOARD_PIN3	 | 13 |
-| Tinker Board | TINKERBOARD_PIN3	 | 15 |
-| Tinker Board | TINKERBOARD_PIN3	 | 16 |
-| Tinker Board | TINKERBOARD_PIN3	 | 18 |
-| Tinker Board | TINKERBOARD_PIN3	 | 19 |
-| Tinker Board | TINKERBOARD_PIN3	 | 21 |
-| Tinker Board | TINKERBOARD_PIN3	 | 22 |
-| Tinker Board | TINKERBOARD_PIN3	 | 23 |
-| Tinker Board | TINKERBOARD_PIN3	 | 24 |
-| Tinker Board | TINKERBOARD_PIN3	 | 26 |
-| Tinker Board | TINKERBOARD_PIN3	 | 27 |
-| Tinker Board | TINKERBOARD_PIN3	 | 28 |
-| Tinker Board | TINKERBOARD_PIN3	 | 29 |
-| Tinker Board | TINKERBOARD_PIN3	 | 31 |
-| Tinker Board | TINKERBOARD_PIN3	 | 32 |
-| Tinker Board | TINKERBOARD_PIN3	 | 33 |
-| Tinker Board | TINKERBOARD_PIN3	 | 35 |
-| Tinker Board | TINKERBOARD_PIN3	 | 36 |
-| Tinker Board | TINKERBOARD_PIN3	 | 37 |
-| Tinker Board | TINKERBOARD_PIN3	 | 38 |
-| Tinker Board | TINKERBOARD_PIN3	 | 40 |
-
-* I2c
-
-| TinkerBoard2I2C |	Field |	Index Value | The Uart Interface |
-|--- | --- | --- | --- |
-| TinkerBoard2I2C | TINKERBOARD_2_I2C6 | 0 | I2c6 |
-| TinkerBoard2I2C | TINKERBOARD_2_I2C7 | 1 | I2c7 |
-
-* Spi
-
-| TinkerBoard2UART | Field | Index Value | The Uart Interface |
-|--- | --- | --- | --- |
-| TinkerBoard2UART | TINKERBOARD_2_SPI1 | 0 | Spi1 |
-| TinkerBoard2UART | TINKERBOARD_2_SPI5 | 1	| Spi5 |
- 
-* Uart
-
-| TinkerBoard2UART | Field | Index Value | The Uart Interface |
-|--- | --- | --- | --- |
-| TinkerBoard2UART | TINKERBOARD_2_UART0 | 0 | uart0 |
-| TinkerBoard2UART | TINKERBOARD_2_UART4 | 1 | uart4 |
-
-* Reference the Mraa API link: http://iotdk.intel.com/docs/master/mraa/python/index.html
-
-TinkerBoard2S_Mraa_lib_for_Debian.zip: https://github.com/TinkerBoard/TinkerBoard/files/8109654/TinkerBoard2S_Mraa_lib_for_Debian.zip
-
-
- **How to test the 40 pin functions**
-
-   Gpio
-           -> mraa-gpio tools
-
+Firstly, modify the /boot/config.txt file as following and then reboot to enable I2C6 (wiringPi only support 1 I2C interface).
 
 ```
-Check mraa-gpio tools functions
-root@linaro-alip:/# mraa-gpio --help
-Invalid command, options are:
-list              List pins
-set pin level     Set pin to level (0/1)
-setraw pin level  Set pin to level (0/1) via mmap (if available)
-get pin           Get pin level
-getraw pin        Get pin level via mmap (if available)
-monitor pin       Monitor pin level changes
-version           Get mraa version and board name
-
-```
-
-
-```
-List 40 GPIO functions
-root@linaro-alip:/# mraa-gpio list
-01         3V3: 
-02          5V: 
-03        SDA6: GPIO I2C  
-04          5V: 
-05        SCL6: GPIO I2C  
-06         GND: 
-07   TEST_CLK2: GPIO 
-08        TXD0: GPIO UART 
-09         GND: 
-10        RXD0: GPIO UART 
-11       RTSN0: GPIO UART 
-12   I2S0_SCLK: GPIO 
-13      SPI5TX: GPIO SPI  
-14         GND: 
-15      SPI5RX: GPIO SPI  
-16     SPI5CLK: GPIO SPI  
-17         3V3: 
-18     SPI5CS0: GPIO SPI  
-19 SPI1TX,TXD4: GPIO SPI  UART 
-20         GND: 
-21 SPI1RX,RXD4: GPIO SPI  UART 
-22   I2S0_SDO3: GPIO 
-23     SPI1CLK: GPIO SPI  
-24     SPI1CS0: GPIO SPI  
-25         GND: 
-26       PWM3A: GPIO PWM  
-27        SDA7: GPIO I2C  
-28        SCL7: GPIO I2C  
-29   I2S0_SDO1: GPIO 
-30         GND: 
-31   I2S0_SDO2: GPIO 
-32        PWM0: GPIO PWM  
-33        PWM1: GPIO PWM  
-34         GND: 
-35     I2S0_FS: GPIO 
-36       CTSN0: GPIO UART 
-37     SPDIFTX: GPIO 
-38   I2S0_SDI0: GPIO 
-39         GND: 
-40   I2S0_SDO0: GPIO 
-
-
-```
-
-
-```
-
-Set the GPIO PIN3
-root@linaro-alip:/# sudo mraa-gpio set 3 1    //PIN3 pull high
-root@linaro-alip:/# sudo mraa-gpio set 3 0    //PIN3 pull low
-
-```
-
-
-
-
--> Python3 API
-
-
-
-```
-
-root@linaro-alip:/# python3 gpio.py
-
-gpio.py:
-=============================================================================
-# Example Usage: Toggles GPIO 3 and 5 continuously in an alternative pattern
-
-import mraa
-import time
-
-# initialise gpio 3
-gpio_1 = mraa.Gpio(mraa.TINKERBOARD_PIN3)
-
-# initialise gpio 5
-gpio_2 = mraa.Gpio(mraa.TINKERBOARD_PIN5)
-
-# set gpio 3 to output
-gpio_1.dir(mraa.DIR_OUT)
-
-# set gpio 5 to output
-gpio_2.dir(mraa.DIR_OUT)
-
-# toggle both gpio's
-while True:
-    gpio_1.write(1)
-    gpio_2.write(0)
-
-    time.sleep(1)
-
-    gpio_1.write(0)
-    gpio_2.write(1)
-
-    time.sleep(1)
-=============================================================================
-
-```
-
-
-
-
-
-
-
-
--> I2c 
-
-     -> Firstly, modify the /boot/config.txt file as following and then reboot to enable I2C6 and I2C7. 
-
-
-
-```
-
 ##### Hardware Interface Config #####
 
 ## Note: uart4 and spi1 are the same pins. Set the latter one while both on. ##
@@ -742,7 +542,7 @@ intf:fiq_debugger=on
 #intf:uart0=off
 #intf:uart4=off
 intf:i2c6=on
-intf:i2c7=on
+#intf:i2c7=off
 #intf:i2s0=off
 #intf:spdif=off
 #intf:spi1=off
@@ -753,54 +553,86 @@ intf:i2c7=on
 #intf:test_clkout2=off
 
 ```
+*    Compiler the followng sample codes for DS3231 RTC device
+
+```
+1. Sample codes ds3231.c
+==============================================================
+#include <wiringPi.h>
+#include <wiringPiI2C.h>  
+#include <stdio.h>
+ 
+#define DS3231_Address 0x68
+//seconds,minutes,hours,weekdays,days,months,yeas
+char  buf[]={0x00,0x00,0x22,0x06,0x27,0x12,0x19};
+char  *str[]  ={"SUN","Mon","Tues","Wed","Thur","Fri","Sat"};
+int fd,i;
+ 
+void pcf8563SetTime()
+{
+    for(i = 0;i < 7;i++)
+    {
+        wiringPiI2CWriteReg8(fd,i,buf[i]);
+    }
+}
+ 
+void pcf8563ReadTime() 
+{   
+    for(i = 0;i < 7;i++)
+    {
+        buf[i] = (char)wiringPiI2CReadReg8(fd,i);
+    }
+} 
+ 
+int main(int argc, char **argv)  
+{  
+    if(wiringPiSetup() < 0)return 1;  
+       fd = wiringPiI2CSetup(DS3231_Address);
+    printf("DS3231 Test Program ...\n\n"); 
+ 
+    pcf8563SetTime(); 
+    while(1)  
+    {  
+           pcf8563ReadTime();
+        buf[0] = buf[0]&0x7F; //sec
+        buf[1] = buf[1]&0x7F; //min
+        buf[2] = buf[2]&0x3F; //hour
+        buf[3] = buf[3]&0x07; //week
+        buf[4] = buf[4]&0x3F; //day
+        buf[5] = buf[5]&0x1F; //mouth
+        //year/month/day
+        printf("20%02x/%02x/%02x  ",buf[6],buf[5],buf[4]);
+        //hour:minute/second
+        printf("%02x:%02x:%02x  ",buf[2],buf[1],buf[0]);
+        //weekday
+        printf("%s\n",str[(unsigned char)buf[3]]);
+        delay(1000); 
+    } 
+    return 0;  
+}
+==============================================================
+
+```
+1. Compiler sample code by wiringPi library and then get the ds3231 binary file
+  
+` $ gcc -o ds3231 ds3231.c -lwiringPi`
+
+2. Execute the ds3231 file to get the RTC time
+
+` $ ./ds3231`
+
+.C file of ds3231: https://github.com/TinkerBoard/TinkerBoard/files/8108998/ds3231.zip
 
 
--> mraa-i2c tools
+Reference of the wiringPi API:  http://wiringpi.com/reference/i2c-library/
 
+**Pwm wiringPi for C library**:
+
+* Firstly, modify the /boot/config.txt file as following and then reboot for SoftPwm function.
 
 
 ```
 
-Check mraa-i2c tools functions
-root@linaro-alip:/# mraa-i2c --help
-Invalid command, options are:
-version                   Get mraa version and board name
-list                      List available busses
-detect bus                List detected devices on specified bus
-get bus device reg        Get value from specified device register
-set bus device reg value  Set specified device register to value
-
-```
-
-
-```
-
-Test by DS3231 RTC device for i2c6
-root@linaro-alip:/# sudo mraa-i2c detect 0
-00: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
-10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
-20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
-30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
-40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
-50: -- -- -- -- -- -- -- 57 -- -- -- -- -- -- -- --
-60: -- -- -- -- -- -- -- -- 68 -- -- -- -- -- -- --
-70: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
-root@linaro-alip:/# sudo mraa-i2c set 0 0x68 0x7 0x3B
-Device 68, Register = 07, Value = 3B
-root@linaro-alip:/# sudo mraa-i2c get 0 0x68 0x7
-Register 0X7 = 0X3B
-
-```
-
-
-
-
-->  Pwm
-    -> Firstly, modify the /boot/config.txt file as following and then reboot to enable PWM0, PWM1 and PWM3a.
-
-
-
-```
 ##### Hardware Interface Config #####
 
 ## Note: uart4 and spi1 are the same pins. Set the latter one while both on. ##
@@ -814,64 +646,116 @@ intf:fiq_debugger=on
 #intf:spdif=off
 #intf:spi1=off
 #intf:spi5=off
-intf:pwm0=on
-intf:pwm1=on
-intf:pwm3a=on
+#intf:pwm0=off
+#intf:pwm1=off
+#intf:pwm3a=off
 #intf:test_clkout2=off
 
 ```
 
-
--> Python3 API
-
+* Compiler the followng sample codes for SPI interface
 
 
 ```
 
-root@linaro-alip:/# python3 pwm.py
+1. Sample codes /usr/local/share/gpio_lib_c_rk3399/examples/softPwm.c
+==============================================================
+#include 
+#include 
+#include 
 
-pwm.py:
-=============================================================================
-# Example Usage: Generates PWM0 at a step rate of 0.01 continuously.
+#include 
+#include 
 
-import mraa
-import time
+#define RANGE		100
+#define	NUM_LEDS	  8
 
-# initialise PWM
-x = mraa.Pwm(mraa.TINKERBOARD_PIN32)
+int ledMap [NUM_LEDS] = { 0, 1, 2, 3, 4, 5, 6, 7 } ;
 
-# set PWM period
-x.period_us(700)
+int values [NUM_LEDS] = { 0, 25, 50, 75, 100, 75, 50, 25 } ;
 
-# enable PWM
-x.enable(True)
+int main ()
+{
+  int i, j ;
+  char buf [80] ;
 
-value= 0.0
+  wiringPiSetup ()  ;
 
-while True:
-    # write PWM value
-    x.write(value)
+  for (i = 0 ; i < NUM_LEDS ; ++i)
+  {
+    softPwmCreate (ledMap [i], 0, RANGE) ;
+    printf ("%3d, %3d, %3d\n", i, ledMap [i], values [i]) ;
+  }
 
-    time.sleep(0.05)
+  fgets (buf, 80, stdin) ;
 
-    value = value + 0.01
-    if value >= 1:
-        value = 0.0
-=============================================================================
+// Bring all up one by one:
+
+  for (i = 0 ; i < NUM_LEDS ; ++i)
+    for (j = 0 ; j <= 100 ; ++j)
+    {
+      softPwmWrite (ledMap [i], j) ;
+      delay (10) ;
+    }
+
+  fgets (buf, 80, stdin) ;
+
+// All Down
+
+  for (i = 100 ; i > 0 ; --i)
+  {
+    for (j = 0 ; j < NUM_LEDS ; ++j)
+      softPwmWrite (ledMap [j], i) ;
+    delay (10) ;
+  }
+
+  fgets (buf, 80, stdin) ;
+
+  for (;;)
+  {
+    for (i = 0 ; i < NUM_LEDS ; ++i)
+      softPwmWrite (ledMap [i], values [i]) ;
+
+    delay (50) ;
+
+    i = values [0] ;
+    for (j = 0 ; j < NUM_LEDS - 1 ; ++j)
+      values [j] = values [j + 1] ;
+    values [NUM_LEDS - 1] = i ;
+  }
+}
+==============================================================
 
 ```
 
 
--> Spi
+```
 
-->    Firstly, modify the /boot/config.txt file as following and then reboot to enable SPI1 and SPI5.
-
-
-
-
+1. Compiler sample code by wiringPi library and then get the softPwm binary file
+   $ gcc -o softPwm softPwm.c -lwiringPi
+2. Execute the softPwm file to simulate by GPIO pins.
+   $ sudo ./softPwm
+   0,    0,    0
+   1,    1,   25
+   2,    2,   50
+   3,    3,   75
+   4,    4,  100
+   5,    5,   75
+   6,    6,   50
+   7,    7,   25
 
 ```
 
+[softPwm.zip](https://github.com/TinkerBoard/TinkerBoard/files/8113148/softPwm.zip)
+
+Reference for the wiringPi API: http://wiringpi.com/reference/software-pwm-library/
+
+**Spi wiringPi for C library**:
+
+* Firstly, modify the /boot/config.txt file as following and then reboot to enable  SPI1 and SPI5.
+
+
+```
 ##### Hardware Interface Config #####
 
 ## Note: uart4 and spi1 are the same pins. Set the latter one while both on. ##
@@ -893,45 +777,168 @@ intf:spi5=on
 ```
 
 
--> Python3 API
+* Compiler the followng sample codes for SPI interface
+
+
+```
+1. Sample codes /usr/local/share/gpio_lib_c_rk3399/examples/spiSpeed.c
+==============================================================
+/*
+ * spiSpeed.c:
+ *    Code to measure the SPI speed/latency.
+ *    Copyright (c) 2014 Gordon Henderson
+ ***********************************************************************
+ * This file is part of wiringPi:
+ *    https://projects.drogon.net/raspberry-pi/wiringpi/
+ *
+ *    wiringPi is free software: you can redistribute it and/or modify
+ *    it under the terms of the GNU Lesser General Public License as
+ *    published by the Free Software Foundation, either version 3 of the
+ *    License, or (at your option) any later version.
+ *
+ *    wiringPi is distributed in the hope that it will be useful,
+ *    but WITHOUT ANY WARRANTY; without even the implied warranty of
+ *    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ *    GNU Lesser General Public License for more details.
+ *
+ *    You should have received a copy of the GNU Lesser General Public
+ *    License along with wiringPi.
+ *    If not, see <http://www.gnu.org/licenses/&gt;.
+ ***********************************************************************
+ */
+
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <unistd.h>
+#include <stdint.h>
+#include <string.h>
+#include <errno.h>
+
+#include <wiringPi.h>
+#include <wiringPiSPI.h>
+
+#define    TRUE    (1==1)
+#define    FALSE    (!TRUE)
+
+#define    SPI_CHAN        1
+#define    NUM_TIMES        100
+#define    MAX_SIZE        (1024*1024)
+
+static int myFd ;
+
+
+void spiSetup (int speed)
+{
+  if ((myFd = wiringPiSPISetup (SPI_CHAN, speed)) < 0)
+  {
+    fprintf (stderr, "Can't open the SPI bus: %s\n", strerror (errno)) ;
+    exit (EXIT_FAILURE) ;
+  }
+}
+
+
+int main (void)
+{
+  int speed, times, size ;
+  unsigned int start, end ;
+  int spiFail ;
+  unsigned char *myData ;
+  double timePerTransaction, perfectTimePerTransaction, dataSpeed ;
+
+  if ((myData = malloc (MAX_SIZE)) == NULL)
+  {
+    fprintf (stderr, "Unable to allocate buffer: %s\n", strerror (errno)) ;
+    exit (EXIT_FAILURE) ;
+  }
+
+  wiringPiSetup () ;
+
+  for (speed = 1 ; speed <= 32 ; speed *= 2)
+  {
+    printf ("+-------+--------+----------+----------+-----------+------------+\n") ;
+    printf ("|   MHz |   Size | mS/Trans |      TpS |    Mb/Sec | Latency mS |\n") ;
+    printf ("+-------+--------+----------+----------+-----------+------------+\n") ;
+
+    spiFail = FALSE ;
+    spiSetup (speed * 1000000) ;
+    for (size = 1 ; size <= MAX_SIZE ; size *= 2)
+    {
+      printf ("| %5d | %6d ", speed, size) ;
+
+      start = millis () ;
+      for (times = 0 ; times < NUM_TIMES ; ++times)
+    if (wiringPiSPIDataRW (SPI_CHAN, myData, size) == -1)
+    {
+      printf ("SPI failure: %s\n", strerror (errno)) ;
+      spiFail = TRUE ;
+      break ;
+    }
+      end = millis () ;
+
+      if (spiFail)
+    break ;
+
+      timePerTransaction        = ((double)(end - start) / (double)NUM_TIMES) / 1000.0 ;
+      dataSpeed                 =  (double)(size * 8)    / (1024.0 * 1024.0) / timePerTransaction  ;
+      perfectTimePerTransaction = ((double)(size * 8))   / ((double)(speed * 1000000)) ;
+
+      printf ("| %8.3f ", timePerTransaction * 1000.0) ;
+      printf ("| %8.1f ", 1.0 / timePerTransaction) ;
+      printf ("| %9.5f ", dataSpeed) ;
+      printf ("|   %8.5f ", (timePerTransaction - perfectTimePerTransaction) * 1000.0) ;
+      printf ("|\n") ;
+
+    }
+
+    close (myFd) ;
+    printf ("+-------+--------+----------+----------+-----------+------------+\n") ;
+    printf ("\n") ;
+  }
+
+  return 0 ;
+}
+==============================================================
+
+```
 
 
 ```
 
-root@linaro-alip:/# python3 spi_loopback.py
-
-spi_loopback.py:
-=============================================================================
-# Example Usage: Loopbacks data between SPI1 MISO and MOSI 100 times
-
-import mraa as m
-import random as rand
-
-# intialise SPI
-dev = m.Spi(m.TINKERBOARD_2_SPI1)
-
-for x in range(0,100):
-    txbuf = bytearray(4)
-    for y in range(0,4):
-        txbuf[y] = rand.randrange(0, 256)
-
-    print("txbuf=",txbuf)
-
-    # send and receive data through SPI
-    rxbuf = dev.write(txbuf)
-    print("rxbuf=",rxbuf)
-    if rxbuf != txbuf:
-        print("Data mismatch!")
-        exit(1)
-============================================================================
+1. Compiler sample code by wiringPi library and then get the piSpeed binary file
+   $ gcc -o spiSpeed spiSpeed.c -lwiringPi
+2. Execute the spiSpeed file to get the RTC time
+   $ ./spiSpeed
++-------+--------+----------+----------+-----------+------------+
+|   MHz |   Size | mS/Trans |      TpS |    Mb/Sec | Latency mS |
++-------+--------+----------+----------+-----------+------------+
+|     1 |      1 |    0.170 |   5882.4 |   0.04488 |    0.16200 |
+|     1 |      2 |    0.220 |   4545.5 |   0.06936 |    0.20400 |
+|     1 |      4 |    0.230 |   4347.8 |   0.13269 |    0.19800 |
+|     1 |      8 |    0.230 |   4347.8 |   0.26537 |    0.16600 |
+|     1 |     16 |    0.430 |   2325.6 |   0.28388 |    0.30200 |
+|     1 |     32 |    0.410 |   2439.0 |   0.59546 |    0.15400 |
+|     1 |     64 |    0.910 |   1098.9 |   0.53657 |    0.39800 |
+|     1 |    128 |    1.650 |    606.1 |   0.59186 |    0.62600 |
+|     1 |    256 |    3.470 |    288.2 |   0.56286 |    1.42200 |
+|     1 |    512 |    6.610 |    151.3 |   0.59096 |    2.51400 |
+|     1 |   1024 |   12.590 |     79.4 |   0.62053 |    4.39800 |
+|     1 |   2048 |   24.540 |     40.7 |   0.63672 |    8.15600 |
+|     1 |   4096 |   48.750 |     20.5 |   0.64103 |   15.98200 |
+|     1 |   8192 SPI failure: Message too long
++-------+--------+----------+----------+-----------+------------+
+....
 
 ```
 
--> Uart
+[spiSpeed.zip](https://github.com/TinkerBoard/TinkerBoard/files/8113157/spiSpeed.zip)
 
-->    Firstly, modify the /boot/config.txt file as following and then reboot to enable UART0 and UART4.
+Reference for the wiringPi API: http://wiringpi.com/reference/spi-library/
 
 
+**Uart wiringPi for C library**: 
+
+* Firstly, modify the /boot/config.txt file as following and then reboot to enable UART0 and UART4.
 
 
 ```
@@ -957,110 +964,116 @@ intf:uart4=on
 ```
 
 
+* Compiler the followng sample codes by Uart cable
 
--> mraa-uart tools
+
+```
+
+1. Test the Uart0 TX/RX by Sample codes /usr/local/share/gpio_lib_c_rk3399/examples/serialTest.c
+==============================================================
+/*
+ * serialTest.c:
+ *	Very simple program to test the serial port. Expects
+ *	the port to be looped back to itself
+ *
+ * Copyright (c) 2012-2013 Gordon Henderson. 
+ ***********************************************************************
+ * This file is part of wiringPi:
+ *	https://projects.drogon.net/raspberry-pi/wiringpi/
+ *
+ *    wiringPi is free software: you can redistribute it and/or modify
+ *    it under the terms of the GNU Lesser General Public License as published by
+ *    the Free Software Foundation, either version 3 of the License, or
+ *    (at your option) any later version.
+ *
+ *    wiringPi is distributed in the hope that it will be useful,
+ *    but WITHOUT ANY WARRANTY; without even the implied warranty of
+ *    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ *    GNU Lesser General Public License for more details.
+ *
+ *    You should have received a copy of the GNU Lesser General Public License
+ *    along with wiringPi.  If not, see www.gnu.org="">.
+ ***********************************************************************
+ */
+
+#include 
+#include 
+#include 
+
+#include 
+#include 
+
+int main ()
+{
+  int fd ;
+  int count ;
+  unsigned int nextTime ;
+
+  if ((fd = serialOpen ("/dev/ttyS0", 115200)) < 0)
+  {
+    fprintf (stderr, "Unable to open serial device: %s\n", strerror (errno)) ;
+    return 1 ;
+  }
+
+  if (wiringPiSetup () == -1)
+  {
+    fprintf (stdout, "Unable to start wiringPi: %s\n", strerror (errno)) ;
+    return 1 ;
+  }
+
+  nextTime = millis () + 300 ;
+
+  for (count = 0 ; count < 256 ; )
+  {
+    if (millis () > nextTime)
+    {
+      printf ("\nOut: %3d: ", count) ;
+      fflush (stdout) ;
+      serialPutchar (fd, count) ;
+      nextTime += 300 ;
+      ++count ;
+    }
+
+    delay (3) ;
+
+    while (serialDataAvail (fd))
+    {
+      printf (" -> %3d", serialGetchar (fd)) ;
+      fflush (stdout) ;
+    }
+  }
+
+  printf ("\n") ;
+  return 0 ;
+}
+
+==============================================================
+
+```
 
 
 
 ```
 
-Check mraa-gpio tool functions
-root@linaro-alip:/# mraa-uart --help
-Usage: mraa-uart { list | dev device } [ baud bps ] [ databits d ] [ parity p ] [ stopbits s ] [ ctsrts mode ] [ send string ] [ recv timeout ] [ show ]
-
-Simple tool to test UART functionality. Needs either list or dev arguments, the others are optional
-   list     : lists uarts on the system (non intrusive)
-   dev      : select uart device, can be by name, by device name or by index (as listed in list)
-   baud     : set the baudrate to given parameter, in bits per second
-   parity   : set parity mode to given parameter - can be E, O, or N
-   stopbits : set the number of stopbits - can be 1 or 2
-   ctsrts   : set CTS/RTS flow control to either on or off
-   send     : transmits a string
-   recv     : reads data on uart for timeout seconds, and displays the result on stdout
-   show     : show settings of selected uart
+1. Compiler sample code by wiringPi library and then get the serialTest binary file
+   $ gcc -o serialTest serialTest.c -lwiringPi
+2. Execute the serialTest file to test Uart TX/RX
+   $ ./serialTest
+   -> Device log for RX
+      "Out:  17:  ->  53 ->  53 ->  53 ->  53 ->  53 ->  53 ->  53 ->  52 ->  52 ->  52 ->  52 ->"
+   -> PC putty log for TX
+      "123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}..."
 
 ```
 
-
-```
-
-List UART device infromation by mraa-uart
-root@linaro-alip:/# mraa-uart --help
-0. /dev/ttyS0   <undefined>       115200 8N1 (none) (none) 
-1. /dev/ttyS4   <undefined>         9600 8N1 (none) XONXOFF
-
-```
+[serialTest.zip](https://github.com/TinkerBoard/TinkerBoard/files/8113170/serialTest.zip)
 
 
-```
-Test UART0 TX and RX with UART cable and putty app.
-// Wait 10 seconds to listen the "HELLO" String from the Host putty.
-root@linaro-alip:/# mraa-uart dev 0 baud 115200 recv 10
-H
-E
-L
-L
-O
-
-// The Host putty console will print "HELLO_SEND" messages.
-root@linaro-alip:/# mraa-uart dev 0 baud 115200 send HELLO_SEND
-
-```
-
-![MRAA_UART_PUTTY](https://user-images.githubusercontent.com/89904531/154967679-3ffe2a70-ccc0-4305-bd97-475f993c4d56.png)
+Reference for the wiringPi API: http://wiringpi.com/reference/serial-library/
 
 
 
--> Python3 API
 
-
-
-```
-
-Test UART0 interface by python3 mraa API.
-root@linaro-alip:/# python3 uart_send_write.py
-
-uart_send_write.py:
-=============================================================================
-# Example Usage: Sends some info messages in the form of bytearray and strings
-#                along with `X` flag and prints the response from other end.
-#                This example requires uart_receiver.py to be running on the
-#                other end.
-
-import mraa
-import sys
-
-sys.stdout.write("Initializing UART...")
-u = mraa.Uart(mraa.TINKERBOARD_2_UART0)
-print("...done")
-
-print("Setting UART parameters: baudrate 115200, 8N1, no flow control")
-u.setBaudRate(115200)
-u.setMode(8, mraa.UART_PARITY_NONE, 1)
-#u.setFlowcontrol(False, False)
-
-msg_b = bytearray("Hello, mraa byte array!", "ascii")
-print("Sending message as a byte array: '{0}'".format(msg_b))
-u.write(msg_b)
-# Make sure the message gets out to the line.
-# It's generally unnecessary (and performance-degrading) to do this explicitly,
-# UART driver normally takes care of that, but it may be useful with specific
-# half-duplex endpoints, like Dynamixel servos.
-u.flush()
-
-print("...sent, awaiting response...")
-while True:
-    if u.dataAvailable():
-        # We are doing 1-byte reads here
-        data_byte = u.readStr(1)
-        print(data_byte)
-
-        # Just a two-way half-duplex communication example, "X" is a flag
-        if data_byte == "X":
-            u.writeStr("Yes, master!")
-=============================================================================
-
-```
 
 
 
