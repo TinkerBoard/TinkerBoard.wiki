@@ -1138,6 +1138,188 @@ Reference for the wiringPi API: http://wiringpi.com/reference/serial-library/
 
 
 
+**Mraa library for android**:
+
+The IO mapping can be found at: https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2s
+
+Android Archive file for the IO interface of 40 pin on ASUS Tinker Board 2: 
+[mraa-2.2.0.zip](https://github.com/TinkerBoard/TinkerBoard/files/8113275/mraa-2.2.0.zip)
+
+The Sample codes of Mraa API for Tinker Board 2:
+[Android-MraaDemo_tinkerboard2.zip](https://github.com/TinkerBoard/TinkerBoard/files/8113283/Android-MraaDemo_tinkerboard2.zip)
+
+The apk of Mraa API for Tinker Board 2:
+[Android-MraaDemo_tinkerboard2_APK.zip](https://github.com/TinkerBoard/TinkerBoard/files/8113319/Android-MraaDemo_tinkerboard2_APK.zip)
+
+
+
+* Class
+
+| class | constructor | class | constructor |
+| --- | --- | --- | --- |
+| Gpio | Gpio(int pin_index) | Pwm | Pwm (int pin_index) |
+| I2c | I2c (int i2c_index) | Uart | Uart(int uart_index) | 
+| Spi | Spi (int spi_index)	| --- | --- | 
+
+
+* Index Class
+
+-GPIO
+
+| Tinker Board | Field | Index Value |
+|--- | --- | --- |
+| Tinker Board | TINKERBOARD_PIN3	 | 3 |
+| Tinker Board | TINKERBOARD_PIN3	 | 5 |
+| Tinker Board | TINKERBOARD_PIN3	 | 7 |
+| Tinker Board | TINKERBOARD_PIN3	 | 8 |
+| Tinker Board | TINKERBOARD_PIN3	 | 10 |
+| Tinker Board | TINKERBOARD_PIN3	 | 11 |
+| Tinker Board | TINKERBOARD_PIN3	 | 12 |
+| Tinker Board | TINKERBOARD_PIN3	 | 13 |
+| Tinker Board | TINKERBOARD_PIN3	 | 15 |
+| Tinker Board | TINKERBOARD_PIN3	 | 16 |
+| Tinker Board | TINKERBOARD_PIN3	 | 18 |
+| Tinker Board | TINKERBOARD_PIN3	 | 19 |
+| Tinker Board | TINKERBOARD_PIN3	 | 21 |
+| Tinker Board | TINKERBOARD_PIN3	 | 22 |
+| Tinker Board | TINKERBOARD_PIN3	 | 23 |
+| Tinker Board | TINKERBOARD_PIN3	 | 24 |
+| Tinker Board | TINKERBOARD_PIN3	 | 26 |
+| Tinker Board | TINKERBOARD_PIN3	 | 27 |
+| Tinker Board | TINKERBOARD_PIN3	 | 28 |
+| Tinker Board | TINKERBOARD_PIN3	 | 29 |
+| Tinker Board | TINKERBOARD_PIN3	 | 31 |
+| Tinker Board | TINKERBOARD_PIN3	 | 32 |
+| Tinker Board | TINKERBOARD_PIN3	 | 33 |
+| Tinker Board | TINKERBOARD_PIN3	 | 35 |
+| Tinker Board | TINKERBOARD_PIN3	 | 36 |
+| Tinker Board | TINKERBOARD_PIN3	 | 37 |
+| Tinker Board | TINKERBOARD_PIN3	 | 38 |
+| Tinker Board | TINKERBOARD_PIN3	 | 40 |
+
+
+
+-I2C
+
+| TinkerBoard2I2C |	Field |	Index Value | The Uart Interface |
+|--- | --- | --- | --- |
+| TinkerBoard2I2C | TINKERBOARD_2_I2C6 | 0 | I2c6 |
+| TinkerBoard2I2C | TINKERBOARD_2_I2C7 | 1 | I2c7 |
+
+
+
+-SPI
+
+| TinkerBoard2UART | Field | Index Value | The Uart Interface |
+|--- | --- | --- | --- |
+| TinkerBoard2UART | TINKERBOARD_2_SPI1 | 0 | Spi1 |
+| TinkerBoard2UART | TINKERBOARD_2_SPI5 | 1	| Spi5 |
+ 
+
+-UART
+
+| TinkerBoard2UART | Field | Index Value | The Uart Interface |
+|--- | --- | --- | --- |
+| TinkerBoard2UART | TINKERBOARD_2_UART0 | 0 | uart0 |
+| TinkerBoard2UART | TINKERBOARD_2_UART4 | 1 | uart4 |
+
+
+
+
+* The mraa API Class for Android
+
+
+
+
+- Gpio
+	      
+| Methods | Parameter | Description | Return |
+| --- | --- | --- | --- |
+| dir(Dir dir) | Dir | Set input/output | Result | 
+| readDir() | void | Read input/output dir | Dir |
+| read() | void | Set input and read gpio value | 0/1 |
+| write(int v) | 0/1 | Set output value | Result |
+
+
+
+
+- I2c
+
+| Methods | Parameter | Description | Return |
+| --- | --- | --- | --- |
+| address(short a) | 0x00-0xFF | Set i2c address | Result |
+| readByte() | void | Read a byte data form i2c  |	short |
+| writeByte(short b) | Mode | Write a byte data to i2c | Result |
+| read(byte[] buf) | byte[] | Read a byte[] data form i2c | read size |
+| write(byte[] buf)	byte[] | Write a byte[] data to i2c | Result | 
+| readReg(short a) | 0x00-0xFF | Read a byte data form i2c addr | short |
+| writeReg(short a, short d) | 0x00-0xFF, 0x00-0xFF| Write a byte data to i2c addr | Result
+| readWordReg(short a) | 0x00-0xFF | Read a byte[2] data form i2c addr | int |
+| writeWordReg(short a, int d) | 0x00-0xFF, 0x0000-0xFFFF | Write a byte[2] data to i2c addr | Result
+| readBytesReg(short a, byte[] b) | 0x00-0xFF, byte[] | Read a byte[] data form i2c addr | int
+
+
+
+
+- Pwm
+
+| Methods | Parameter | Description | Return |
+| --- | --- | --- | --- |
+| period(float s) | 0.0001 - 2.147483 | Set pwm period | Result |
+| period_ms(int m) | 1 - 2147 | Set pwm period | Result | 
+| period_us(int u) | 1 - 2147483 | Set pwm period | Result |
+| pulsewidth(float s) | 0.0001 - 2.147483 | Set pwm duty | Result |
+| pulsewidth_ms(int m) | 1 - 2147 | Set pwm duty | Result |
+| pulsewidth_us(int u) | 1 - 2147483 | Set pwm duty | Result |
+| max_period() | void | Get pwm max period | int(us) |
+| min_period() | void | Get pwm min period | int(us) |
+| read() | void | Get pwm period/duty | 0.0 - 1.0 |
+| write(float p) | 0.0 - 1.0 | Set pwm period/duty percentage | Result |
+| enable(boolean e) | true/false | dis/enable pwm | Result | 
+
+
+
+
+- Spi
+
+| Methods | Parameter | Description | Return |
+| --- | --- | --- | --- |
+| defaultConfig() | void | Set mraa default config (mode0,lsb=0,bits=8) | Result |
+| mode(Spi_Mode m) | void | Set spi mode | Result |
+| frequency(int f) | int | Set spi frequency max=48000000 | Result |
+| lsbmode(boolean l) | true/false | Set spi lsmode | Result |
+| bitPerWord(long b) | 8/16 | Set spi bit_pre_word | Result |
+| writeByte(short a) | 0x00-0xFF | Write a byte data to spi | int(recv data) |
+| writeWord(int a) | 0x0000-0xFFFF | Write a byte[2] data to spi | int(recv data) |
+| write(byte[] b) | byte[] | Write a byte[] data to spi | byte[](recv data) |
+
+
+
+- Uart
+
+| Methods | Parameter | Description | Return |
+| --- | --- | --- | --- |
+| defaultConfig() | void | Set mraa default config (9600 8N1, no echo or special character) | Result |
+| setBaudRate(long b) | long | Set uart baudrate max=150000000 | Result |
+| setMode(int bytesize, UartParity parity, int stopbits) | int | Set the transfer mode | Result |
+| setFlowcontrol(boolean xonxoff, boolean rtscts) | true/false | Set the flowcontrol | Result |
+| setTimeout(int read, int write, int interchar) | -1 - int_max | Set the timeout for read and write operations | Result |
+| setNonBlocking(boolean b) | true/false | Set the blocking state for write operations | Result |
+| sendBreak(int b) | 0 - max_int | Send a break to the device. | Result |
+| flush() | void | Flush the outbound data. | Result |
+| dataAvailable() | void | Check to see if data is available on the device for reading, return immediately | boolean
+| dataAvailable(long timeout) | 1 - int_max | Check to see if data is available on the device for reading and time out | boolean |
+| readStr(int length) | 1 - int_max | Read bytes from the device into a String object | String |
+| writeStr(String s) | String | Write bytes in String object to a device | int |
+| read(byte[] data) | byte[] | Check to see if data is available on the device for reading and time out | int(read size) |
+| wrtie(byte[] data) | byte[] | Check to see if data is available on the device for reading and time out | int(write size) |
+
+
+
+
+
+
+
 
 
 ## How to control the reserved LED? 
