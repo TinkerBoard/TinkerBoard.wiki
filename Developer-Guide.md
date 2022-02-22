@@ -463,7 +463,7 @@ If you want to test the network connection, can use "Run PING test command" to r
 1. In Launcher, You can find the Settings icon. Go to Settings and click "About tablet".
 2. Continuously click 7 times the preference of “Kernel version” and will get into AsusDebugger. When clicking, the Toast will be shown up the remaining times. (P.S. There is a quick way. Please see Section 6.)
 
-![AsusDebugger_1](https://user-images.githubusercontent.com/89904531/155086282-a91a0c83-9e5c-4ede-8921-8e14475b7cf1.png)
+![AsusDebugger_1](https://user-images.githubusercontent.com/89904531/155087412-5a3b1274-e32f-4a20-b986-a66638f51a38.png)
 
 
 **2. Set the configuration of logs**:
