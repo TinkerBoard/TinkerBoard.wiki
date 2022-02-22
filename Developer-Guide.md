@@ -221,45 +221,45 @@ confirm the size -- After setting the size, click “Resize/Move”. (This step 
 
     a. Install gparted package
 
-        `$ sudo apt-get install gparted`
+    `$ sudo apt-get install gparted`
 
     b. Launch Gparted app
     
-        ![image](https://user-images.githubusercontent.com/5523365/155053845-9c0bcbc4-c1c4-4d5f-a4c8-6ca0adeee724.png)
+    ![image](https://user-images.githubusercontent.com/5523365/155053845-9c0bcbc4-c1c4-4d5f-a4c8-6ca0adeee724.png)
 
     c. It would pop-up a dialog to request the authentication below, then enter the password “linaro”.
 
-        ![image](https://user-images.githubusercontent.com/5523365/155054319-65f7b04e-f36b-40fd-a0af-09970fa428f7.png)
+    ![image](https://user-images.githubusercontent.com/5523365/155054319-65f7b04e-f36b-40fd-a0af-09970fa428f7.png)
 
     d. Following steps to resize rootfs through GParted
 
-        Select partition to /dev/mmcblk1
-            ![image](https://user-images.githubusercontent.com/5523365/155054863-a8e0c844-7deb-42e5-b409-394dae1ed7df.png)
+    Select partition to /dev/mmcblk1
 
-        Click Right-key on /dev/mmcblk1p9, then click “unmount”
+    ![image](https://user-images.githubusercontent.com/5523365/155054863-a8e0c844-7deb-42e5-b409-394dae1ed7df.png)
 
-            ![image](https://user-images.githubusercontent.com/5523365/155056627-c1039256-3a19-4a88-8d13-baebe417ec6c.png)
+    Click Right-key on /dev/mmcblk1p9, then click “unmount”
 
-        Click Resize button
+    ![image](https://user-images.githubusercontent.com/5523365/155056627-c1039256-3a19-4a88-8d13-baebe417ec6c.png)
 
-            
-            ![image](https://user-images.githubusercontent.com/5523365/155056684-7dab6a00-ddf4-4614-8e07-e4c2baf118fc.png)
-
-        You can set the new size for this partition, ex: resize rootfs size to 10GB
-
-            ![image](https://user-images.githubusercontent.com/5523365/155056753-c7bbc390-071f-41ee-9269-c1684513d0ec.png)
-
-        After setting the size, click “Resize/Move” button.
-
-        Click “Apply” button.
+    Click Resize button
     
-            ![image](https://user-images.githubusercontent.com/5523365/155057246-9b70cb10-5efb-4892-8418-57c1439a0fda.png)
+    ![image](https://user-images.githubusercontent.com/5523365/155056684-7dab6a00-ddf4-4614-8e07-e4c2baf118fc.png)
 
-        Pop-up a warning, and click “Apply” to execute resize.
+    You can set the new size for this partition, ex: resize rootfs size to 10GB
 
-            ![image](https://user-images.githubusercontent.com/5523365/155057357-02553b0d-c10d-41f2-b2f6-20abca112cae.png)
+    ![image](https://user-images.githubusercontent.com/5523365/155056753-c7bbc390-071f-41ee-9269-c1684513d0ec.png)
 
-        Finally, the rootfs capacity was resized from 14.37GB to 10GB
+    After setting the size, click “Resize/Move” button.
+
+    Click “Apply” button.
+    
+    ![image](https://user-images.githubusercontent.com/5523365/155057246-9b70cb10-5efb-4892-8418-57c1439a0fda.png)
+
+    Pop-up a warning, and click “Apply” to execute resize.
+
+    ![image](https://user-images.githubusercontent.com/5523365/155057357-02553b0d-c10d-41f2-b2f6-20abca112cae.png)
+
+    Finally, the rootfs capacity was resized from 14.37GB to 10GB
 
     e. Power off Tinker Board 2S, then remove the Micro SD card.
 
