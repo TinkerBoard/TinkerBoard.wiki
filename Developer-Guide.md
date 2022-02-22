@@ -531,7 +531,8 @@ PS. GPU usage cannot be shown on Tinker Board.
 ### ASUS Debugger v3.11 (Android 11 on Tinker Board S and Tinker Board 2S)
 
 **This instruction describes behaviors with the version AsusDebugger v3.11 (supports Android 11)**
-**1. Start AsusDebugger**:  
+
+**1. Start AsusDebugger**:
 You CAN’T find AsusDebugger icon in Launcher, now. Please get into it from "Setting" Application
 1. In Launcher, You can find Setting APK. Click to start Settings.
 2. Click “About tablet” on the bottom of the list of the preference.
