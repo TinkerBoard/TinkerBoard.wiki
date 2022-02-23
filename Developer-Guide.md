@@ -719,7 +719,7 @@ intf:i2c6=on
 #intf:test_clkout2=off
 
 ```
-*    Compiler the followng sample codes for DS3231 RTC device
+*    Compiler the following sample codes for DS3231 RTC device
 
 ```
 1. Sample codes ds3231.c
@@ -819,7 +819,7 @@ intf:fiq_debugger=on
 
 ```
 
-* Compiler the followng sample codes for SPI interface
+* Compiler the following sample codes for SPI interface
 
 
 ```
@@ -943,7 +943,7 @@ intf:spi5=on
 ```
 
 
-* Compiler the followng sample codes for SPI interface
+* Compiler the folloiwng sample codes for SPI interface
 
 
 ```
@@ -1130,7 +1130,7 @@ intf:uart4=on
 ```
 
 
-* Compiler the followng sample codes by Uart cable
+* Compiler the following sample codes by Uart cable
 
 
 ```
