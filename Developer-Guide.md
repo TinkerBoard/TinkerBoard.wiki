@@ -1495,7 +1495,7 @@ Applications can be automatically started in a couple of ways:
 
 1. Via GUI
 
-    a. Click “Default applications for LXSession” from start manu.
+    a. Click “Default applications for LXSession” from start menu.
 
     Startup → Preferences → Default applications for LXSession
 
