@@ -113,6 +113,10 @@ The image which is able to be flashed to the board via UMS mode will be stored a
 
 ./rockdev/Image-WW_Tinker_Board_2/WW_Tinker_Board_2-raw.img
 
+
+***
+
+
 ### **Tinker Board 2/S**
 
 #### For Android 11
@@ -184,11 +188,18 @@ The image which is able to be flashed to the board via UMS mode will be stored a
     $ sudo reboot
     ```
 
+***
+
+
 ## How to check image version?
 
 You can execute the following command to get the version of the image:
 
 `$ cat /etc/version`
+
+
+***
+
 
 
 ## How to get the SN? 
@@ -202,6 +213,7 @@ For Tinker Board 2S
 
 
 
+***
 
 
 ## Get log file thru adb
@@ -224,6 +236,12 @@ Reference:
 https://developer.android.com/studio/command-line/adb
 
 https://developer.android.com/studio/command-line/logcat
+
+
+
+***
+
+
 
 ## Resize image/partitions for customers production
 
@@ -314,6 +332,12 @@ confirm the size -- After setting the size, click “Resize/Move”. (This step 
  8. Now, this eMMC is ready to be created as an image by dd/Win32DiskImager/Etcher.
  9. Then the created image could be restored back to the whole storage of the next board, without resizing the capacity again.
 
+
+
+***
+
+
+
 ### For Tinker Board 2S
 
 1. Requirement: 
@@ -376,6 +400,10 @@ confirm the size -- After setting the size, click “Resize/Move”. (This step 
 
     e. Power off Tinker Board 2S, then remove the Micro SD card.
 
+
+***
+
+
 ## How to use Serial console? Debug?
 
 ### Tinker Board (S)
@@ -402,6 +430,10 @@ confirm the size -- After setting the size, click “Resize/Move”. (This step 
 
 
 
+***
+
+
+
 ### Tinker Board 2/S
 
 1.  Prepare an USB to TTL(UART) cable
@@ -415,6 +447,12 @@ confirm the size -- After setting the size, click “Resize/Move”. (This step 
     c. Connect GND pin on the converter to Tinker Board 2.
 
     ![image](https://user-images.githubusercontent.com/5523365/154926945-29259782-8593-4dfc-91a2-62a1a485c44d.png)
+
+
+
+***
+
+
 
 ## Setting up a serial port console on Tinker Board 2S
 
@@ -432,7 +470,13 @@ Hardware:
 
 ![TinkerBoard2S_serialportconsole_2](https://user-images.githubusercontent.com/89904531/154972496-06c7b06d-6c68-4793-9126-cfc155e5fdf8.png)
 
-4.	Click the Open button on Putty and power the board, and some boot logs will be printed on Putty from PC:
+4.	Click the Open button on Putty and power the board, and some boot logs will be printed on Putty from PC
+
+
+
+
+***
+
 
 
 ## How to use adb? 
@@ -461,6 +505,12 @@ Hardware:
 
 Please visit Android's official website for more information: https://developer.android.com/studio/command-line/adb
 
+
+
+***
+
+
+
 ## Get log files through adb
 
 For Logcat:
@@ -478,6 +528,12 @@ Logcat will save as kernel.txt
 Reference:
 https://developer.android.com/studio/command-line/adb
 https://developer.android.com/studio/command-line/logcat
+
+
+
+***
+
+
 
 ## How to use AsusDebugger? 
 
@@ -735,6 +791,10 @@ If detect the device is rebooted, there is a full-screen floating window shown a
 
 
 
+***
+
+
+
 ## How to use power manager APP? 
 
 CPU(A17) Governor setting is in `/sys/devices/system/cpu/cpufreq/policy0/scaling_governor`, use '**echo**' to change.
@@ -750,6 +810,12 @@ GPU(T76X) Governor setting: `/sys/class/devfreq/ffa30000.gpu/governor`
 `GPU maximum frequency: /sys/class/devfreq/ffa30000.gpu/max_fre`q
 
 Note: Check available parameter for GPU(T76X) in `/sys/class/devfreq/ffa30000.gpu` before setting.
+
+
+
+***
+
+
 
 ## Changing the Android Boot Animation
 This instruction is applicable for Tinker Board, Tinker Board S Tinker Board R2.0, Tinker Board 2S with Android 11 OS
@@ -772,6 +838,13 @@ This instruction is applicable for Tinker Board, Tinker Board S Tinker Board R2.
 
       ```
 4.	After reboot, you can get your own Android boot animation.
+
+
+
+***
+
+
+
 
 ## Changing the Boot Logo
 
@@ -801,6 +874,12 @@ b.   Use the following command install app: `$ adb install TinkerConfig_1.0.2_20
 ![Tinker Board 2_ChangeBootLogo_4](https://user-images.githubusercontent.com/89904531/154982511-9e8227f8-8fbf-4e8a-bcc3-d3d2e816b20f.png)
 
 6. Reboot the device, and you can get your own boot logo.
+
+
+
+***
+
+
 
 ## How to configure GPIO as an individual function and the function work? 
 **Tinker Board and Tinker Board S**: 
@@ -1838,6 +1917,9 @@ Reference for the wiringPi API: http://wiringpi.com/reference/serial-library/
 
 
 
+***
+
+
 
 
  ### **Mraa library for android**
@@ -2021,6 +2103,8 @@ The apk of Mraa API for Tinker Board 2:
 
 
 
+***
+
 
 
 
@@ -2033,6 +2117,13 @@ The apk of Mraa API for Tinker Board 2:
 * Bright off the reserved led
 
     echo 0 > /sys/devices/platform/gpio-leds/leds/led1-led/brightness
+
+
+
+***
+
+
+
 
 ## How to set WIFI as a Hotspot 
    1. Install dnsmasq & hostapd package: 
@@ -2085,6 +2176,10 @@ The apk of Mraa API for Tinker Board 2:
        `deny_mac_file=/etc/hostapd/hostapd.deny` 
 
        After modify hostapd.conf, you need to disable / re-enable softap again.
+
+
+
+***
 
 
 
