@@ -74,7 +74,7 @@ Go to to the directory where you have downloaded the Android source and execute 
     ./docker_builder/docker-builder-run.sh
 Once it is done. You are in the shell of this newly started Docker container and you are ready to build Android.
 
-Android N for Tinker Board (S) and Tinker Board (S) R2.0:
+**Android N for Tinker Board (S) and Tinker Board (S) R2.0:**
 
     ./build.sh
 
