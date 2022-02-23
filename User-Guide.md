@@ -156,7 +156,7 @@ WiringPi Python: https://github.com/TinkerBoard/gpio_lib_python
 
 C is a general-purpose, imperative computer programming language, supporting structured programming, lexical variable scope and recursion, while a static type system prevents many unintended operations.
 
-Ps: The GPIO WiringPi for C library has been installed in Tinker Board 2S by defult. Step 1 and 2 can be ignored.
+Ps: The GPIO WiringPi for C library has been installed in Tinker Board 2S by default. Step 1 and 2 can be ignored.
 
 1. Navigate to folder
 
@@ -241,7 +241,7 @@ To run the newly compiled led run the command ‘`sudo ./blink`’
 
 Python is a programming language that lets you work quickly and integrate systems more effectively.
 
-Ps: The GPIO WiringPi for Python library has been installed in Tinker Board 2S by defult. Step 1 and 2 can be ignored.
+Ps: The GPIO WiringPi for Python library has been installed in Tinker Board 2S by default. Step 1 and 2 can be ignored.
 
 1. Please refer to the pin mapping table above
 
