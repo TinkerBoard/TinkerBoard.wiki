@@ -803,14 +803,500 @@ b.   Use the following command install app: `$ adb install TinkerConfig_1.0.2_20
 6. Reboot the device, and you can get your own boot logo.
 
 ## How to configure GPIO as an individual function and the function work? 
+**Tinker Board and Tinker Board S**: 
+   * The IO mapping can be found at: https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-and-tinker-board-s
+
 **Tinker Board 2S**: 
    * The IO mapping can be found at: https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2s
 
-### ****WiringPi C library for Debian**** 
+
+### ****WiringPi C library for Debian (Tinker Board and Tinker Board S)****
 
 **I2C WiringPi for C library for Debian**
 
-Firstly, modify the /boot/config.txt file as following and then reboot to enable I2C6 (wiringPi only support 1 I2C interface).
+* Firstly, modify the /boot/config.txt file as following and then reboot to enable I2C6 (wiringPi only support 1 I2C interface).
+
+```
+##### Hardware Interface Config #######
+Note: fiq_debugger and uart3 use the same pin. Set fiq_debugger first while bb oth on. ##
+## Note: uart4 and spi0 are the same pins. Set the latter one while both on. ##
+## Note: uart2 is the same pins to pwm2 and pwm3. Set the latter one while both on. ##
+
+intf:fiq_debugger=on
+intf:i2c1=on
+intf:i2c4=on
+#intf:spi0=off
+#intf:spi2=off
+#intf:pwm2=off
+#intf:pwm3=off
+intf:pcm_i2s=on
+#intf:uart1=off
+#intf:uart2=off
+#intf:uart3=off
+#intf:uart4=off
+```
+
+*    Compiler the following sample codes for DS3231 RTC device
+
+```
+1. Sample codes ds3231.c
+==============================================================
+#include <wiringPi.h>
+#include <wiringPiI2C.h>  
+#include <stdio.h>
+ 
+#define DS3231_Address 0x68
+//seconds,minutes,hours,weekdays,days,months,yeas
+char  buf[]={0x00,0x00,0x22,0x06,0x27,0x12,0x19};
+char  *str[]  ={"SUN","Mon","Tues","Wed","Thur","Fri","Sat"};
+int fd,i;
+ 
+void pcf8563SetTime()
+{
+    for(i = 0;i < 7;i++)
+    {
+        wiringPiI2CWriteReg8(fd,i,buf[i]);
+    }
+}
+ 
+void pcf8563ReadTime() 
+{   
+    for(i = 0;i < 7;i++)
+    {
+        buf[i] = (char)wiringPiI2CReadReg8(fd,i);
+    }
+} 
+ 
+int main(int argc, char **argv)  
+{  
+    if(wiringPiSetup() < 0)return 1;  
+       fd = wiringPiI2CSetup(DS3231_Address);
+    printf("DS3231 Test Program ...\n\n"); 
+ 
+    pcf8563SetTime(); 
+    while(1)  
+    {  
+           pcf8563ReadTime();
+        buf[0] = buf[0]&0x7F; //sec
+        buf[1] = buf[1]&0x7F; //min
+        buf[2] = buf[2]&0x3F; //hour
+        buf[3] = buf[3]&0x07; //week
+        buf[4] = buf[4]&0x3F; //day
+        buf[5] = buf[5]&0x1F; //mouth
+        //year/month/day
+        printf("20%02x/%02x/%02x  ",buf[6],buf[5],buf[4]);
+        //hour:minute/second
+        printf("%02x:%02x:%02x  ",buf[2],buf[1],buf[0]);
+        //weekday
+        printf("%s\n",str[(unsigned char)buf[3]]);
+        delay(1000); 
+    } 
+    return 0;  
+}
+==============================================================
+```
+
+```
+1. Compiler sample code by wiringPi library and then get the ds3231 binary file
+   $ gcc -o ds3231 ds3231.c -lwiringPi -DTINKER_BOARD
+2. Execute the ds3231 file to get the RTC time
+   $ ./ds3231
+```
+
+Reference for the wiringPi API: http://wiringpi.com/reference/i2c-library/
+
+
+**Pwm wiringPi for C library**:
+
+* Firstly, modify the /boot/config.txt file as following and then reboot to enable PWM2 and PWM3.
+
+```
+##### Hardware Interface Config #######
+Note: fiq_debugger and uart3 use the same pin. Set fiq_debugger first while bb oth on. ##
+## Note: uart4 and spi0 are the same pins. Set the latter one while both on. ##
+## Note: uart2 is the same pins to pwm2 and pwm3. Set the latter one while both on. ##
+
+intf:fiq_debugger=on
+#intf:i2c1=off
+#intf:i2c4=off
+#intf:spi0=off
+#intf:spi2=off
+intf:pwm2=on
+intf:pwm3=on
+intf:pcm_i2s=on
+#intf:uart1=off
+#intf:uart2=off
+#intf:uart3=off
+#intf:uart4=off
+```
+
+
+* Compiler the following sample codes for SPI interface
+
+```
+1. Sample codes : gpio_lib_c/examples/pwm.c
+#include <wiringPi.h>
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <stdint.h>
+
+int main (void)
+{
+  int bright ;
+
+  printf ("Raspberry Pi wiringPi PWM test program\n") ;
+  wiringPiSetup();
+  pinMode (26, PWM_OUTPUT) ;
+  for (;;)
+  {
+    for (bright = 0 ; bright < 1024 ; bright=bright+4)
+    {
+      pwmWrite (26, bright) ;
+      delay (10) ;
+    }
+
+    for (bright = 1023 ; bright >= 0 ; bright=bright-4)
+    {
+      pwmWrite (26, bright) ;
+      delay (10) ;
+    }
+  }
+
+  return 0 ;
+}
+```
+
+```
+1. Compiler sample code by wiringPi library and then get the softPwm binary file
+   $ gcc -o pwm pwm.c -lwiringPi -DTINKER_BOARD
+2. Execute the pwm binary file to show led blinking.
+   $ ./pwm
+```
+
+
+**Spi wiringPi for C library**:
+
+* Firstly, modify the /boot/config.txt file as following and then reboot to enable UART1, UART2 and UART4.
+
+```
+##### Hardware Interface Config #######
+Note: fiq_debugger and uart3 use the same pin. Set fiq_debugger first while bb oth on. ##
+## Note: uart4 and spi0 are the same pins. Set the latter one while both on. ##
+## Note: uart2 is the same pins to pwm2 and pwm3. Set the latter one while both on. ##
+
+intf:fiq_debugger=on
+#intf:i2c1=off
+#intf:i2c4=off
+intf:spi0=on
+intf:spi2=on
+#intf:pwm2=off
+#intf:pwm3=off
+intf:pcm_i2s=on
+#intf:uart1=off
+#intf:uart2=off
+#intf:uart3=off
+#intf:uart4=off
+```
+
+* Compiler the following sample codes for SPI interface
+
+```
+1. Sample codes gpio_lib_c/examples/spiSpeed.c
+==============================================================
+/*
+ * spiSpeed.c:
+ *    Code to measure the SPI speed/latency.
+ *    Copyright (c) 2014 Gordon Henderson
+ ***********************************************************************
+ * This file is part of wiringPi:
+ *    https://projects.drogon.net/raspberry-pi/wiringpi/
+ *
+ *    wiringPi is free software: you can redistribute it and/or modify
+ *    it under the terms of the GNU Lesser General Public License as
+ *    published by the Free Software Foundation, either version 3 of the
+ *    License, or (at your option) any later version.
+ *
+ *    wiringPi is distributed in the hope that it will be useful,
+ *    but WITHOUT ANY WARRANTY; without even the implied warranty of
+ *    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ *    GNU Lesser General Public License for more details.
+ *
+ *    You should have received a copy of the GNU Lesser General Public
+ *    License along with wiringPi.
+ *    If not, see <http://www.gnu.org/licenses/&gt;.
+ ***********************************************************************
+ */
+
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <unistd.h>
+#include <stdint.h>
+#include <string.h>
+#include <errno.h>
+
+#include <wiringPi.h>
+#include <wiringPiSPI.h>
+
+#define    TRUE    (1==1)
+#define    FALSE    (!TRUE)
+
+#define    SPI_CHAN        0
+#define    NUM_TIMES       100
+#define    MAX_SIZE        (1024*1024)
+
+static int myFd ;
+
+
+void spiSetup (int speed)
+{
+  if ((myFd = wiringPiSPISetup (SPI_CHAN, speed)) < 0)
+  {
+    fprintf (stderr, "Can't open the SPI bus: %s\n", strerror (errno)) ;
+    exit (EXIT_FAILURE) ;
+  }
+}
+
+
+int main (void)
+{
+  int speed, times, size ;
+  unsigned int start, end ;
+  int spiFail ;
+  unsigned char *myData ;
+  double timePerTransaction, perfectTimePerTransaction, dataSpeed ;
+
+  if ((myData = malloc (MAX_SIZE)) == NULL)
+  {
+    fprintf (stderr, "Unable to allocate buffer: %s\n", strerror (errno)) ;
+    exit (EXIT_FAILURE) ;
+  }
+
+  wiringPiSetup () ;
+
+  for (speed = 1 ; speed <= 32 ; speed *= 2)
+  {
+    printf ("+-------+--------+----------+----------+-----------+------------+\n") ;
+    printf ("|   MHz |   Size | mS/Trans |      TpS |    Mb/Sec | Latency mS |\n") ;
+    printf ("+-------+--------+----------+----------+-----------+------------+\n") ;
+
+    spiFail = FALSE ;
+    spiSetup (speed * 1000000) ;
+    for (size = 1 ; size <= MAX_SIZE ; size *= 2)
+    {
+      printf ("| %5d | %6d ", speed, size) ;
+
+      start = millis () ;
+      for (times = 0 ; times < NUM_TIMES ; ++times)
+    if (wiringPiSPIDataRW (SPI_CHAN, myData, size) == -1)
+    {
+      printf ("SPI failure: %s\n", strerror (errno)) ;
+      spiFail = TRUE ;
+      break ;
+    }
+      end = millis () ;
+
+      if (spiFail)
+    break ;
+
+      timePerTransaction        = ((double)(end - start) / (double)NUM_TIMES) / 1000.0 ;
+      dataSpeed                 =  (double)(size * 8)    / (1024.0 * 1024.0) / timePerTransaction  ;
+      perfectTimePerTransaction = ((double)(size * 8))   / ((double)(speed * 1000000)) ;
+
+      printf ("| %8.3f ", timePerTransaction * 1000.0) ;
+      printf ("| %8.1f ", 1.0 / timePerTransaction) ;
+      printf ("| %9.5f ", dataSpeed) ;
+      printf ("|   %8.5f ", (timePerTransaction - perfectTimePerTransaction) * 1000.0) ;
+      printf ("|\n") ;
+
+    }
+
+    close (myFd) ;
+    printf ("+-------+--------+----------+----------+-----------+------------+\n") ;
+    printf ("\n") ;
+  }
+
+  return 0 ;
+}
+==============================================================
+```
+
+```
+1. Compiler sample code by wiringPi library and then get the piSpeed binary file
+   $ gcc -o spiSpeed spiSpeed.c -lwiringPi -DTINKER_BOARD
+2. Execute the spiSpeed file to get the RTC time
+   $ sudo ./spiSpeed
++-------+--------+----------+----------+-----------+------------+
+|   MHz |   Size | mS/Trans |      TpS |    Mb/Sec | Latency mS |
++-------+--------+----------+----------+-----------+------------+
+|     1 |      1 |    0.010 | 100000.0 |   0.76294 |    0.00200 |
+|     1 |      2 |    0.030 |  33333.3 |   0.50863 |    0.01400 |
+|     1 |      4 |    0.040 |  25000.0 |   0.76294 |    0.00800 |
+|     1 |      8 |    0.070 |  14285.7 |   0.87193 |    0.00600 |
+|     1 |     16 |    0.140 |   7142.9 |   0.87193 |    0.01200 |
+|     1 |     32 |    0.270 |   3703.7 |   0.90422 |    0.01400 |
+|     1 |     64 |    0.570 |   1754.4 |   0.85663 |    0.05800 |
+|     1 |    128 |    1.130 |    885.0 |   0.86421 |    0.10600 |
+|     1 |    256 |    2.250 |    444.4 |   0.86806 |    0.20200 |
+|     1 |    512 |    4.480 |    223.2 |   0.87193 |    0.38400 |
+|     1 |   1024 |    8.400 |    119.0 |   0.93006 |    0.20800 |
+|     1 |   2048 |   16.950 |     59.0 |   0.92183 |    0.56600 |
+|     1 |   4096 |   33.370 |     30.0 |   0.93647 |    0.60200 |
+|     1 |   8192 SPI failure: Message too long
++-------+--------+----------+----------+-----------+------------+
+
++-------+--------+----------+----------+-----------+------------+
+|   MHz |   Size | mS/Trans |      TpS |    Mb/Sec | Latency mS |
++-------+--------+----------+----------+-----------+------------+
+|     2 |      1 |    0.100 |  10000.0 |   0.07629 |    0.09600 |
+|     2 |      2 |    0.110 |   9090.9 |   0.13872 |    0.10200 |
+|     2 |      4 |    0.150 |   6666.7 |   0.20345 |    0.13400 |
+|     2 |      8 |    0.110 |   9090.9 |   0.55487 |    0.07800 |
+|     2 |     16 |    0.110 |   9090.9 |   1.10973 |    0.04600 |
+|     2 |     32 |    0.310 |   3225.8 |   0.78755 |    0.18200 |
+|     2 |     64 |    0.380 |   2631.6 |   1.28495 |    0.12400 |
+|     2 |    128 |    0.580 |   1724.1 |   1.68373 |    0.06800 |
+|     2 |    256 |    1.130 |    885.0 |   1.72843 |    0.10600 |
+|     2 |    512 |    2.260 |    442.5 |   1.72843 |    0.21200 |
+....
+```
+Reference for the wiringPi API: http://wiringpi.com/reference/spi-library/
+
+
+**Uart wiringPi for C library**:
+
+* Firstly, modify the /boot/config.txt file as following and then reboot to enable UART1, UART2 and UART4.
+
+```
+##### Hardware Interface Config #######
+Note: fiq_debugger and uart3 use the same pin. Set fiq_debugger first while bb oth on. ##
+## Note: uart4 and spi0 are the same pins. Set the latter one while both on. ##
+## Note: uart2 is the same pins to pwm2 and pwm3. Set the latter one while both on. ##
+
+intf:fiq_debugger=on
+#intf:i2c1=off
+#intf:i2c4=off
+#intf:spi0=off
+#intf:spi2=off
+#intf:pwm2=off
+#intf:pwm3=off
+intf:pcm_i2s=on
+intf:uart1=on
+intf:uart2=on
+#intf:uart3=off
+intf:uart4=on
+```
+
+
+* Compiler the following sample codes by Uart cable
+
+```
+1. Test the Uart1 TX/RX by Sample codes gpio_lib_c/examples/serialTest.c
+==============================================================
+/*
+ * serialTest.c:
+ *	Very simple program to test the serial port. Expects
+ *	the port to be looped back to itself
+ *
+ * Copyright (c) 2012-2013 Gordon Henderson. 
+ ***********************************************************************
+ * This file is part of wiringPi:
+ *	https://projects.drogon.net/raspberry-pi/wiringpi/
+ *
+ *    wiringPi is free software: you can redistribute it and/or modify
+ *    it under the terms of the GNU Lesser General Public License as published by
+ *    the Free Software Foundation, either version 3 of the License, or
+ *    (at your option) any later version.
+ *
+ *    wiringPi is distributed in the hope that it will be useful,
+ *    but WITHOUT ANY WARRANTY; without even the implied warranty of
+ *    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ *    GNU Lesser General Public License for more details.
+ *
+ *    You should have received a copy of the GNU Lesser General Public License
+ *    along with wiringPi.  If not, see .
+ ***********************************************************************
+ */
+
+#include <stdio.h>
+#include <string.h>
+#include <errno.h>
+
+#include <wiringPi.h>
+#include <wiringSerial.h>
+
+int main ()
+{
+  int fd ;
+  int count ;
+  unsigned int nextTime ;
+
+  if ((fd = serialOpen ("/dev/ttyS1", 115200)) < 0)
+  {
+    fprintf (stderr, "Unable to open serial device: %s\n", strerror (errno)) ;
+    return 1 ;
+  }
+
+  if (wiringPiSetup () == -1)
+  {
+    fprintf (stdout, "Unable to start wiringPi: %s\n", strerror (errno)) ;
+    return 1 ;
+  }
+
+  nextTime = millis () + 300 ;
+
+  for (count = 0 ; count < 256 ; )
+  {
+    if (millis () > nextTime)
+    {
+      printf ("\nOut: %3d: ", count) ;
+      fflush (stdout) ;
+      serialPutchar (fd, count) ;
+      nextTime += 300 ;
+      ++count ;
+    }
+
+    delay (3) ;
+
+    while (serialDataAvail (fd))
+    {
+      printf (" -> %3d", serialGetchar (fd)) ;
+      fflush (stdout) ;
+    }
+  }
+
+  printf ("\n") ;
+  return 0 ;
+}
+
+==============================================================
+1. Compiler sample code by wiringPi library and then get the serialTest binary file
+   $ gcc -o serialTest serialTest.c -lwiringPi -DTINKER_BOARD
+2. Execute the serialTest file to test Uart TX/RX
+   $ ./serialTest
+   -> Device log for RX
+      ...
+      "Out:  17:  ->  80 -> 117 -> 84 -> 84 -> 89"
+      "Out:  18:"
+      ...
+   -> PC putty log for TX
+      "...!"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}..."
+
+```
+
+Reference for the wiringPi API: http://wiringpi.com/reference/serial-library/
+
+
+***
+
+
+### ****WiringPi C library for Debian (Tinker Board 2S)**** 
+
+
+**I2C WiringPi for C library for Debian**
+
+* Firstly, modify the /boot/config.txt file as following and then reboot to enable I2C6 (wiringPi only support 1 I2C interface).
 
 ```
 ##### Hardware Interface Config #####
