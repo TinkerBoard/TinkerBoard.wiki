@@ -1,6 +1,6 @@
 ## Boot modes
 ### UMS mode
-The USB mass storage class is a USB function which can be used to export and share the storage. When the board is booted into the UMS mode, it shares the internal storage (eMMC) to the connected PC just like a hard drive connected to the PC. Then, the users can use the software such as balenaEtcher to flash the image into the internal storage (eMMC).
+The USB mass storage class is a USB function which can be used to export and share the storage. When the board is booted into the UMS mode, it shares the internal storage (eMMC) to the connected PC just like a hard drive connected to the PC. Then, the users can use the software such as [balenaEtcher](https://www.balena.io/etcher/) to flash the image into the internal storage (eMMC).
 
 The UMS function is implemented in u-boot. During the u-boot boot-up stage, it will check whether the board is connected to a PC or not. If connected to a PC, the board will enter UMS mode automatically. If not, the board will follow the boot priority to continue the boot process.
 
@@ -29,10 +29,10 @@ It would boot up to the RootFS.
 5. use either command dd or methods to flash new image file to eMMC(mmcblk1).
 
 ## Flash Image
-### This is general for all boards including Tinker Board (S).
+### This is general for Tinker Board (S), Tinker Board (S) R2.0 & Tinker Board 2 seires.
 You can use the software such as balenaEthcher to flash the images into the SD cards or the internal storage (eMMC) on the board when the board is booted into the UMS mode.
 
-1. Download the software from balena.io.
+1. Download the software from [balena.io](https://www.balena.io/etcher/).
 2. Run balenaEtcher and select the image file.
 3. Select the target.
 4. Click on Flash to start flashing.
@@ -41,58 +41,55 @@ Alternatively, you can also use the command dd. Run the following command, repla
 
     dd bs=4M if=/path/to/image of=/dev/sdx status=progress && sync
 
-### For Tinker Board 2/S
+### Booting from external Micro SD card
 
-1. Booting from external Micro SD card
+Requirement:
 
-    **Requirement:**
+• 1 x Micro SD card with at least 8GB capacity
 
-    • 1 x Micro SD card with at least 8GB capacity
+• 1 x Power supply
 
-    • 1 x 12~19V, DC 5.5/2.5 power supply
+• 1 x Monitor
 
-    • 1 x Monitor with HDMI™ cable or USB Type-C® (DP) cable
+• 1 x Keyboard and Mouse set
 
-    • 1 x Keyboard and Mouse set
+Setting Up:
 
-    **Setting Up:**
+1. Insert the micro SD card into a Windows® PC.
 
-    1. Insert the micro SD card into a Windows® PC.
+2. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the micro SD card using a third-party ISO software, such as Etcher.
 
-    2. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the micro SD card using 
-    a third-party ISO software, such as Etcher.
+4. Insert the bootable micro SD card into your Tinker Board, then connect the power supply, keyboard, mouse, and monitor to boot up.
 
-    3. Insert the bootable micro SD card into your Tinker Board 2 / Tinker Board 2S, then connect the power supply, keyboard, mouse, and monitor to boot up.
+### Booting  from  onboard  eMMC
 
-2. Booting  from  onboard  eMMC
+> NOTE: Booting from the onboard eMMC is only available for models with eMMC.
 
-    NOTE: Booting from the onboard eMMC is only available for Tinker Board 2S models with eMMC.
+Requirement:
 
-    **Requirement:**
+• 1 x USB cable with data transfer function (Micro USB or Type-C®, by SKU)
 
-    • 1 x USB Type-C® cable with data transfer function
+• 1 x Power supply
 
-    • 1 x 12~19V, DC 5.5/2.5 power supply
+• 1 x Monitor
 
-    • 1 x Monitor with HDMI™ cable or USB Type-C® (DP) cable
+• 1 x Keyboard and Mouse set
 
-    • 1 x Keyboard and Mouse set
+Setting Up:
 
-    **Setting Up:**
+1. Connect the Tinker Board to a PC using a USB cable.
 
-    1.	Connect the Tinker Board 2S to a PC using a USB Type-C® cable.
+2. Connect the power adapter to the Tinker Board.
 
-    2. Connect the power adapter to the Tinker Board 2S.
+3. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download. html) and burn it into the Tinker Board using a third-party ISO software, such as [balenaEtcher](https://www.balena.io/etcher/).
 
-    3. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download. html) and burn it into the Tinker Board 2S using a third-party ISO software, such as Etcher.
+4. After the TinkerOS image is successfully burned, disconnect all cables from the Tinker Board.
 
-    4. After the TinkerOS image is successfully burned, disconnect all cables from the Tinker Board 2S.
-
-    5. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board 2S to boot up.
+5. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board to boot up.
 
 ## GPIO Config Table
 
-### GPIO Config Table for Tinker Board and Tinker Board S:
+### GPIO Config Table for Tinker Board (S) / Tinker Board (S) R2.0:
 
 | Chip,line | Device Path | GPIO number | Function2 | Function1 | GPIO | Pin# | Pin# | GPIO | Function1 | Function2 | GPIO number | Device Path | Chip,line | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -101,7 +98,7 @@ Alternatively, you can also use the command dd. Run the following command, repla
 | 8,5 | GPIO:/sys/class/gpio/gpio253 I2C:/dev/i2c-1 | 253 | --- | I2C1_SCL | GPIO8_A5 | 5 | 6 | --- | GND | --- | --- | --- | ---|
 | 0,17 | GPIO:/sys/class/gpio/gpio17	 | 17 | --- | TEST_CLKOUT | GPIO0_C1 | 7 | 8 | GPIO5_B1	 | UART1_TXD | --- | 161 | GPIO:/sys/class/gpio/gpio161 UART:/dev/ttyS1 | 5,9 |
 | --- | --- | --- | --- | GND | --- | 9 | 10 | GPIO5_B0	| UART1_RXD | --- | 160 | GPIO:/sys/class/gpio/gpio160 UART:/dev/ttyS1 | 5,8 |
-| 5,12 | GPIO:/sys/class/gpio/gpio164 SPI:/dev/spidev0 UART:/dev/ttyS4 | 164 | UART4_CTSN | SPI0_CLK | GPIO5_B4 | 11 | 12 | GPIO6_A0 | I2S_SCLK	| 184 | GPIO:/sys/class/gpio/gpio184 | --- | 6,0 |
+| 5,12 | GPIO:/sys/class/gpio/gpio164 SPI:/dev/spidev0 UART:/dev/ttyS4 | 164 | UART4_CTSN | SPI0_CLK | GPIO5_B4 | 11 | 12 | GPIO6_A0 | I2S_SCLK	| ---| 184 | GPIO:/sys/class/gpio/gpio184 | 6,0 |
 | 5,14 | GPIO:/sys/class/gpio/gpio166 SPI:/dev/spidev0 UART:/dev/ttyS4 | 166 | UART4_TXD | SPI0_TXD | GPIO5_B6 | 13 | 14 | --- | GND | --- | --- | --- | ---| --- | 
 | 5,15 | GPIO:/sys/class/gpio/gpio167 SPI:/dev/spidev0 UART:/dev/ttyS4 | 167 | UART4_RXD | SPI0_RXD | GPIO5_B7 | 15 | 16 | GPIO5_B2 | UART1_CTSN | --- | 162 | GPIO:/sys/class/gpio/gpio162 UART:/dev/ttyS1 | 5,10 |
 | --- | --- | --- | --- | VCC3.3V_IO | --- | 17 | 18 | GPIO5_B3 | UART1_RTSN | --- | 163 | GPIO:/sys/class/gpio/gpio163 UART:/dev/ttyS1 | 5,11 |
@@ -117,7 +114,7 @@ Alternatively, you can also use the command dd. Run the following command, repla
 | 7,8 | GPIO:/sys/class/gpio/gpio224 UART:/dev/ttyS3 | 224 | --- | UART3_TXD  | GPIO7_B0 | 37 | 38 | GPIO6_A3 | I2S_SDI | --- | 187 | GPIO:/sys/class/gpio/gpio187 | 6,3 |
 | --- | --- | --- | --- | GND | --- | 39 | 40 | GPIO6_A4 | I2S_SDO0 | --- | 188 | GPIO:/sys/class/gpio/gpio188 | 6,4 |
 
-### GPIO Config Table for Tinker Board 2S:
+### GPIO Config Table for Tinker Board 2 series:
 
 | Chip,line | Device Path | Function2 | Function1 | GPIO| Pin# | Pin# | GPIO | Function1 | Function2 | Device Path |  Chip,line | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
@@ -143,7 +140,7 @@ Alternatively, you can also use the command dd. Run the following command, repla
 
 
 ## Sample code for controlling GPIO
-### Tinker Board and Tinker Board S:
+### Tinker Board (S) / Tinker Board (S) R2.0:
 
 For GPIO API, please refer to the documentation on the Tinker Board website: https://tinker-board.asus.com/doc_tbs.html#gpio
 
@@ -151,18 +148,18 @@ WiringPi C: https://github.com/TinkerBoard/gpio_lib_c
 
 WiringPi Python: https://github.com/TinkerBoard/gpio_lib_python
 
-### Tinker Board 2S:
+### Tinker Board 2 series:
 **C:**
 
 C is a general-purpose, imperative computer programming language, supporting structured programming, lexical variable scope and recursion, while a static type system prevents many unintended operations.
 
-Ps: The GPIO WiringPi for C library has been installed in Tinker Board 2S by default. Step 1 and 2 can be ignored.
+Ps: The GPIO WiringPi for C library has been installed in Tinker Board 2 series by default. Step 1 and 2 can be ignored.
 
 1. Navigate to folder
 
 `cd /usr/local/share/gpio_lib_c_rk3399`
 
-2. Install C GPIO library for Tinker Board 2
+2. Install C GPIO library for Tinker Board 2 series
 
 `sudo ./build`
 
@@ -186,44 +183,27 @@ Sample LED blink: Please reference the pin map results about gpio readall.
 
 ```
 #include <stdio.h>
-
 #include <wiringPi.h>
 
-
 // LED Pin - wiringPi pin 30 is GPIO2A7 71.
-
 #define LED     30
 
 int main (void)
-
 {
-
   printf ("Tinker board 2 blink\n") ;
-
   wiringPiSetup () ;
-
   pinMode (LED, OUTPUT) ;
 
-
-  for (;;)
-
+for (;;)
   {
-
     digitalWrite (LED, HIGH) ;  // On
-
     delay (500) ;               // mS
-
     digitalWrite (LED, LOW) ;   // Off
-
     delay (500) ;
-
   }
 
   return 0 ;
-
-
 }
-
 ```
 
 To run the script run the command:
@@ -241,7 +221,7 @@ To run the newly compiled led run the command ‘`sudo ./blink`’
 
 Python is a programming language that lets you work quickly and integrate systems more effectively.
 
-Ps: The GPIO WiringPi for Python library has been installed in Tinker Board 2S by default. Step 1 and 2 can be ignored.
+Ps: The GPIO WiringPi for Python library has been installed in Tinker Board 2 series by default. Step 1 and 2 can be ignored.
 
 1. Please refer to the pin mapping table above
 
@@ -249,7 +229,7 @@ Ps: The GPIO WiringPi for Python library has been installed in Tinker Board 2S b
 
 `cd /usr/local/share/gpio_lib_python_rk3399`
 
-3. Install Python GPIO library for Tinker Board 2 for python and python3
+3. Install Python GPIO library for Tinker Board 2 series for python and python3
 
 ```
 
@@ -268,7 +248,6 @@ To check the sample code by ‘`nano forloop.py`’ and you can see the followin
 Sample forloop functions: set the all gpio value to high and then set all gpio value to low
 
 ```
-
 import ASUS.GPIO as GPIO
 import unittest
 import time
@@ -277,9 +256,7 @@ GPIO.setmode(GPIO.BOARD)
 
 # set up GPIO output channel, we set GPIO4 (Pin 7) to OUTPUT
 
-
 n = 40
-
 
 for counter in range (1, n+1):
         if counter == 1 or \
@@ -300,9 +277,6 @@ for counter in range (1, n+1):
         GPIO.output(counter,GPIO.HIGH)
         time.sleep(1)
 
-
-
-
 for counter in range (1, n+1):
         if counter == 1 or \
            counter == 2 or \
@@ -320,7 +294,6 @@ for counter in range (1, n+1):
 
         GPIO.output(counter,GPIO.LOW)
         time.sleep(1)
-
 ```
 
 To run the python sample code by the following commands:
@@ -355,48 +328,81 @@ Ps: Please reference the pin value by ‘gpio readall’.
     b. Take CPU as example:
 
         When CPU Governor = manual, options for CPU frequency adjustment will be highlighted.
-
+        
         There are 4 options: "min.freq for A53", "max.freq for A53", "min.freq for A72", and "max.freq for A72".
-
+        
         Use the arrow keys to select. Option selected is shown in bold.
-
+        
         Press the space bar to confirm and open the selected CPU frequency menu.
-
+        
         Follow step 2. to adjust CPU or GPU Governor.
 
     c. Once the frequency menu is shown
 
         Use the left or right arrow key to select. Option selected is shown in bold.
-
+        
         Press the space bar to confirm, or press 'Q' to cancel. 
-
+        
     Frequency menu needs to be confirmed or closed before adjusting CPU or GPU Governor again.
 
 4. Press "Ctrl" + "C" to exit Tinker Power Management anytime. 
 
 ## Swapfile
 Follow along the steps to use eMMC as swap: 
-1.   ```sudo mkdir /media/linaro/emmc ```
-2.  add command line below in  ```sudo vi /etc/fstab```
-         ```/dev/mmcblk1p1  /media/linaro/emmc           ext4        defaults      1      1 ```
-3.   ```sudo mount -a ```
-4.   ```df  ```
+1. ```sudo mkdir /media/linaro/emmc ```
+2. add command line below in  ```sudo vi /etc/fstab```
+   ```
+   /dev/mmcblk1p1  /media/linaro/emmc           ext4        defaults      1      1 
+   ```
+3. `sudo mount -a`
+4. `df`
 
-5.  ``` sudo vi /etc/dphys-swapfile  ``` to adjust the size and location of the swap
-         ```CONF_SWAPFILE=/media/linaro/emmc/swap ```
-        ``` CONF_SWAPSIZE=1000 ``` (Unit = MB, so it'd be 1G) 
-6.   ```sudo service dphys-swapfile restart ```
-7.   ```sudo swapon ```
-     and the result prints
-      ```linaro@tinkerboard:/media/linaro/emmc$ sudo swapon
-     NAME                    TYPE  SIZE USED PRIO
-     /var/swap               file  100M   0B   -1
-     /media/linaro/emmc/swap file 1000M   0B   -2 ```
-     
-Success
+5. `sudo vi /etc/dphys-swapfile` to adjust the size and location of the swap
+    ```
+    CONF_SWAPFILE=/media/linaro/emmc/swap
+    CONF_SWAPSIZE=1000 #(Unit = MB, so it'd be 1G)
+    ```
+6. `sudo service dphys-swapfile restart`
+7. `sudo swapon` and the result prints
+    ```
+    linaro@tinkerboard:/media/linaro/emmc$ sudo swapon
+    NAME                    TYPE  SIZE USED PRIO
+    /var/swap               file  100M   0B   -1
+    /media/linaro/emmc/swap file 1000M   0B   -2
+    ```
+
+
+Reference:
+https://manpages.debian.org/buster/dphys-swapfile/dphys-swapfile.8.en.html
+
 ## OpenCV how to install
 
-### Debian
+### Install library from Debian repo
+
+OpenCV for Python:
+ ```sh
+$ sudo apt-get update 
+$ sudo apt-get install python-dev python-opencv
+ ```
+
+OpenCV for Python3:
+ ```sh
+$ sudo apt-get update
+$ sudo apt-get install python3-dev python3-opencv
+ ```
+
+Confirm the Opencv library
+
+OpenCV for Python:
+```shell
+$ python -c "import cv2; print(cv2.__version__)"
+```
+OpenCV for Python3:
+```
+$ python3 -c "import cv2; print(cv2.__version__)"
+```
+
+### Install OpenCV manually
 
 1. Install the required packages
 
@@ -442,28 +448,3 @@ Success
 
 Reference:
 https://linuxize.com/post/how-to-install-opencv-on-debian-10/
-
-**Install Opencv library by the following command**
-
-OpenCV for Python:
- ```
-$ sudo apt-get update 
-$ sudo apt-get install python-dev python-opencv
- ```
-
-OpenCV for Python3:
- ```
-$ sudo apt-get update
-$ sudo apt-get install python3-dev python3-opencv
- ```
-
-Confirm the Opencv library
-
-OpenCV for Python:
-```
-$ python -c "import cv2; print(cv2.__version__)"
-```
-OpenCV for Python3:
-```
-$ python3 -c "import cv2; print(cv2.__version__)"
-```
