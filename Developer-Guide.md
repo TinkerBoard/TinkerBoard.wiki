@@ -1056,7 +1056,7 @@ int main (void)
 
 **Spi wiringPi for C library**:
 
-* Firstly, modify the /boot/config.txt file as following and then reboot to enable UART1, UART2 and UART4.
+* Firstly, modify the /boot/config.txt file as following and then reboot to enable SPI0 and SPI2.
 
 ```
 ##### Hardware Interface Config #######
