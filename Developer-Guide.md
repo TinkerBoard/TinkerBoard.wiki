@@ -13,7 +13,7 @@ Optionally, you can also specify the initial manifest file with the option "-m N
 
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b REVISION -m NAME.xml
 
-Android N for Tinker Board (S) and Tinker Board (S) R2.0:
+**Android N for Tinker Board (S) and Tinker Board (S) R2.0:**
 
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b n-mr1-rk3288-tb
 
@@ -37,7 +37,7 @@ or
 
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b n-mr1-rk3288-tb -m 14.4.0.5.xml
 
-Android 10 for Tinker Board 2/2S:
+**Android 10 for Tinker Board 2/2S:**
 
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android10-rk3399
 
@@ -49,7 +49,7 @@ or
 
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android10-rk3399 -m tinker_board_2-android10-1.0.0.xml
 
-Android 11 for Tinker Board (S) R2.0 and Tinker Board 2/2S:
+**Android 11 for Tinker Board (S) R2.0 and Tinker Board 2/2S:**
 
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android11-rockchip
 
@@ -86,7 +86,7 @@ Please download the [SpiImageTools](https://github.com/rockchip-linux/tools/blob
 
 Execute the file SpiImageTools.exe and click on the top-left button to load the file update.img. Then, click on the bottom-left button to generate the image which is able to be flashed to the board via UMS mode. The image is stored as data.in along with the file SpiImageTools.exe.
 
-Android 10 for Tinker Board 2/2S:
+**Android 10 for Tinker Board 2/2S:**
 
     source build/envsetup.sh
     lunch WW_Tinker_Board_2-userdebug
@@ -95,7 +95,7 @@ The image which is able to be flashed to the board via UMS mode will be stored a
 
 ./rockdev/Image-WW_Tinker_Board_2/WW_Tinker_Board_2-raw.img
 
-Android 11 for Tinker Board (S) R2.0 and Tinker Board 2/2S:
+**Android 11 for Tinker Board (S) R2.0 and Tinker Board 2/2S:**
 
     source build/envsetup.sh
     lunch WW_Tinker_Board-userdebug
@@ -104,7 +104,7 @@ The image which is able to be flashed to the board via UMS mode will be stored a
 
 ./rockdev/Image-WW_Tinker_Board/WW_Tinker_Board-raw.img
 
-Android 11 Tinker Board 2/2S:
+**Android 11 Tinker Board 2/2S:**
 
     source build/envsetup.sh
     lunch WW_Tinker_Board_2-userdebug
@@ -113,83 +113,7 @@ The image which is able to be flashed to the board via UMS mode will be stored a
 
 ./rockdev/Image-WW_Tinker_Board_2/WW_Tinker_Board_2-raw.img
 
-
 ***
-
-
-### **Tinker Board 2/S**
-
-#### For Android 11
-
-1. Make sure Docker is ready for the build environment.
-
-2. Go to the directory where you have downloaded the code base and execute the script. This will take a while to install the necessary packages on the host and build the Docker image.
-
-    `$ ./docker_builder/docker-builder-run.sh`
-
-    Once the above is done, you are in the shell of the newly started Docker
-
-3. Build full image
-
-    ```
-    $ source build/envsetup.sh
-    $ lunch WW_Tinker_Board_2-userdebug
-    $ ./build.sh -UCKAu
-    ```
-    It will generate a file which named WW_Tinker_Board_2-raw.img and located at [source tree]/rockdev/Image-WW_Tinker_Board_2/WW_Tinker_Board_2-raw.img
-
-4. Compiling u-boot/Kernel separately
-
-    a. u-boot
-    ```
-    $ cd [source tree]/u-boot
-    $ ./make.sh tinker_board_2
-    ```
-    It will generate a file which named uboot.img and located at [source tree]/u-boot/uboot.img
-
-    b. Kernel
-    ```
-    $ cd [source tree]/kernel
-    $ ADDON_ARGS="CC=../prebuilts/clang/host/linux-x86/clang-r383902b/bin/clang LD=../prebuilts/clang/host/linux-x86/clang-r383902b/bin/ld.lld"
-    $ make $ADDON_ARGS ARCH=arm64 tinker_board_2_defconfig android-11.config
-    $ make $ADDON_ARGS ARCH=arm64 rk3399-tinker-board-2.img -j24
-    ```
-    It will generate a file which named boot.img and located at [source tree]/kernel/boot.img
-
-#### For Debian
-
-### Build and Install Kernel
-
-1. Installing the build tools
-    ```
-    $ sudo apt-get install git-core gitk git-gui gcc-arm-linux-gnueabihf device-tree-compiler gcc-aarch64-linux-gnu mtools parted libssl-dev
-    ```
-2. Build Kernel
-    ```
-    $ cd [source code]
-    $ make ARCH=arm64 tinker2_defconfig
-    $ make ARCH=arm64 rk3399-tinker_board_2.img CROSS_COMPILE=aarch64-linux-gnu- -j8
-    ```
-    You will get boot.img in the directory of kernel after build success. 
-3. Install Kernel
-
-    Copy the boot.img to Tinker Board 2.
-
-    Use the command to install boot.img.
-
-    a. For eMMC image
-    ```
-    $ sudo dd if=boot.img of=/dev/mmcblk1p4 status=progress && sync
-    $ sudo reboot
-    ```
-    b. For SD card image
-    ```
-    $ sudo dd if=boot.img of=/dev/mmcblk0p4 status=progress && sync
-    $ sudo reboot
-    ```
-
-***
-
 
 ## How to check image version?
 
@@ -237,11 +161,7 @@ https://developer.android.com/studio/command-line/adb
 
 https://developer.android.com/studio/command-line/logcat
 
-
-
 ***
-
-
 
 ## Resize image/partitions for customers production
 
