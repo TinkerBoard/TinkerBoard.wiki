@@ -2,7 +2,7 @@
 
 ### **Tinker Board 2/S**
 
-### For Android 11
+#### For Android 11
 
 1. Make sure Docker is ready for the build environment.
 
@@ -39,7 +39,7 @@
     ```
     It will generate a file which named boot.img and located at [source tree]/kernel/boot.img
 
-### For Debian
+#### For Debian
 
 ### Build and Install Kernel
 
