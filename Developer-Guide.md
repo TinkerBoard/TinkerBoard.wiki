@@ -1441,8 +1441,14 @@ The apk of Mraa API for Tinker Board 2:
      sudo apt install dnsmasq hostapd 
 
    2. Unzip SoftAP.zip:
-      https://github.com/TinkerBoard/TinkerBoard/files/8107749/SoftAP_debian10_20220127.zip
 
+      For Tinker Board (S)
+
+      [SoftAP_debian10_20220127.zip](https://github.com/TinkerBoard/TinkerBoard/files/8107749/SoftAP_debian10_20220127.zip)
+
+      For Tinker Board 2/S
+
+      [SoftAP_tinker2_debian10_20220223.zip](https://github.com/TinkerBoard/TinkerBoard/files/8121127/SoftAP_tinker2_debian10_20220223.zip)
 
 
    3. Open terminal and go to SoftAP folder, then execute the command line: 
