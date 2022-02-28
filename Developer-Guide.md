@@ -128,17 +128,36 @@ You can execute the following command to get the version of the image:
 
 ## How to get the SN? 
 
-For Tinker Board 2S
+**For Tinker Board 2/S - Debian**
 
-1. Copy the tinker_2_read_sn.zip file to device: https://github.com/TinkerBoard/TinkerBoard/files/8109960/tinker_2_read_sn.zip
+1. Copy the tinker_2_read_sn.zip file to device.
 
-2. Unzip tinker_2_read_sn.zip and execute the following command to get the serial number: 
-`$ sudo bash tinker_2_read_sn.sh`
+    https://github.com/TinkerBoard/TinkerBoard/files/8109960/tinker_2_read_sn.zip
 
+2. Unzip tinker_2_read_sn.zip and execute the following command to get the serial number:
 
+    `$ sudo bash tinker_2_read_sn.sh`
+
+**For Tinker Board 2/S - Android**
+
+1. Copy the tinker_2_read_sn.zip file to PC
+
+    https://github.com/TinkerBoard/TinkerBoard/files/8109960/tinker_2_read_sn.zip
+
+2. Unzip tinker_2_read_sn.zip
+
+3. Push tinker_2_read_sn.sh to Tinker Board 2/S
+
+    `$ adb push tinker_2_read_sn.sh sdcard/`
+
+4. Read ssn
+
+    ```
+    $ adb root
+    $ adb shell sh sdcard/tinker_2_read_sn.sh
+    ```
 
 ***
-
 
 ## Resize image/partitions for customers production
 
