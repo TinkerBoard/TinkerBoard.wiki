@@ -764,7 +764,50 @@ This instruction is applicable for Tinker Board, Tinker Board S Tinker Board R2.
 
 ## Changing the Boot Logo
 
-**This instruction is for Tinker Board 2S on Android OS**
+**This instruction is for Tinker Board 2/S on Debian OS**
+
+Method 1:
+
+1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion.
+
+    Note: After converting to 24 bit BMP file, the BMP file MUST less than 700K bytes.
+
+2. Rename the BMP file to logo.bmp
+
+3. Copy logo.bmp and rename it to logo_kernel.bmp
+
+4. Replace logo.bmp and logo_kernel.bmp with logo.bmp and logo_kernel.bmp under sourcecode/kernel.
+
+5. Build kernel image and flash kernel image.
+
+Method 2:
+
+1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion
+
+    Note: After converting to 24 bit BMP file, the BMP file MUST less than 700K bytes.
+
+2. Rename the BMP file to logo.bmp
+
+3. Copy logo.bmp to sourcecode/kernel/scripts/
+
+4. Execute the following command on the ubuntu server:
+
+    `./bmpconvert logo.bmp`
+
+5. You will see the following message after the command is successful
+
+    ![image](https://user-images.githubusercontent.com/5523365/156532686-49227918-771c-4b4d-a414-41bd66b7710e.png)
+
+6. Powering on device, and open terminal. 
+
+    Enter “reboot-bootloader” in terminal to enter fastboot mode
+
+7. Execute command to flash logo.bmp into splash partition
+
+    `fastboot flash splash logo.bmp`
+
+
+**This instruction is for Tinker Board 2/S on Android OS**
 
 1. Download and Install Tinker Config App
 a.   Tinker Config App: 
