@@ -240,12 +240,14 @@ confirm the size -- After setting the size, click “Resize/Move”. (This step 
 
  ![Tinker_eMMCtogparted_h](https://user-images.githubusercontent.com/89904531/154905357-c80b407d-5d9a-4513-8155-3a2ecb98b62d.png)
 
- 7. Run the following command before creating image thru **dd/Win32DiskImager/Etcher**:
+ 7. Run the following command before creating image:
 
  **linaro@tinkerboard:~$** ``` sudo systemctl enable resize-helper ```
 
- [NOTE]: This step provides recovering whole capacity when restoring the created image back to the storage.
- 8. Now, this eMMC is ready to be created as an image by dd/Win32DiskImager/Etcher.
+ **[NOTE]: This step provides recovering whole capacity when restoring the created image back to the storage.**
+
+ 8. Now, this eMMC is ready to be created as an image by **dd**.
+
  9. Then the created image could be restored back to the whole storage of the next board, without resizing the capacity again.
 
 
