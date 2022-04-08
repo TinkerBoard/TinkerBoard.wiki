@@ -128,11 +128,17 @@ You can execute the following command to get the version of the image:
 
 ## How to get the SN? 
 
+**For Tinker Board - Debian**
+
+1. Copy [tinker_board_read_sn.zip](https://github.com/TinkerBoard/TinkerBoard/files/8451628/tinker_board_read_sn.zip) file to the device.
+    
+2. Unzip tinker_board_read_sn.zip and execute the following command to get the serial number:
+
+    `$ sudo bash tinker_board_read_sn.sh`
+
 **For Tinker Board 2/S - Debian**
 
-1. Copy the tinker_2_read_sn.zip file to device.
-
-    https://github.com/TinkerBoard/TinkerBoard/files/8109960/tinker_2_read_sn.zip
+1. Copy [tinker_2_read_sn.zip](https://github.com/TinkerBoard/TinkerBoard/files/8109960/tinker_2_read_sn.zip) file to the device.
 
 2. Unzip tinker_2_read_sn.zip and execute the following command to get the serial number:
 
@@ -140,9 +146,7 @@ You can execute the following command to get the version of the image:
 
 **For Tinker Board 2/S - Android**
 
-1. Copy the tinker_2_read_sn.zip file to PC
-
-    https://github.com/TinkerBoard/TinkerBoard/files/8109960/tinker_2_read_sn.zip
+1. Copy [tinker_2_read_sn.zip](https://github.com/TinkerBoard/TinkerBoard/files/8109960/tinker_2_read_sn.zip) file to the PC
 
 2. Unzip tinker_2_read_sn.zip
 
