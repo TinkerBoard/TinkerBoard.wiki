@@ -770,7 +770,7 @@ This instruction is applicable for Tinker Board, Tinker Board S Tinker Board R2.
 
 ## Changing the Boot Logo
 
-**This instruction is for Tinker Board on Debian OS**
+**This instruction is for Tinker Board and Tinker Board S on Debian OS**
 
 * Download
 
@@ -899,7 +899,7 @@ The zip file name must be bootanimation.zip. You can download the example from b
     `fastboot flash splash logo.bmp`
 
 
-**This instruction is for Tinker Board 2/S on Android OS**
+**This instruction is for Tinker Board 2 and Tinker Board 2S on Android OS**
 
 1. Download and Install Tinker Config App
 
