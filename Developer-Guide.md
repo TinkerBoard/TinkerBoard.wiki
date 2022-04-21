@@ -740,27 +740,25 @@ Note: Check available parameter for GPU(T76X) in `/sys/class/devfreq/ffa30000.gp
 
 
 ## Changing the Android Boot Animation
-This instruction is applicable for Tinker Board, Tinker Board S Tinker Board R2.0, Tinker Board 2S with Android 11 OS
-1.	Requirements
+This instruction is applicable for Tinker Board, Tinker Board S, Tinker Board R2.0, Tinker Board 2S with Android 11 OS
+1. Requirements  
 
       a. Type-C USB cable
 
       b. bootanimation.zip file 
-      You can create a bootanimation.zip by yourself or download it from the Internet.
+      You can create a bootanimation.zip by yourself or download it from the [Internet](https://forum.xda-developers.com/t/bootanimations-collection.3721978/).  
 
-2.	Connect Tinker Board 2 to PC with Type-C USB cable.
+2. Connect Tinker Board 2 to PC with Type-C USB cable.  
 
-3.	Push bootanimation.zip to Tinker Board 2/S
+3. Push bootanimation.zip to Tinker Board 2/S  
 
-      ```
+      ````
       $ adb root
       $ adb remount 
       $ adb push bootanimation.zip product/media/bootanimation.zip 
       $ adb reboot
-
-      ```
-4.	After reboot, you can get your own Android boot animation.
-
+      ````
+4. After reboot, you can get your own Android boot animation.  
 
 
 ***
