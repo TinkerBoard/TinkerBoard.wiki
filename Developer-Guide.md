@@ -401,7 +401,7 @@ Hardware:
 
 
 
-## How to use adb? 
+## How to use adb (Android Debug Bridge)? 
 
 1. Prepare an USB Type-C to Type-A cable
 
