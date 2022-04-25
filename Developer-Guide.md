@@ -797,8 +797,9 @@ This instruction is applicable for Tinker Board and Tinker Board 2 with Android 
   $ sudo reboot
   ````
 
-### Tinker Board on Android OS (Android M/N)
+### Tinker Board on Android OS
 
+**For Android M/N**
 * Static boot logo
 
   Requirement
