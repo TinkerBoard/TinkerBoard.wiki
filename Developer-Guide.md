@@ -738,18 +738,20 @@ Note: Check available parameter for GPU(T76X) in `/sys/class/devfreq/ffa30000.gp
 ***
 
 
+## Changing the Boot Logo
 
-## Changing the Android Boot Animation
-This instruction is applicable for Tinker Board, Tinker Board S, Tinker Board R2.0, Tinker Board 2S with Android 11 OS
+### Changing the Android 11 Boot Animation
+This instruction is applicable for Tinker Board and Tinker Board 2 with Android 11 OS
 1. Requirements  
 
-      a. Type-C USB cable
+   a. adb connection  
+   * For Tinker Board 2/Tinker Board 2S: USB Type-C cable or WIFI available
+   * For Tinker Board/Tinker Board S/Tinker Board R2.0/Tinker Board S R2.0: WIFI available 
+   
+   b. bootanimation.zip file 
+   You can create a bootanimation.zip by yourself or download it from the [Internet](https://forum.xda-developers.com/t/bootanimations-collection.3721978/).  
 
-      b. bootanimation.zip file 
-      You can create a bootanimation.zip by yourself or download it from the [Internet](https://forum.xda-developers.com/t/bootanimations-collection.3721978/).  
-
-2. Connect Tinker Board 2 to PC with Type-C USB cable.  
-
+2. Connect Tinker Board 2 to PC with Type-C USB cable or connect to the device over WIFI `$ adb connect <Tinker IP address>`  
 3. Push bootanimation.zip to Tinker Board 2/S  
 
       ````
@@ -761,14 +763,7 @@ This instruction is applicable for Tinker Board, Tinker Board S, Tinker Board R2
 4. After reboot, you can get your own Android boot animation.  
 
 
-***
-
-
-
-
-## Changing the Boot Logo
-
-**This instruction is for Tinker Board and Tinker Board S on Debian OS**
+### Tinker Board on Debian OS
 
 * Download
 
@@ -799,7 +794,7 @@ This instruction is applicable for Tinker Board, Tinker Board S, Tinker Board R2
   $ sudo reboot
   ````
 
-**This instruction is for Tinker Board and Tinker Board S on Android OS (Android M/N)**
+### Tinker Board on Android OS (Android M/N)
 
 * Static boot logo
 
@@ -822,7 +817,7 @@ Android N: Use the logo_kernel.bmp which is came from step 2 to replace the logo
 
 4. Rebuild kernel image: [How to rebuild kernel](https://web.archive.org/web/20210729150747/https://tinkerboarding.co.uk/wiki/index.php?title=Software#Android_6.0.1_kernel)  
 
->   **NOTE** : Please notice that the version of \"convert\" is also importance. The version of convert must be equal to the below  
+>   **Note**: Please notice that the version of \"convert\" is also importance. The version of convert must be equal to the below  
 > ````
 >  $ convert -version
 >  Version: ImageMagick 6.6.9-7 2017-03-14 Q16 http://www.imagemagick.org
@@ -854,13 +849,13 @@ The zip file name must be bootanimation.zip. You can download the example from b
 [https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/0a382ad572b909d758553c43a6b6c929aacbadc6?at=sbc/tinkerboard/asus/Android-6.0.1](https://bitbucket.org/TinkerBoard_Android/rk-device-rockchip-rk3288/commits/0a382ad572b909d758553c43a6b6c929aacbadc6?at=sbc/tinkerboard/asus/Android-6.0.1)  
   
   
-**This instruction is for Tinker Board 2 and Tinker Board 2S on Debian OS**
+### Tinker Board 2 on Debian OS
 
 * Method 1:
 
 1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion.
 
-    Note: After converting to 24 bit BMP file, the BMP file MUST less than 700K bytes.
+    **Note:** After converting to 24 bit BMP file, the BMP file MUST less than 700K bytes.
 
 2. Rename the BMP file to logo.bmp
 
@@ -874,7 +869,7 @@ The zip file name must be bootanimation.zip. You can download the example from b
 
 1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion
 
-    Note: After converting to 24 bit BMP file, the BMP file MUST less than 700K bytes.
+    **Note:** After converting to 24 bit BMP file, the BMP file MUST less than 700K bytes.
 
 2. Rename the BMP file to logo.bmp
 
@@ -897,7 +892,7 @@ The zip file name must be bootanimation.zip. You can download the example from b
     `fastboot flash splash logo.bmp`
 
 
-**This instruction is for Tinker Board 2 and Tinker Board 2S on Android OS**
+### Tinker Board 2 on Android OS
 
 1. Download and Install Tinker Config App
 
@@ -907,22 +902,21 @@ The zip file name must be bootanimation.zip. You can download the example from b
     ````
 2. Launch Tinker Config App
 
-![Tinker Board 2_ChangeBootLogo_1](https://user-images.githubusercontent.com/89904531/154982475-6bb758fc-57af-4eb1-a409-d296f376ab5f.png)
+    ![Tinker Board 2_ChangeBootLogo_1](https://user-images.githubusercontent.com/89904531/154982475-6bb758fc-57af-4eb1-a409-d296f376ab5f.png)
 
 3. Press “Boot Logo” button.
 
-![Tinker Board 2_ChangeBootLogo_2](https://user-images.githubusercontent.com/89904531/154982497-1f22acd3-f013-4b44-92d6-76179bf8dae9.png)
+    ![Tinker Board 2_ChangeBootLogo_2](https://user-images.githubusercontent.com/89904531/154982497-1f22acd3-f013-4b44-92d6-76179bf8dae9.png)
 
 4. Press “Change Image” button.
 
-![Tinker Board 2_ChangeBootLogo_3](https://user-images.githubusercontent.com/89904531/154982505-2f8a8abc-d01c-48ee-8752-c110386917b1.png)
+    ![Tinker Board 2_ChangeBootLogo_3](https://user-images.githubusercontent.com/89904531/154982505-2f8a8abc-d01c-48ee-8752-c110386917b1.png)
 
 5. Select the image you want to set, and press “Apply” button.
 
-![Tinker Board 2_ChangeBootLogo_4](https://user-images.githubusercontent.com/89904531/154982511-9e8227f8-8fbf-4e8a-bcc3-d3d2e816b20f.png)
+    ![Tinker Board 2_ChangeBootLogo_4](https://user-images.githubusercontent.com/89904531/154982511-9e8227f8-8fbf-4e8a-bcc3-d3d2e816b20f.png)
 
-6. Reboot the device, and you can get your own boot logo.
-
+6. Reboot the device, and you can get your own boot logo.  
 
 
 ***
