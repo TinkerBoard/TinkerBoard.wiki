@@ -496,7 +496,7 @@ https://developer.android.com/studio/command-line/logcat
 ***
 
 
-## How to use the ASUS Debugger? 
+## How to use ASUS Debugger? 
 
 Support matrix: 
 
