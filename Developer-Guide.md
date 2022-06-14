@@ -20,11 +20,21 @@
       Copy the boot.img to Tinker Board 2.  
       Use the command to install boot.img.
       ````
-      $ sudo dd if=boot.img of=/dev/sdd4 status=progress && sync
+      $ sudo dd if=boot.img of=/dev/mmcblk1p4 status=progress && sync
       $ sudo reboot
       ````
       Ex:  
       ![image](https://user-images.githubusercontent.com/99971511/166880458-8562d8d1-6b27-46ba-898d-68d9b0cda1e2.png)
+
+      **Note:**  
+      * Image in eMMC
+        ```
+        sudo dd if=boot.img of=/dev/mmcblk1p4 status=progress && sync
+        ```
+      * Image in SD Card
+        ```
+        sudo dd if=boot.img of=/dev/mmcblk0p4 status=progress && sync
+        ```
 
 &nbsp;  
 
