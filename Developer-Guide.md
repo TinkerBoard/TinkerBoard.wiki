@@ -121,7 +121,7 @@ Optionally, you can also specify the initial manifest file with the option "-m N
 repo init -u https://github.com/TinkerBoard-Android/manifest.git -b REVISION -m NAME.xml
 ````
   * **Android N:**  
-    **( For Tinker Board / Tinker Board S / Tinker Board R2.0 / Tinker Board S R2.0 )**
+    **( For Tinker Board / Tinker Board S )**
     ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b n-mr1-rk3288-tb
     ````
@@ -188,7 +188,7 @@ Go to to the directory where you have downloaded the Android source and execute 
 Once it is done. You are in the shell of this newly started Docker container and you are ready to build Android.
 
   * **Android N:**  
-    **( For Tinker Board / Tinker Board S / Tinker Board R2.0 / Tinker Board S R2.0 )**
+    **( For Tinker Board / Tinker Board S )**
     ````
     ./build.sh
     ````
@@ -519,7 +519,7 @@ Support matrix:
 
 
 ### Android N - ASUS Debugger v3.03
-* **For Tinker Board / Tinker Board S / Tinker Board R2.0 / Tinker Board S R2.0**  
+* **For Tinker Board / Tinker Board S**  
 * **This instruction describes behaviors with the version AsusDebugger v3.03**  
 
 1. **Start AsusDebugger:**
