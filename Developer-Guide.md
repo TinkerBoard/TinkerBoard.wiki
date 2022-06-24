@@ -1,11 +1,9 @@
-# Build Image SOP
-
-## Build OS, Kernel & Uboot instruction
+# Build OS, Kernel & Uboot instruction
 
 
-### Debian build instruction
-**( For Tinker Board 2 / Tinker Board 2S )**
-#### Kernel 4.4  
+## Debian build instruction
+* **For Tinker Board 2 / Tinker Board 2S**
+### Kernel 4.4  
   1. **Installing the build tools**  
       ````
       $ sudo apt-get install git-core gitk git-gui gcc-arm-linux-gnueabihf device-tree-compiler gcc-aarch64-linux-gnu mtools parted libssl-dev
@@ -38,9 +36,11 @@
         sudo dd if=boot.img of=/dev/mmcblk0p4 status=progress && sync
         ```
 
+
 &nbsp;  
 
-#### Kernel 4.19  
+
+### Kernel 4.19  
 1. **Install Docker environment**
     * Uninstall old versions
       ````
@@ -104,13 +104,15 @@
         ````
         It will generate a file which named linaro-rootfs.img and located at [source tree]/debian/linaro-rootfs.img
 
+
 &nbsp;  
 
-### Android Build Instruction
 
-#### Establish a build environment
+## Android Build Instruction
+
+### Establish a build environment
 Please refer to [Install Docker Engine](https://docs.docker.com/engine/install/) to install Docker engine.
-#### Download the Android source
+### Download the Android source
 Please refer to [Installing Repo](https://source.android.com/setup/develop#installing-repo) to install the Repo Launcher and [Downloading the Source](https://source.android.com/setup/build/downloading) to understand how to download the Android source.  
 &nbsp;  
 **Initiale a Repo client**  
@@ -183,7 +185,7 @@ To download the Android source tree to your working directory from the repositor
 repo sync
 ````
 
-#### Build Android
+### Build Android
 Go to to the directory where you have downloaded the Android source and execute the script as the following. This will take a while to install the necessary packages on the host, build the Docker image, and start the container:
 
     ./docker_builder/docker-builder-run.sh
