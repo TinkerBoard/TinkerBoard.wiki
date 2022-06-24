@@ -233,10 +233,11 @@ Once it is done. You are in the shell of this newly started Docker container and
 
     ./rockdev/Image-WW_Tinker_Board_2/WW_Tinker_Board_2-raw.img
 
-&nbsp;  
-
-
 ***
+
+
+&nbsp;
+
 
 # How-To Articles
 
@@ -249,6 +250,8 @@ You can execute the following command to get the version of the image:
 
 ***
 
+
+&nbsp;
 
 
 ## How to get the SN? 
@@ -287,6 +290,10 @@ You can execute the following command to get the version of the image:
     ```
 
 ***
+
+
+&nbsp;
+
 
 ## Resize image/partitions for Debian OS
 
@@ -380,9 +387,12 @@ as shown below:
 ***
 
 
+&nbsp;
+
+
 ## How to use Serial console? Debug?
 
-### Tinker Board (S)
+* **For Tinker Board / Tinker Board S**
 
 1.  Prepare an USB to TTL(UART) cable
 
@@ -405,12 +415,10 @@ as shown below:
     ![Tinker_serialconsole2](https://user-images.githubusercontent.com/89904531/154913008-feb44131-401b-4f9c-aa3e-ef14578ad4d7.jpg)
 
 
-
 ***
 
 
-
-### Tinker Board 2/S
+* **For Tinker Board 2 / Tinker Board 2S**
 
 1.  Prepare an USB to TTL(UART) cable
 
@@ -425,9 +433,10 @@ as shown below:
     ![image](https://user-images.githubusercontent.com/5523365/154926945-29259782-8593-4dfc-91a2-62a1a485c44d.png)
 
 
-
 ***
 
+
+&nbsp;
 
 
 ## Setting up a serial port console on Tinker Board 2S
@@ -453,6 +462,8 @@ Hardware:
 
 ***
 
+
+&nbsp;
 
 
 ## How to use adb (Android Debug Bridge)? 
@@ -486,6 +497,8 @@ Please visit Android's official website for more information: https://developer.
 ***
 
 
+&nbsp;
+
 
 ## Get log files through adb
 
@@ -510,6 +523,9 @@ https://developer.android.com/studio/command-line/logcat
 ***
 
 
+&nbsp;
+
+
 ## How to use ASUS Debugger? 
 
 Support matrix: 
@@ -519,7 +535,6 @@ Support matrix:
 | ASUS Debugger v.3.03 | ✓ | - | - |
 | ASUS Debugger v.3.10 | - | ✓ | - |
 | ASUS Debugger v.3.11 | - | - | ✓ |
-
 
 
 ### Android N - ASUS Debugger v3.03
@@ -805,6 +820,8 @@ Support matrix:
 ***
 
 
+&nbsp;
+
 
 ## How to use power manager APP? 
 
@@ -825,6 +842,9 @@ Note: Check available parameter for GPU(T76X) in `/sys/class/devfreq/ffa30000.gp
 
 
 ***
+
+
+&nbsp;
 
 
 ## Changing the Boot Logo
@@ -1014,6 +1034,8 @@ The zip file name must be bootanimation.zip. You can download the example from b
 
 ***
 
+
+&nbsp;
 
 
 ## How to configure GPIO as an individual function and the function work? 
@@ -2234,13 +2256,10 @@ The apk of Mraa API for Tinker Board 2:
 | wrtie(byte[] data) | byte[] | Check to see if data is available on the device for reading and time out | int(write size) |
 
 
-
-
-
-
 ***
 
 
+&nbsp;
 
 
 ## How to control the reserved LED? 
@@ -2253,11 +2272,10 @@ The apk of Mraa API for Tinker Board 2:
 
     echo 0 > /sys/devices/platform/gpio-leds/leds/led1-led/brightness
 
-
-
 ***
 
 
+&nbsp;
 
 
 ## How to set WIFI as a Hotspot 
@@ -2312,10 +2330,10 @@ The apk of Mraa API for Tinker Board 2:
 
        After modify hostapd.conf, you need to disable / re-enable softap again.
 
-
-
 ***
 
+
+&nbsp;
 
 
 ## How to run the application at startup
@@ -2358,6 +2376,11 @@ Applications can be automatically started in a couple of ways:
 
 Reference: https://wiki.archlinux.org/title/LXDE#Autostart  
 
+***
+
+
+&nbsp;
+
 
 ## How to set a script from startup
 
@@ -2382,6 +2405,7 @@ This is a sample for the RTC clock, to set the applications will automatically r
 
 5. Reboot the Debian system  
 
+***
 
 &nbsp;
 
