@@ -825,37 +825,80 @@ Support matrix:
 &nbsp;
 
 
-## How to use power manager APP? 
+## How to use power manager? 
+* **For Tinker Board / Tinker Board S / Tinker Board R2.0 / Tinker Board S R2.0**  
 
-CPU(A17) Governor setting is in 
-```
-    /sys/devices/system/cpu/cpufreq/policy0/scaling_governor
-```
-use '**echo**' to change.  
-EX:  
-```
-    echo ondemand > /sys/devices/system/cpu/cpufreq/policy0/scaling_governor
-```
-```
-    CPU minimum frequency: /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq
-    CPU maximum frequency: /sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq
-```
+    * **CPU (A17)** Governor setting is in
 
-**Note:** Check available parameter for CPU(A17) in `/sys/devices/system/cpu/cpufreq/policy0` before setting.  
+        ```
+        /sys/devices/system/cpu/cpufreq/policy0/scaling_governor
+        ```
+        use '**echo**' to change.  
+        EX:  
+        ```
+        echo ondemand > /sys/devices/system/cpu/cpufreq/policy0/scaling_governor
+        ```
+        ```
+        CPU minimum frequency: /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq
+        CPU maximum frequency: /sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq
+        ```
 
-GPU(T76X) Governor setting:
-```
-    /sys/class/devfreq/ffa30000.gpu/governor
-```
-```
-    GPU minimum frequency: /sys/class/devfreq/ffa30000.gpu/min_freq
-    GPU maximum frequency: /sys/class/devfreq/ffa30000.gpu/max_freq
-```
+        **Note:** Check available parameter for **CPU (A17)** in `/sys/devices/system/cpu/cpufreq/policy0` before setting.  
 
-**Note:** Check available parameter for GPU(T76X) in `/sys/class/devfreq/ffa30000.gpu` before setting.  
+    * **GPU (T76X)** Governor setting:
+
+        ```
+        /sys/class/devfreq/ffa30000.gpu/governor
+        ```
+        ```
+        GPU minimum frequency: /sys/class/devfreq/ffa30000.gpu/min_freq
+        GPU maximum frequency: /sys/class/devfreq/ffa30000.gpu/max_freq
+        ```
+
+        **Note:** Check available parameter for **GPU (T76X)** in `/sys/class/devfreq/ffa30000.gpu` before setting.  
+
 
 &nbsp;
 
+
+* **For Tinker Board 2 / Tinker Board 2S**  
+
+    * **CPU (A53)** Governor setting is in
+
+        ```
+        /sys/devices/system/cpu/cpufreq/policy0/scaling_governor
+        ```
+        use '**echo**' to change.  
+        EX:  
+        ```
+        echo ondemand > /sys/devices/system/cpu/cpufreq/policy0/scaling_governor
+        ```
+        ```
+        CPU(A53) minimum frequency: /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq
+        CPU(A53) maximum frequency: /sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq
+        ```
+
+        **Note:** Check available parameter for **CPU (A53)** in `/sys/devices/system/cpu/cpufreq/policy0` before setting.
+
+        ```
+        CPU(A72) Governor setting: /sys/devices/system/cpu/cpufreq/policy4/scaling_governor
+        CPU(A72) minimum frequency: /sys/devices/system/cpu/cpufreq/policy4/scaling_min_freq
+        CPU(A72) maximum frequency: /sys/devices/system/cpu/cpufreq/policy4/scaling_max_freq
+        ```
+
+        **Note:** Check available parameter for **CPU (A72)** in `/sys/devices/system/cpu/cpufreq/policy4` before setting.
+
+
+    * **GPU (T86X)** Governor setting:
+        ```
+        /sys/class/devfreq/ff9a0000.gpu/governor
+        ```
+        ```
+        GPU minimum frequency: /sys/class/devfreq/ff9a0000.gpu/min_freq
+        GPU maximum frequency: /sys/class/devfreq/ff9a0000.gpu/max_freq
+        ```
+
+        **Note:** Note: Check available parameter for **GPU (T86X)** in `/sys/class/devfreq/ff9a0000.gpu` before setting.
 
 
 ***
