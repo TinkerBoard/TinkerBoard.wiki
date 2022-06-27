@@ -1099,11 +1099,13 @@ The zip file name must be bootanimation.zip. You can download the example from b
 
 
 ## How to configure GPIO as an individual function and the function work? 
-**Tinker Board and Tinker Board S**: 
-   * The IO mapping can be found at: https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-and-tinker-board-s
+**Tinker Board and Tinker Board S**:
+   * The IO mapping can be found at:  
+        https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-and-tinker-board-s
 
 **Tinker Board 2S**: 
-   * The IO mapping can be found at: https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2s
+   * The IO mapping can be found at:  
+    https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2s
 
 
 ### ****WiringPi C library for Debian (Tinker Board and Tinker Board S)****
