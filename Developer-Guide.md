@@ -827,19 +827,34 @@ Support matrix:
 
 ## How to use power manager APP? 
 
-CPU(A17) Governor setting is in `/sys/devices/system/cpu/cpufreq/policy0/scaling_governor`, use '**echo**' to change.
-EX: `echo ondemand > /sys/devices/system/cpu/cpufreq/policy0/scaling_governor`
+CPU(A17) Governor setting is in 
+```
+    /sys/devices/system/cpu/cpufreq/policy0/scaling_governor
+```
+use '**echo**' to change.  
+EX:  
+```
+    echo ondemand > /sys/devices/system/cpu/cpufreq/policy0/scaling_governor
+```
+```
+    CPU minimum frequency: /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq
+    CPU maximum frequency: /sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq
+```
 
-`CPU minimum frequency: /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq`
-`CPU maximum frequency: /sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq`
+**Note:** Check available parameter for CPU(A17) in `/sys/devices/system/cpu/cpufreq/policy0` before setting.  
 
-Note: Check available parameter for CPU(A17) in /sys/devices/system/cpu/cpufreq/policy0 before setting.
+GPU(T76X) Governor setting:
+```
+    /sys/class/devfreq/ffa30000.gpu/governor
+```
+```
+    GPU minimum frequency: /sys/class/devfreq/ffa30000.gpu/min_freq
+    GPU maximum frequency: /sys/class/devfreq/ffa30000.gpu/max_freq
+```
 
-GPU(T76X) Governor setting: `/sys/class/devfreq/ffa30000.gpu/governor`
-`GPU minimum frequency: /sys/class/devfreq/ffa30000.gpu/min_freq`
-`GPU maximum frequency: /sys/class/devfreq/ffa30000.gpu/max_fre`q
+**Note:** Check available parameter for GPU(T76X) in `/sys/class/devfreq/ffa30000.gpu` before setting.  
 
-Note: Check available parameter for GPU(T76X) in `/sys/class/devfreq/ffa30000.gpu` before setting.
+&nbsp;
 
 
 
