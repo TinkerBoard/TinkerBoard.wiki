@@ -539,7 +539,7 @@ Support matrix:
 | ASUS Debugger v.3.11 | - | - | ✓ |
 
 
-### Android N - ASUS Debugger v3.03
+### Android N
 * **For Tinker Board / Tinker Board S**  
 * **This instruction describes behaviors with the version AsusDebugger v3.03**  
 
@@ -628,7 +628,7 @@ Support matrix:
 
 
 
-### Android 10 - ASUS Debugger v3.10
+### Android 10
 * **For Tinker Board 2 / Tinker Board 2S** 
 * **This instruction describes behaviors with the version AsusDebugger v3.10**
 
@@ -717,7 +717,7 @@ Support matrix:
 
 
 
-### Android 11 - ASUS Debugger v3.11
+### Android 11
 * **For Tinker Board R2.0 / Tinker Board S R2.0 / Tinker Board 2 / Tinker Board 2S**  
 * **This instruction describes behaviors with the version AsusDebugger v3.11**
 
