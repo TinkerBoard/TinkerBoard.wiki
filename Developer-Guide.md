@@ -2416,11 +2416,11 @@ This is a sample for the RTC clock, to set the applications will automatically r
 
 ## API for Tinker Board 2 / Tinker Board 2S
 
-[ASUS API Programming Guide](https://tinker-board.asus.com/images/doc/download/Asus_API_Programming_Guide_v1.00_20211008.pdf)
+* [ASUS API Programming Guide](https://tinker-board.asus.com/images/doc/download/Asus_API_Programming_Guide_v1.00_20211008.pdf)
 
-[ASUS API (Library, Header files, Sample code)](https://tinker-board.asus.com/images/doc/download/asusapi_1.0.0-1_aarch64-linux-gnu.tgz.zip)
+* [ASUS API (Library, Header files, Sample code)](https://tinker-board.asus.com/images/doc/download/asusapi_1.0.0-1_aarch64-linux-gnu.tgz.zip)
 
 
 ## API for Tinker Edge R
 
-[ASUS Connectivity Manager Command Line Interface User Manual V1.0](https://tinker-board.asus.com/images/doc/download/Asus_Connectivity_Manager_v1.0_20220208.pdf)
+* [ASUS Connectivity Manager Command Line Interface User Manual V1.0](https://tinker-board.asus.com/images/doc/download/Asus_Connectivity_Manager_v1.0_20220208.pdf)
