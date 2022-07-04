@@ -580,6 +580,7 @@ image", and click "Apply".*
 settings. Please wipe and re-flash the OS image to change boot logo back
 to default settings.*
 
+&nbsp;
 
 ## Fan Control
 * **For Tinker Board 2 / Tinker Board 2S**
