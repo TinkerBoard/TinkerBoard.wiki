@@ -579,3 +579,25 @@ image", and click "Apply".*
 *The boot image change stays even when the board is reset to factory
 settings. Please wipe and re-flash the OS image to change boot logo back
 to default settings.*
+
+
+## Fan Control
+* **For Tinker Board 2 / Tinker Board 2S**
+* The FAN connector offers **500mA maximum** by hardware design.
+* It provides be controlled High/Low speed by software and kindly find the control method below:
+
+    1. **High speed** setting on **FAN_SPD_CTRL**
+
+        ```
+        sudo -i
+        echo "154" > /sys/class/gpio/export
+        echo "out" > /sys/class/gpio/gpio154/direction
+        echo "1" > /sys/class/gpio/gpio154/value
+        ```
+    2.  **Low speed** setting on **FAN_SPD_CTRL**
+
+        ```
+        echo "0" > /sys/class/gpio/gpio154/value
+        ```
+
+
