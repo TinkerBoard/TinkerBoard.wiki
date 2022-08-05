@@ -143,11 +143,27 @@ Setting Up:
 ## Sample code for controlling GPIO
 ### Tinker Board (S) / Tinker Board (S) R2.0:
 
-For GPIO API, please refer to the documentation on the Tinker Board website: https://tinker-board.asus.com/doc_tbs.html#gpio
+- For GPIO API, please refer to the documentation on the Tinker Board website:
+    https://tinker-board.asus.com/doc_tbs.html#gpio
 
-WiringPi C: https://github.com/TinkerBoard/gpio_lib_c
+- WiringPi C:
+    https://github.com/TinkerBoard/gpio_lib_c
 
-WiringPi Python: https://github.com/TinkerBoard/gpio_lib_python
+- WiringPi Python:
+    Install gpio_lib_python steps:
+
+    ````
+    git clone https://github.com/TinkerBoard/gpio_lib_python.git
+    sudo apt-get install python-dev python2.7-dev python3-dev
+    cd gpio_lib_python/
+    sudo python3 setup.py install
+    sudo python setup.py install
+    python3 -c 'import ASUS; print(ASUS.__path__)'
+    cd test/
+    python3 GPIO_IN_OUT_test.py
+    ````
+
+
 
 ### Tinker Board 2 series:
 **C:**
