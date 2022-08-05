@@ -143,13 +143,13 @@ Setting Up:
 ## Sample code for controlling GPIO
 ### Tinker Board (S) / Tinker Board (S) R2.0:
 
-- For GPIO API, please refer to the documentation on the Tinker Board website:
+- For GPIO API, please refer to the documentation on the Tinker Board website:  
     https://tinker-board.asus.com/doc_tbs.html#gpio
 
-- WiringPi C:
+- WiringPi C:  
     https://github.com/TinkerBoard/gpio_lib_c
 
-- WiringPi Python:
+- WiringPi Python:  
     Install gpio_lib_python steps:
 
     ````
