@@ -9,7 +9,7 @@
   3. **sudo apt-get update**
   4. **install PaPiRus kit as follow steps**
       ˋˋˋˋ
-      # Install dependencies
+      * Install dependencies
       sudo apt-get install git bc i2c-tools fonts-freefont-ttf whiptail make gcc -y
       # For Python 2
       sudo apt-get install python-pil python-smbus python-dateutil -y
