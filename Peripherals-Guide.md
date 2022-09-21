@@ -9,7 +9,7 @@
 3. **sudo apt-get update**
 4. **install PaPiRus kit as follow steps**
 
-ˊˊˊˊ
+ˋˋˋˋ
 # Install dependencies
 sudo apt-get install git bc i2c-tools fonts-freefont-ttf whiptail make gcc -y
 # For Python 2
@@ -28,6 +28,6 @@ git apply papirus-PHAT.diff # for PHAT ePaper
 sudo python setup.py install    # Install PaPirRus python library
 # For Python 3
 sudo python3 setup.py install    # Install PaPirRus python library
-ˊˊˊˊ
+ˋˋˋˋ
 
 ### <PaPiRus Zero ePaper/eInk pHAT v1.2>
