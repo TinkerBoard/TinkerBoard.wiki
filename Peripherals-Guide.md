@@ -4,29 +4,29 @@
 ## Pi Supply
 
 ### <PaPiRus ePaper / eInk Screen HAT for Raspberry Pi>
-1. **enable i2c6 and spi1 in tinker-config then reboot device**
-2. **connect to network**
-3. **sudo apt-get update**
-4. **install PaPiRus kit as follow steps**
-       ˋˋˋˋ
-       # Install dependencies
-       sudo apt-get install git bc i2c-tools fonts-freefont-ttf whiptail make gcc -y
-       # For Python 2
-       sudo apt-get install python-pil python-smbus python-dateutil -y
-       # For Python 3
-       sudo apt-get install python3-pil python3-smbus python3-dateutil python3-distutils -y
+  1. **enable i2c6 and spi1 in tinker-config then reboot device**
+  2. **connect to network**
+  3. **sudo apt-get update**
+  4. **install PaPiRus kit as follow steps**
+      ˋˋˋˋ
+      # Install dependencies
+      sudo apt-get install git bc i2c-tools fonts-freefont-ttf whiptail make gcc -y
+      # For Python 2
+      sudo apt-get install python-pil python-smbus python-dateutil -y
+      # For Python 3
+      sudo apt-get install python3-pil python3-smbus python3-dateutil python3-distutils -y
 
-       git clone --depth=1 https://github.com/PiSupply/PaPiRus.git
-       cd PaPiRus
+      git clone --depth=1 https://github.com/PiSupply/PaPiRus.git
+      cd PaPiRus
 
-       git apply papirus-HAT.diff # for HAT ePaper
-       or 
-       git apply papirus-PHAT.diff # for PHAT ePaper
+      git apply papirus-HAT.diff # for HAT ePaper
+      or 
+      git apply papirus-PHAT.diff # for PHAT ePaper
 
-       # For Python 2
-       sudo python setup.py install    # Install PaPirRus python library
-       # For Python 3
-       sudo python3 setup.py install    # Install PaPirRus python library
-       ˋˋˋˋ
+      # For Python 2
+      sudo python setup.py install    # Install PaPirRus python library
+      # For Python 3
+      sudo python3 setup.py install    # Install PaPirRus python library
+      ˋˋˋˋ
 
 ### <PaPiRus Zero ePaper/eInk pHAT v1.2>
