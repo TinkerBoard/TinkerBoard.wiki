@@ -15,6 +15,18 @@
       sudo apt-get install python-pil python-smbus python-dateutil -y
       # For Python 3
       sudo apt-get install python3-pil python3-smbus python3-dateutil python3-distutils -y
+
+      git clone --depth=1 https://github.com/PiSupply/PaPiRus.git
+      cd PaPiRus
+
+      git apply papirus-HAT.diff # for HAT ePaper
+      or 
+      git apply papirus-PHAT.diff # for PHAT ePaper
+
+      # For Python 2
+      sudo python setup.py install    # Install PaPirRus python library
+      # For Python 3
+      sudo python3 setup.py install    # Install PaPirRus python library
       ````
       
 
