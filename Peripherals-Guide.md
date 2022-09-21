@@ -9,9 +9,8 @@
   3. **sudo apt-get update**
   4. **install PaPiRus kit as follow steps**
       ````
-      $ cd [source code]
-      $ make ARCH=arm64 tinker2_defconfig
-      $ make ARCH=arm64 rk3399-tinker_board_2.img CROSS_COMPILE=aarch64-linux-gnu- -j8
+      # Install dependencies
+      sudo apt-get install git bc i2c-tools fonts-freefont-ttf whiptail make gcc -y
       ````
       
 
