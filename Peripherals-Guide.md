@@ -9,11 +9,11 @@
   3. **sudo apt-get update**
   4. **install PaPiRus kit as follow steps**
       ˋˋˋˋ
-      * Install dependencies
+      <Install dependencies
       sudo apt-get install git bc i2c-tools fonts-freefont-ttf whiptail make gcc -y
-      # For Python 2
+      < For Python 2
       sudo apt-get install python-pil python-smbus python-dateutil -y
-      # For Python 3
+      < For Python 3
       sudo apt-get install python3-pil python3-smbus python3-dateutil python3-distutils -y
 
       git clone --depth=1 https://github.com/PiSupply/PaPiRus.git
@@ -23,9 +23,9 @@
       or 
       git apply papirus-PHAT.diff # for PHAT ePaper
 
-      # For Python 2
+      < For Python 2
       sudo python setup.py install    # Install PaPirRus python library
-      # For Python 3
+      < For Python 3
       sudo python3 setup.py install    # Install PaPirRus python library
       ˋˋˋˋ
 
