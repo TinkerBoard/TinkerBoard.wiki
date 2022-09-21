@@ -29,5 +29,20 @@
       sudo python3 setup.py install    # Install PaPirRus python library
       ````
       
+      ````
+      sudo apt-get install libfuse-dev -y
+
+      mkdir /tmp/papirus
+      cd /tmp/papirus
+      git clone https://github.com/repaper/gratis.git
+
+      cd /tmp/papirus/gratis
+      git apply gratis.diff
+
+      make rpi EPD_IO=epd_io.h PANEL_VERSION='V231_G2'
+      sudo make rpi-install EPD_IO=epd_io.h PANEL_VERSION='V231_G2'
+      sudo systemctl enable epd-fuse.service
+      sudo reboot
+      ````
 
 ### <PaPiRus Zero ePaper/eInk pHAT v1.2>
