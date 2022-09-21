@@ -44,5 +44,13 @@
       sudo systemctl enable epd-fuse.service
       sudo reboot
       ````
+  5. **config the screen size 1.44 | 2.0 | 2.7**
+      ````
+      sudo papirus-set [1.44 | 2.0 | 2.7 ]
+      or
+      sudo papirus-config
+      ````
+  6. **execute the python scipt in PaPiRus/bin**
+
 
 ### <PaPiRus Zero ePaper/eInk pHAT v1.2>
