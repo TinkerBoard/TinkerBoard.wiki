@@ -52,6 +52,8 @@
       ````
   6. **execute the python scipt in PaPiRus/bin**
 
+* **Note**
+
 &nbsp;
 
 ### <PaPiRus Zero ePaper/eInk pHAT v1.2>
