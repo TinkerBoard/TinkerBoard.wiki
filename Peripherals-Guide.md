@@ -8,6 +8,11 @@
   2. **connect to network**
   3. **sudo apt-get update**
   4. **install PaPiRus kit as follow steps**
+      ````
+      $ cd [source code]
+      $ make ARCH=arm64 tinker2_defconfig
+      $ make ARCH=arm64 rk3399-tinker_board_2.img CROSS_COMPILE=aarch64-linux-gnu- -j8
+      ````
       
 
 ### <PaPiRus Zero ePaper/eInk pHAT v1.2>
