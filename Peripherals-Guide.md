@@ -1,0 +1,1 @@
+# Tinker Board 2 & Tinker Board 2S
