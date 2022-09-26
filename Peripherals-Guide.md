@@ -62,12 +62,11 @@
 &nbsp;
 
 ### <PaPiRus Zero ePaper/eInk pHAT v1.2>
-
   1. **enable i2c6 and spi1 in tinker-config then reboot device**
   2. **connect to network**
   3. **sudo apt-get update**
   4. **install PaPiRus kit as follow steps**
-   ````
+      ````
       # Install dependencies
       sudo apt-get install git bc i2c-tools fonts-freefont-ttf whiptail make gcc -y
       # For Python 2
@@ -87,6 +86,7 @@
       # For Python 3
       sudo python3 setup.py install    # Install PaPirRus python library
       ````
+      
       ````
       sudo apt-get install libfuse-dev -y
 
@@ -115,10 +115,3 @@
   2. need to execute setup.py command every time modify files in PaPiRus
   3. some python script use RPI kit, we don't support it, like papirus-snake and  papirus-can etc.
   4. all modification base on follow link, and just for research, https://github.com/PiSupply/PaPiRus
-
-
-&nbsp;
-
-
-### < Pi PoE Switch HAT - Power over Ethernet for Raspberry Pi > 
-      
