@@ -123,7 +123,7 @@ https://github.com/PiSupply/lora_gateway
       ````
   &nbsp;
 
-### <IoT Gateway HAT for Raspberry Pi (868MHz/915MHz) with LoRa®>
+### <Pi Supply PaPiRus Zero ePaper/eInk pHAT v1.2>
   1. **enable spi in tinker-config then reboot**
       ````
       sudo tinker-config
@@ -141,7 +141,7 @@ https://github.com/PiSupply/lora_gateway
       # Install cython
       sudo pip install cython
       ````
-  5. **modify library.cfg in lorthon_libloragw_modified/libloragw＊*
+  5. **modify library.cfg in lorthon_libloragw_modified/libloragw**
       ````
       nano libloragw/library.cfg
       # The value of PLATFORM represents the config file at libloragw/inc folder, eg iotloragw_tnk2 = inc/iotloragw_tnk2.h
@@ -348,7 +348,7 @@ https://github.com/PiSupply/lora_gateway
       # Install cython
       sudo pip install cython
       ````
-  5. **modify library.cfg in lorthon_libloragw_modified/libloragw＊*
+  5. **modify library.cfg in lorthon_libloragw_modified/libloragw**
       ````
       nano libloragw/library.cfg
       # The value of PLATFORM represents the config file at libloragw/inc folder, eg iotloragw_tnk2 = inc/iotloragw_tnk2.h
