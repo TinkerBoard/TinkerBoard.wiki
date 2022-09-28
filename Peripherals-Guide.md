@@ -123,12 +123,28 @@
       ````
       git clone --recursive https://github.com/PiSupply/PiPoE.git
       ````
-　git clone --recursive https://github.com/PiSupply/PiPoE.git
   2. **Move install_tinker2.sh, removepower_tinkerboard2.py, pipoe_tinkerboard2.service and uninstall_tinkerboard2.sh to the folder PiPoE**
   3. **Execute install_tinker2.sh for installation**
   4. **For uninstallation, please execute uninstall_tinkerboard2.sh**
   5. **Commands for LED controlling**
-
+      ````
+      gpio -g mode 86 out
+      gpio -g write 86 1
+      ````
+  6. **Turn on the green of the dual LED**
+      ````
+      gpio -g mode 84 out 
+      gpio -g mode 87 out 
+      gpio -g write 84 1 
+      gpio -g write 87 0
+      ````
+  5. **Turn on the amber of the dual LED**
+      ````
+      gpio -g mode 84 out
+      gpio -g mode 87 out
+      gpio -g write 84 0
+      gpio -g write 87 1
+      ````
 &nbsp;
 
 ### <IoT LoRa Gateway HAT>
