@@ -145,9 +145,9 @@
       gpio -g write 84 0
       gpio -g write 87 1
       ````
-&nbsp;
+  &nbsp;
 
-
+### <IoT LoRa Gateway HAT>
   1. **enable spi in tinker-config then reboot**
       ````
       sudo tinker-config
