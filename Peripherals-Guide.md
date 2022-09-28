@@ -118,7 +118,7 @@
 
 &nbsp;
 
-### <Pi PoE Switch HAT - Power over Ethernet for Raspberry Pi>
+### <IoT Gateway HAT for Raspberry Pi (868MHz/915MHz) with LoRa>
   1. **Open the terminal and run the following command**　
       ````
       git clone --recursive https://github.com/PiSupply/PiPoE.git
@@ -147,7 +147,7 @@
       ````
   &nbsp;
 
-### <IoT LoRa Gateway HAT>
+### <PaPiRus ePaper / eInk Screen HAT for Raspberry Pi>
   1. **enable spi in tinker-config then reboot**
       ````
       sudo tinker-config
