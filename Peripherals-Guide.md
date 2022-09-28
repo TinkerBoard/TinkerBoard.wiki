@@ -1,4 +1,5 @@
 # Tinker Board R2.0 / Tinker Board S R2.0
+## Pi Supply
 ### <Pi PoE Switch HAT - Power over Ethernet for Raspberry Pi>
   1. **Open the terminal and run the following command**　
       ````
@@ -46,7 +47,7 @@
       # Install cython
       sudo pip install cython
       ````
-  5. **modify library.cfg in lorthon_libloragw_modified/libloragw＊*
+  5. **modify library.cfg in lorthon_libloragw_modified/libloragw**
       ````
       nano libloragw/library.cfg
       # The value of PLATFORM represents the config file at libloragw/inc folder, eg iotloragw_tnk2 = inc/iotloragw_tnk2.h
