@@ -1,4 +1,4 @@
-## Boot modes
+## 1. Boot modes
 ### UMS mode
 The USB mass storage class is a USB function which can be used to export and share the storage. When the board is booted into the UMS mode, it shares the internal storage (eMMC) to the connected PC just like a hard drive connected to the PC. Then, the users can use the software such as [balenaEtcher](https://www.balena.io/etcher/) to flash the image into the internal storage (eMMC).
 
@@ -28,7 +28,7 @@ Recovery from SD’s image system & without the PC mode
 It would boot up to the RootFS.
 5. use either command dd or methods to flash new image file to eMMC(mmcblk1).
 
-## Flash Image
+## 2. Flash Image
 ### This is general for Tinker Board (S), Tinker Board (S) R2.0 & Tinker Board 2 seires.
 You can use the software such as balenaEthcher to flash the images into the SD cards or the internal storage (eMMC) on the board when the board is booted into the UMS mode.
 
@@ -87,7 +87,7 @@ Setting Up:
 
 5. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board to boot up.
 
-## GPIO Config Table
+## 3. GPIO
 
 ### GPIO Config Table for Tinker Board (S) / Tinker Board (S) R2.0:
 
@@ -320,7 +320,7 @@ To run the python sample code by the following commands:
 Ps: Please reference the pin value by ‘gpio readall’.
 
 
-## Power management tool
+## 4. Power management tool
 
 ### Debian only
 
@@ -364,7 +364,7 @@ Ps: Please reference the pin value by ‘gpio readall’.
 
 4. Press "Ctrl" + "C" to exit Tinker Power Management anytime. 
 
-## Swapfile
+## 5. Swapfile
 Follow along the steps to use eMMC as swap: 
 1. ```sudo mkdir /media/linaro/emmc ```
 2. add command line below in  ```sudo vi /etc/fstab```
@@ -392,7 +392,7 @@ Follow along the steps to use eMMC as swap:
 Reference:
 https://manpages.debian.org/buster/dphys-swapfile/dphys-swapfile.8.en.html
 
-## OpenCV how to install
+## 6. OpenCV how to install
 
 ### Install library from Debian repo
 
@@ -467,7 +467,7 @@ Reference:
 https://linuxize.com/post/how-to-install-opencv-on-debian-10/
 
 
-## Tinker Config Application
+## 7. Tinker Config Application
 
 ### Introduction
 
@@ -598,7 +598,7 @@ to default settings.*
 
 &nbsp;
 
-## Fan Control
+## 8. Fan Control
 * **For Tinker Board 2 / Tinker Board 2S**
 * The FAN connector offers **500mA maximum** by hardware design.
 * It provides be controlled High/Low speed by software and kindly find the control method below:
