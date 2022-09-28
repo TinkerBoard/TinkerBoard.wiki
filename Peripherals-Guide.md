@@ -117,7 +117,7 @@
   4. all modification base on follow link, and just for research, https://github.com/PiSupply/PaPiRus
 
 &nbsp;
-### <Tinker Board/ Tinker Board 2 Pi PoE HAT enablement　Installation>
+### <Pi PoE Switch HAT - Power over Ethernet for Raspberry Pi>
   1. **Open the terminal and run the following command**　
       ````
       git clone --recursive https://github.com/PiSupply/PiPoE.git
@@ -128,7 +128,8 @@
   4. **For uninstallation, please execute uninstall_tinkerboard2.sh**
 
 &nbsp;
-### <IOT LoRa Gateway HAT at Raspberry Pi GPIO Pinout>
+
+### <IoT LoRa Gateway HAT>
   1. **enable spi in tinker-config then reboot**
       ````
       sudo tinker-config
