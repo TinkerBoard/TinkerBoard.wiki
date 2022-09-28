@@ -140,8 +140,7 @@ Setting Up:
 | --- | --- | --- | GND | ---| 39 | 40 | GPIO3_D7 | I2S0_SDO0 | --- | GPIO: /sys/class/gpio/gpio127 | 3,31 |
 
 
-## Sample code for controlling GPIO
-### Tinker Board (S) / Tinker Board (S) R2.0:
+### Sample code for Tinker Board (S) / Tinker Board (S) R2.0:
 
 - For GPIO API, please refer to the documentation on the Tinker Board website:  
     https://tinker-board.asus.com/doc_tbs.html#gpio
@@ -165,7 +164,7 @@ Setting Up:
 
 
 
-### Tinker Board 2 series:
+### Sample code for Tinker Board 2 series:
 **C:**
 
 C is a general-purpose, imperative computer programming language, supporting structured programming, lexical variable scope and recursion, while a static type system prevents many unintended operations.
