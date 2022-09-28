@@ -117,6 +117,7 @@
   4. all modification base on follow link, and just for research, https://github.com/PiSupply/PaPiRus
 
 &nbsp;
+
 ### <Pi PoE Switch HAT - Power over Ethernet for Raspberry Pi>
   1. **Open the terminal and run the following command**　
       ````
@@ -126,6 +127,7 @@
   2. **Move install_tinker2.sh, removepower_tinkerboard2.py, pipoe_tinkerboard2.service and uninstall_tinkerboard2.sh to the folder PiPoE**
   3. **Execute install_tinker2.sh for installation**
   4. **For uninstallation, please execute uninstall_tinkerboard2.sh**
+  5. **Commands for LED controlling**
 
 &nbsp;
 
