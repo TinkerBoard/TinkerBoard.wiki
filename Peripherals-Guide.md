@@ -147,7 +147,6 @@
       ````
 &nbsp;
 
-### <IoT LoRa Gateway HAT>
 
   1. **enable spi in tinker-config then reboot**
       ````
