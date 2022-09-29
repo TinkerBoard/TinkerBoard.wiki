@@ -49,6 +49,7 @@
   6. **execute the python scipt in PaPiRus/bin**  
 
   **Note**
+
   1.couse of HW limitation, SW1 can't work on HAT, and SW2 can't work on PHAT, board pin 36 is pulled high to 3.3V by HW
 
   2.need to execute setup.py command every time modify files in PaPiRus
@@ -114,9 +115,7 @@
       cd util_tx_test
       ./util_tx_test -r 1257 -f 915 -k 1 -m LORA -b 125 -s 9 -c 2 -l 9
       ````
-  4. All modification based on following links, and just for research
-https://github.com/galalmounir/lorthon
-https://github.com/PiSupply/lora_gateway
+  4. All modification based on following links, and just for research https://github.com/galalmounir/lorthon https://github.com/PiSupply/lora_gateway
 
 &nbsp;
 
