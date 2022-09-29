@@ -318,6 +318,8 @@ To run the python sample code by the following commands:
 
 Ps: Please reference the pin value by ‘gpio readall’.
 
+### Application note for Tinker Board 2 series:
+Due to hardware design limitations of certain pins, some designs incorporate level shifters, so there are a few things to keep in mind when using them.
 
 ## 4. Power management tool
 
