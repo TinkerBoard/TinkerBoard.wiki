@@ -322,7 +322,7 @@ Ps: Please reference the pin value by ‘gpio readall’.
 Due to hardware design limitations of certain pins, some designs incorporate level shifters, so there are a few things to keep in mind when using them.
 
 - The location of pins with level shifter:
-Pins number: 7, 13, 15, 16, 18, 26
+- Pins number: 7, 13, 15, 16, 18, 26
 ![image](https://user-images.githubusercontent.com/97945168/192920845-185e949e-ca3d-4d22-ab8c-8c41af04dea7.png)
 
 **Precautions for use:**
@@ -338,7 +338,7 @@ If used as a GPI
 ![image](https://user-images.githubusercontent.com/97945168/192922029-1f36e537-d083-43f2-a102-5ac168efdad1.png)
 
 
-• Recommended circuits:
+• **Recommended circuits:**
 ![image](https://user-images.githubusercontent.com/97945168/192922637-8e17a1a8-ebfb-49c1-acc8-1bc7e333636c.png)
 
 
