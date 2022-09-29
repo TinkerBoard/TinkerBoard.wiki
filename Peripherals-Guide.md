@@ -1,33 +1,61 @@
 # Tinker Board R2.0 / Tinker Board S R2.0
 ## Pi Supply
 ### <Pi PoE Switch HAT - Power over Ethernet for Raspberry Pi>
-  1. **Open the terminal and run the following command**　
+  1. **Enable i2c6 and spi1 in tinker-config then reboot device**　
+  2. **Connect to network**
+  3. **Sudo apt-get update**
+  4. **Install PaPiRus kit as follow steps**
       ````
-      git clone --recursive https://github.com/PiSupply/PiPoE.git
+      # Install dependencies
+      sudo apt-get install git bc i2c-tools fonts-freefont-ttf whiptail make gcc -y
+      # For Python 2
+sudo apt-get install python-pil python-smbus python-dateutil -y
+      # For Python 3
+      sudo apt-get install python3-pil python3-smbus python3-dateutil python3-distutils -y
+      
+      git clone --depth=1 https://github.com/PiSupply/PaPiRus.git
+      cd PaPiRus
+      
+      git apply papirus-HAT.diff # for HAT ePaper
+      or 
+      git apply papirus-PHAT.diff # for PHAT ePaper
+      
+      # For Python 2
+      sudo python setup.py install    # Install PaPirRus python library
+      # For Python 3
+      sudo python3 setup.py install    # Install PaPirRus python library
       ````
-  2. **Move install_tinkerboard.sh, removepower_tinkerboard.py, pipoe_tinkerboard.service and uninstall_tinkerboard.sh to the folder PiPoE**
-  3. **Execute install_tinker.sh for installation**
-  4. **For uninstallation, please execute uninstall_tinkerboard.sh**
-  5. **Commands for LED controlling**
       ````
-      gpio -g mode 23 out
-      gpio -g write 23 1
+      sudo apt-get install libfuse-dev -y
+      
+      mkdir /tmp/papirus
+      cd /tmp/papirus
+      git clone https://github.com/repaper/gratis.git
+      
+      cd /tmp/papirus/gratis
+      git apply gratis.diff
+      
+      make rpi EPD_IO=epd_io.h PANEL_VERSION='V231_G2'
+      sudo make rpi-install EPD_IO=epd_io.h PANEL_VERSION='V231_G2'
+      sudo systemctl enable epd-fuse.service
+      sudo reboot
       ````
-  6. **Turn on the green of the dual LED**
+  5. **Config the screen size 1.44 | 2.0 | 2.7**
       ````
-      gpio -g mode 22 out
-      gpio -g mode 24 out
-      gpio -g write 22 1
-      gpio -g write 24 0
+      sudo papirus-set [1.44 | 2.0 | 2.7 ]
+      or
+      sudo papirus-config
       ````
-  5. **Turn on the amber of the dual LED**
-      ````
-      gpio -g mode 22 out
-      gpio -g mode 24 out
-      gpio -g write 22 0
-      gpio -g write 24 1
-      ````
-  &nbsp;
+  6. **execute the python scipt in PaPiRus/bin**  
+
+  **Note**
+  1.couse of HW limitation, SW1 can't work on HAT, and SW2 can't work on PHAT, board pin 36 is pulled high to 3.3V by HW
+
+  2.need to execute setup.py command every time modify files in PaPiRus
+
+  3.some python script use RPI kit, we don't support it, like papirus-snake and  papirus-can etc.
+
+  4.all modification base on follow link, and just for research,https://github.com/PiSupply/PaPiRus    
 
 ### <IoT Gateway HAT for Raspberry Pi (868MHz/915MHz) with LoRa®>
   1. **enable spi in tinker-config then reboot**
@@ -95,13 +123,28 @@ https://github.com/PiSupply/lora_gateway
 # Tinker Board 2 / Tinker Board 2S
 ## Pi Supply
 ### <Pi PoE Switch HAT - Power over Ethernet for Raspberry Pi>
-  1. **Open the terminal and run the following command**　
-      ````
-      git clone --recursive https://github.com/PiSupply/PiPoE.git
-      ````
-  2. **Move install_tinkerboard.sh, removepower_tinkerboard.py, pipoe_tinkerboard.service and uninstall_tinkerboard.sh to the folder PiPoE**
-  3. **Execute install_tinker.sh for installation**
-  4. **For uninstallation, please execute uninstall_tinkerboard.sh**
+  1. **Enable i2c6 and spi1 in tinker-config then reboot device**　
+  2. **Connect to network**
+  3. **Sudo apt-get update**
+  4. **Install PaPiRus kit as follow steps**
+# Install dependencies
+sudo apt-get install git bc i2c-tools fonts-freefont-ttf whiptail make gcc -y
+# For Python 2
+sudo apt-get install python-pil python-smbus python-dateutil -y
+# For Python 3
+sudo apt-get install python3-pil python3-smbus python3-dateutil python3-distutils -y
+
+git clone --depth=1 https://github.com/PiSupply/PaPiRus.git
+cd PaPiRus
+
+git apply papirus-HAT.diff # for HAT ePaper
+or 
+git apply papirus-PHAT.diff # for PHAT ePaper
+
+# For Python 2
+sudo python setup.py install    # Install PaPirRus python library
+# For Python 3
+sudo python3 setup.py install    # Install PaPirRus python library
   5. **Commands for LED controlling**
       ````
       gpio -g mode 23 out
@@ -114,7 +157,7 @@ https://github.com/PiSupply/lora_gateway
       gpio -g write 22 1
       gpio -g write 24 0
       ````
-  5. **Turn on the amber of the dual LED**
+  7. **Turn on the amber of the dual LED**
       ````
       gpio -g mode 22 out
       gpio -g mode 24 out
