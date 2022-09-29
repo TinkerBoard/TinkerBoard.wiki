@@ -117,25 +117,21 @@
       # For Python 3
       sudo python3 setup.py install    # Install PaPirRus python library
       ````
-  5. **Commands for LED controlling**
+  5. 5.config the screen size 1.44 | 2.0 | 2.7
       ````
-      gpio -g mode 23 out
-      gpio -g write 23 1
+      sudo papirus-set [1.44 | 2.0 | 2.7 ]
+      or
+      sudo papirus-config
       ````
-  6. **Turn on the green of the dual LED**
-      ````
-      gpio -g mode 22 out
-      gpio -g mode 24 out
-      gpio -g write 22 1
-      gpio -g write 24 0
-      ````
-  7. **Turn on the amber of the dual LED**
-      ````
-      gpio -g mode 22 out
-      gpio -g mode 24 out
-      gpio -g write 22 0
-      gpio -g write 24 1
-      ````
+6.execute the python scipt in PaPiRus/bin
+ 
+  **Note**
+
+  1.couse of HW limitation, SW1 can't work on HAT, and SW2 can't work on PHAT, board pin 36 is pulled high to 3.3V by HW
+  2.need to execute setup.py command every time modify files in PaPiRus
+  3.some python script use RPI kit, we don't support it, like papirus-snake and  papirus-can etc.
+  4.all modification base on follow link, and just for research,https://github.com/PiSupply/PaPiRus
+ 
   &nbsp;
 
 ### <Pi PoE Switch HAT - Power over Ethernet for Raspberry Pi>
