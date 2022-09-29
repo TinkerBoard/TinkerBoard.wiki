@@ -332,9 +332,11 @@ If used as a GPI
 - If default status=0, it is recommended to use 100KΩ resistor to pull-down.
 - This pin can no longer be set to GPO by the software (unless the external resistor design is modified!).
 
-•	Requirements in the datasheet for input:
+• Requirements in the datasheet for input:
 ![image](https://user-images.githubusercontent.com/97945168/192922029-1f36e537-d083-43f2-a102-5ac168efdad1.png)
-•	Recommended circuits:
+
+
+• Recommended circuits:
 ![image](https://user-images.githubusercontent.com/97945168/192922103-b43707d6-bad1-41a2-bbc5-f2834920aba3.png)
 
 
