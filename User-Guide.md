@@ -325,6 +325,9 @@ Due to hardware design limitations of certain pins, some designs incorporate lev
 - Pins number: 7, 13, 15, 16, 18, 26
 ![image](https://user-images.githubusercontent.com/97945168/192920845-185e949e-ca3d-4d22-ab8c-8c41af04dea7.png)
 
+**Precautions for use:**
+- If used as a GPI
+* A pull-up/ pull-down resistor is needed to automatically restore the default state.
 
 ## 4. Power management tool
 
