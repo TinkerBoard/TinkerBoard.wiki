@@ -46,7 +46,7 @@
       or
       sudo papirus-config
       ````
-  6. **execute the python scipt in PaPiRus/bin**  
+  6. **Execute the python scipt in PaPiRus/bin**  
 
   **Note**
 
@@ -59,16 +59,16 @@
   4.all modification base on follow link, and just for research,https://github.com/PiSupply/PaPiRus    
 
 ### <IoT Gateway HAT for Raspberry Pi (868MHz/915MHz) with LoRa®>
-  1. **enable spi in tinker-config then reboot**
+  1. **Enable spi in tinker-config then reboot**
       ````
       sudo tinker-config
       # Enable spi2 when using Tinker/Tinker S
       # Enable spi1 when using Tinker2
       sudo reboot
       ````
-  2. **copy lorthon_libloragw_modified into device**
-  3. **connect to network**
-  4. **install dependencies as following steps**
+  2. **Copy lorthon_libloragw_modified into device**
+  3. **Connect to network**
+  4. **Install dependencies as following steps**
       ````
       cd lorthon_libloragw_modified
       # Install pip on python2.7
@@ -76,20 +76,20 @@
       # Install cython
       sudo pip install cython
       ````
-  5. **modify library.cfg in lorthon_libloragw_modified/libloragw**
+  5. **Modify library.cfg in lorthon_libloragw_modified/libloragw**
       ````
       nano libloragw/library.cfg
       # The value of PLATFORM represents the config file at libloragw/inc folder, eg iotloragw_tnk2 = inc/iotloragw_tnk2.h
       # For Tinker/Tinker S, set PLATFORM value to iotloragw_tnk
       # For Tinker2, set PLATFORM value to iotloragw_tnk2
       ````
-  6. **build python library**
+  6. **Build python library**
       ````
       cd lorthon_libloragw_modified
       make
       sudo cp output/lorthon.so /usr/lib/python2.7/lorthon.so
       ````
- 7. **use python with lorthon library**
+ 7. **Use python with lorthon library**
       ````
       sudo python
       =========== in python ============
@@ -126,24 +126,26 @@
   2. **Connect to network**
   3. **Sudo apt-get update**
   4. **Install PaPiRus kit as follow steps**
-# Install dependencies
-sudo apt-get install git bc i2c-tools fonts-freefont-ttf whiptail make gcc -y
-# For Python 2
-sudo apt-get install python-pil python-smbus python-dateutil -y
-# For Python 3
-sudo apt-get install python3-pil python3-smbus python3-dateutil python3-distutils -y
-
-git clone --depth=1 https://github.com/PiSupply/PaPiRus.git
-cd PaPiRus
-
-git apply papirus-HAT.diff # for HAT ePaper
-or 
-git apply papirus-PHAT.diff # for PHAT ePaper
-
-# For Python 2
-sudo python setup.py install    # Install PaPirRus python library
-# For Python 3
-sudo python3 setup.py install    # Install PaPirRus python library
+      ````
+      # Install dependencies
+      sudo apt-get install git bc i2c-tools fonts-freefont-ttf whiptail make gcc -y
+      # For Python 2
+      sudo apt-get install python-pil python-smbus python-dateutil -y
+      # For Python 3
+      sudo apt-get install python3-pil python3-smbus python3-dateutil python3-distutils -y
+      
+      git clone --depth=1 https://github.com/PiSupply/PaPiRus.git
+      cd PaPiRus
+      
+      git apply papirus-HAT.diff # for HAT ePaper
+      or 
+      git apply papirus-PHAT.diff # for PHAT ePaper
+      
+      # For Python 2
+      sudo python setup.py install    # Install PaPirRus python library
+      # For Python 3
+      sudo python3 setup.py install    # Install PaPirRus python library
+      ````
   5. **Commands for LED controlling**
       ````
       gpio -g mode 23 out
