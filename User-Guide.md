@@ -326,8 +326,17 @@ Due to hardware design limitations of certain pins, some designs incorporate lev
 ![image](https://user-images.githubusercontent.com/97945168/192920845-185e949e-ca3d-4d22-ab8c-8c41af04dea7.png)
 
 **Precautions for use:**
-- If used as a GPI
-* A pull-up/ pull-down resistor is needed to automatically restore the default state.
+If used as a GPI
+- A pull-up/ pull-down resistor is needed to automatically restore the default state.
+- If default status=1, need to add an external pull-up resistor and must be less than 1.65KΩ.
+- If default status=0, it is recommended to use 100KΩ resistor to pull-down.
+- This pin can no longer be set to GPO by the software (unless the external resistor design is modified!).
+
+•	Requirements in the datasheet for input:
+![image](https://user-images.githubusercontent.com/97945168/192922029-1f36e537-d083-43f2-a102-5ac168efdad1.png)
+•	Recommended circuits:
+![image](https://user-images.githubusercontent.com/97945168/192922103-b43707d6-bad1-41a2-bbc5-f2834920aba3.png)
+
 
 ## 4. Power management tool
 
