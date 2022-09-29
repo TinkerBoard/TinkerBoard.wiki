@@ -337,8 +337,6 @@ If used as a GPI
 
 
 • Recommended circuits:
-![image](https://user-images.githubusercontent.com/97945168/192922103-b43707d6-bad1-41a2-bbc5-f2834920aba3.png)
-
 
 ## 4. Power management tool
 
