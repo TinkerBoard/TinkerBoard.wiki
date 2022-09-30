@@ -28,6 +28,12 @@
       gpio -g write 24 1
       ````
 ### <IoT Gateway HAT for Raspberry Pi (868MHz/915MHz) with LoRa®>
+   |Product | SPI interface ID | Reset GPIO ID|
+   |-- | -- | --|
+   |Tinker/Tinker S | 2.0 | 167|
+   |Tinker 2 | 1.0 | 84|
+   |Raspberry Pi 3 | 0.0 | 22|
+
   1. **Enable spi in tinker-config then reboot**
       ````
       sudo tinker-config
@@ -225,6 +231,12 @@
 &nbsp;
 
 ### <IoT Gateway HAT for Raspberry Pi (868MHz/915MHz) with LoRa®>
+   |Product | SPI interface ID | Reset GPIO ID|
+   |-- | -- | --|
+   |Tinker/Tinker S | 2.0 | 167|
+   |Tinker 2 | 1.0 | 84|
+   |Raspberry Pi 3 | 0.0 | 22|
+
   1. **Enable spi in tinker-config then reboot**
       ````
       sudo tinker-config
