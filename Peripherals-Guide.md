@@ -28,6 +28,7 @@
       gpio -g write 24 1
       ````
 ### <IoT Gateway HAT for Raspberry Pi (868MHz/915MHz) with LoRa®>
+   IOT LoRa Gateway HAT at Raspberry Pi GPIO Pinout
    |Product | SPI interface ID | Reset GPIO ID|
    |-- | -- | --|
    |Tinker/Tinker S | 2.0 | 167|
@@ -231,6 +232,7 @@
 &nbsp;
 
 ### <IoT Gateway HAT for Raspberry Pi (868MHz/915MHz) with LoRa®>
+   IOT LoRa Gateway HAT at Raspberry Pi GPIO Pinout
    |Product | SPI interface ID | Reset GPIO ID|
    |-- | -- | --|
    |Tinker/Tinker S | 2.0 | 167|
