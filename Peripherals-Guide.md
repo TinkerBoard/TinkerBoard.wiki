@@ -39,7 +39,6 @@
       ````
       sudo tinker-config
       # Enable spi2 when using Tinker/Tinker S
-      # Enable spi1 when using Tinker2
       sudo reboot
       ````
   2. **Copy lorthon_libloragw_modified into device**
@@ -57,7 +56,6 @@
       nano libloragw/library.cfg
       # The value of PLATFORM represents the config file at libloragw/inc folder, eg iotloragw_tnk2 = inc/iotloragw_tnk2.h
       # For Tinker/Tinker S, set PLATFORM value to iotloragw_tnk
-      # For Tinker2, set PLATFORM value to iotloragw_tnk2
       ````
   6. **Build python library**
       ````
