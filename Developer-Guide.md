@@ -2357,7 +2357,62 @@ import mraa.*;
 Gpio gpio3 = new Gpio(TinkerBoard.TINKERBOARD_PIN3.swigValue());
 gpio3.dir(Dir.DIR_OUT);
 gpio3.write(1);
+```
 
+-I2c
+```
+import mraa.*;
+
+//Test I2c interface
+I2c i2c = new I2c(TinkerBoard2I2C.TINKERBOARD_2_I2C6.swigValue());
+//Test by ADXL345 accelerometer I2c device
+i2c.address((short) 0x53);
+i2c.writeReg((short)0x01, (short) 0x57);
+try {
+    Thread.sleep(1000);
+} catch (InterruptedException e) {
+    e.printStackTrace();
+}
+i2c.adress((short) 0x50);
+Log.d(TAG, "i2c2 read: 0x" + Integer.toHexString(i2c.readReg((short)0x01)));
+```
+
+- Pwm
+```
+import mraa.*;
+
+//enable the pwm0 signal
+Pwm pwm =  new Pwm(TinkerBoard.TINKERBOARD_PIN32.swigValue());
+pwm.period_us(20000);
+pwm.write((float) 0.5);
+pwm.enable(true);
+
+//release the pwm signal
+pwm.enable(false);
+pwm.unexport();
+```
+
+-Spi
+```
+import mraa.*;
+
+//Test Spi5 interface
+Spi spi = new Spi(TinkerBoard2SPI.TINKERBOARD_2_SPI5.swigValue());
+byte[] recv = spi.write(new byte[]{0x41, 0x61});
+Log.d(TAG, String.format("onCreate: recv[0]=0x%x, recv[1]=0x%x, recv[0], recv[1]"));
+```
+
+-Uart
+```
+import mraa.*;
+
+//Test Uart4 interface
+Uart uart = new Uart(TinkerBoard2UART.TINKERBOARD_2_UART4.swigValue());
+uart.defaultConfig();
+uart.setBaudRate(115200);
+uart.writeStr("ASUS Tinker Board");
+String read = uart.readStr(6);
+Log.d(TAG, "uart4 read: " + read);
 ```
 
 
