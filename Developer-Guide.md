@@ -2363,7 +2363,7 @@ gpio3.write(1);
 ```
 import mraa.*;
 
-//Test I2c interface
+//Test I2c6 interface
 I2c i2c = new I2c(TinkerBoard2I2C.TINKERBOARD_2_I2C6.swigValue());
 //Test by ADXL345 accelerometer I2c device
 i2c.address((short) 0x53);
