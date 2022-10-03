@@ -2183,7 +2183,8 @@ The Sample codes of Mraa API for Tinker Board 2:
 The apk of Mraa API for Tinker Board 2:
 [Android-MraaDemo_tinkerboard2_APK.zip](https://github.com/TinkerBoard/TinkerBoard/files/8113319/Android-MraaDemo_tinkerboard2_APK.zip)
 
-
+GPIO pin test SOP:
+[GPIOpins_Test_SOP.pdf](https://github.com/TinkerBoard/TinkerBoard/blob/main/GPIOpins_Test_SOP.pdf)
 
 * Class
 
