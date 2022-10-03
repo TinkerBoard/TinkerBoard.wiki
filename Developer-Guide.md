@@ -2347,7 +2347,7 @@ The apk of Mraa API for Tinker Board 2:
 | wrtie(byte[] data) | byte[] | Check to see if data is available on the device for reading and time out | int(write size) |
 
 
-* The mraa API Class for Android
+* Example for 40 pin hardware interface
 - GPIO
 
 ```
