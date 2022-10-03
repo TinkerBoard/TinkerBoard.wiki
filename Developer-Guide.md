@@ -2184,7 +2184,20 @@ The apk of Mraa API for Tinker Board 2:
 [Android-MraaDemo_tinkerboard2_APK.zip](https://github.com/TinkerBoard/TinkerBoard/files/8113319/Android-MraaDemo_tinkerboard2_APK.zip)
 
 GPIO pin test SOP:
-[GPIOpins_Test_SOP.pdf](https://github.com/TinkerBoard/TinkerBoard/blob/main/GPIOpins_Test_SOP.pdf)
+[GPIOpins_Test_SOP.pdf](https://github.com/TinkerBoard/TinkerBoard/files/9696218/GPIOpins_Test_SOP.pdf)
+
+I2C test SOP
+[I2C_Test_SOP.pdf](https://github.com/TinkerBoard/TinkerBoard/files/9696221/I2C_Test_SOP.pdf)
+
+PWM test SOP
+[PWM_Test_SOP.pdf](https://github.com/TinkerBoard/TinkerBoard/files/9696235/PWM_Test_SOP.pdf)
+
+SPI test SOP
+[SPI_Test_SOP.pdf](https://github.com/TinkerBoard/TinkerBoard/files/9696239/SPI_Test_SOP.pdf)
+
+UART test SOP
+[UART_Test_SOP.pdf](https://github.com/TinkerBoard/TinkerBoard/files/9696243/UART_Test_SOP.pdf)
+
 
 * Class
 
