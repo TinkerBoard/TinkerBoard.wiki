@@ -2348,6 +2348,7 @@ The apk of Mraa API for Tinker Board 2:
 
 
 * Example for 40 pin hardware interface
+
 - GPIO
 
 ```
@@ -2377,7 +2378,9 @@ i2c.adress((short) 0x50);
 Log.d(TAG, "i2c2 read: 0x" + Integer.toHexString(i2c.readReg((short)0x01)));
 ```
 
+
 - Pwm
+
 ```
 import mraa.*;
 
