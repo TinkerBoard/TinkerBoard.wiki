@@ -138,6 +138,8 @@
   3. some python script use RPI kit, we don't support it, like papirus-snake and  papirus-can etc.
   4. all modification base on follow link, and just for research, https://github.com/PiSupply/PaPiRus
  
+[gratis.zip](https://github.com/TinkerBoard/TinkerBoard/files/9702483/gratis.zip)
+
   &nbsp;
 
 ### <Pi PoE Switch HAT - Power over Ethernet for Raspberry Pi>
@@ -225,6 +227,7 @@
   2. Need to execute setup.py command every time modify files in PaPiRus
   3. Some python script use RPI kit, we don't support it, like papirus-snake and  papirus-can etc.
   4. All modification base on follow link, and just for research, https://github.com/PiSupply/PaPiRus
+[gratis.zip](https://github.com/TinkerBoard/TinkerBoard/files/9702484/gratis.zip)
 
 
 &nbsp;
