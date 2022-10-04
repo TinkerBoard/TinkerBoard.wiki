@@ -1,8 +1,5 @@
 # Tinker Board R2.0 / Tinker Board S R2.0
 ## Pi Supply
-[gratis.zip](https://github.com/TinkerBoard/TinkerBoard/files/9702162/gratis.zip)
-
-
 ### <Pi PoE Switch HAT - Power over Ethernet for Raspberry Pi>
   1. **Open the terminal and run the following command**　
       ````
