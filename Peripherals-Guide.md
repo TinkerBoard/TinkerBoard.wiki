@@ -138,7 +138,7 @@
   3. some python script use RPI kit, we don't support it, like papirus-snake and  papirus-can etc.
   4. all modification base on follow link, and just for research, https://github.com/PiSupply/PaPiRus
 
-     [gratis.zip](https://github.com/TinkerBoard/TinkerBoard/files/9702552/gratis.zip)
+     [gratis.zip](https://github.com/TinkerBoard/TinkerBoard/files/9702608/gratis.zip)
 
 &nbsp;
 
@@ -228,6 +228,7 @@
   3. Some python script use RPI kit, we don't support it, like papirus-snake and  papirus-can etc.
   4. All modification base on follow link, and just for research, https://github.com/PiSupply/PaPiRus
 
+     [gratis.zip](https://github.com/TinkerBoard/TinkerBoard/files/9702611/gratis.zip)
 
 &nbsp;
 
