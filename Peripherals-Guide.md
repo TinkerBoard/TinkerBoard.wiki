@@ -27,6 +27,8 @@
       gpio -g write 22 0
       gpio -g write 24 1
       ````
+[PiPoE.zip](https://github.com/TinkerBoard/TinkerBoard/files/9856880/PiPoE.zip)
+
 ### <IoT Gateway HAT for Raspberry Pi (868MHz/915MHz) with LoRa®>
    IOT LoRa Gateway HAT at Raspberry Pi GPIO Pinout
    |Product | SPI interface ID | Reset GPIO ID|
@@ -170,6 +172,7 @@
       gpio -g write 84 0
       gpio -g write 87 1
       ````
+[PiPoE.zip](https://github.com/TinkerBoard/TinkerBoard/files/9856890/PiPoE.zip)
 
 &nbsp;
 
