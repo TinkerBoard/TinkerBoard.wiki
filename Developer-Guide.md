@@ -3,6 +3,7 @@
 
 ## Debian build instruction
 * **For Tinker Board 2 / Tinker Board 2S**
+Source code: https://github.com/TinkerBoard2/kernel (Debian) https://github.com/TinkerBoard2-Android/kernel (Android)
 ### Kernel 4.4  
   1. **Installing the build tools**  
       ````
