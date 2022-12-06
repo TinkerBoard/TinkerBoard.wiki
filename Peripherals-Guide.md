@@ -97,7 +97,7 @@
 
 # Tinker Board 2 / Tinker Board 2S
 ## Pi Supply
-### <PaPiRus ePaper / eInk Screen HAT for Raspberry Pi>
+### 1. PaPiRus ePaper / eInk Screen HAT for Raspberry Pi
   1. **Enable i2c6 and spi1 in tinker-config then reboot device**　
   2. **Connect to network**
   3. **Sudo apt-get update**
@@ -144,7 +144,7 @@
 
 &nbsp;
 
-### <Pi PoE Switch HAT - Power over Ethernet for Raspberry Pi>
+### 2. Pi PoE Switch HAT - Power over Ethernet for Raspberry Pi
   1. **Open the terminal and run the following command**
       ````
      git clone --recursive https://github.com/PiSupply/PiPoE.git
@@ -176,7 +176,7 @@
 
 &nbsp;
 
-### <Pi Supply PaPiRus Zero ePaper/eInk pHAT v1.2>
+### 3. Pi Supply PaPiRus Zero ePaper/eInk pHAT v1.2
   1. **Enable i2c6 and spi1 in tinker-config then reboot device**
   2. **Connect to network**
   3. **Sudo apt-get update**
@@ -235,7 +235,7 @@
 
 &nbsp;
 
-### <IoT Gateway HAT for Raspberry Pi (868MHz/915MHz) with LoRa®>
+### 4. IoT Gateway HAT for Raspberry Pi (868MHz/915MHz) with LoRa®
    IOT LoRa Gateway HAT at Raspberry Pi GPIO Pinout
    |Product | SPI interface ID | Reset GPIO ID|
    |-- | -- | --|
