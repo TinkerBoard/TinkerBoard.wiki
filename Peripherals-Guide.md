@@ -1,6 +1,6 @@
 # Tinker Board R2.0 / Tinker Board S R2.0
 ## Pi Supply
-### 1.Pi PoE Switch HAT - Power over Ethernet for Raspberry Pi
+### 1. Pi PoE Switch HAT - Power over Ethernet for Raspberry Pi
   1. **Open the terminal and run the following command**　
       ````
       git clone --recursive https://github.com/PiSupply/PiPoE.git
@@ -29,7 +29,7 @@
       ````
 [PiPoE.zip](https://github.com/TinkerBoard/TinkerBoard/files/9856880/PiPoE.zip)
 
-### 2.IoT Gateway HAT for Raspberry Pi (868MHz/915MHz) with LoRa®
+### 2. IoT Gateway HAT for Raspberry Pi (868MHz/915MHz) with LoRa®
    IOT LoRa Gateway HAT at Raspberry Pi GPIO Pinout
    |Product | SPI interface ID | Reset GPIO ID|
    |-- | -- | --|
