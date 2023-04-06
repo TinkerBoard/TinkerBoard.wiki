@@ -2459,8 +2459,9 @@ Log.d(TAG, "uart4 read: " + read);
 
 
 ## How to set WIFI as a Hotspot 
-   1. Install dnsmasq & hostapd package: 
+   1. Update packages and then install dnsmasq & hostapd package: 
  
+     sudo apt-get update
      sudo apt install dnsmasq hostapd 
 
    2. Unzip SoftAP.zip:
