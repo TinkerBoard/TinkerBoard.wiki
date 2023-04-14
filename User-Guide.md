@@ -148,7 +148,7 @@ Setting Up:
 - WiringPi C:  
     https://github.com/TinkerBoard/gpio_lib_c
 
-- WiringPi Python:  
+- ASUS.GPIO Python:  
     Install gpio_lib_python steps:
 
     ````
@@ -238,7 +238,7 @@ To run the newly compiled led run the command ‘`sudo ./blink`’
 
 Python is a programming language that lets you work quickly and integrate systems more effectively.
 
-Ps: The GPIO WiringPi for Python library has been installed in Tinker Board 2 series by default. Step 1 and 2 can be ignored.
+Ps: The ASUS.GPIO for Python library has been installed in Tinker Board 2 series by default. Step 1 and 2 can be ignored.
 
 1. Please refer to the pin mapping table above
 
@@ -254,6 +254,7 @@ sudo python setup.py install
 
 sudo python3 setup.py install
 ```
+
 4. Reference codes
 
 There’re few sample codes under this folder
