@@ -161,6 +161,7 @@ Setting Up:
     cd test/
     python3 GPIO_IN_OUT_test.py
     ````
+*please note that the .py has be located somewhere other than the source directory, otherwise the module will not be recognized: error ImportError: No module named 'ASUS.GPIO' 
 
 
 
