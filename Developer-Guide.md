@@ -181,6 +181,10 @@ repo init -u https://github.com/TinkerBoard-Android/manifest.git -b REVISION -m 
     ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android11-rockchip -m tinker_board_2-android11-2.0.3.xml
     ````
+    or
+    ````
+    repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android11-rockchip -m tinker_board_2-android11-2.0.8.xml
+    ````
 **Download the Android source tree**  
 To download the Android source tree to your working directory from the repositories as specified in the default manifest, run:
 ````
