@@ -6,6 +6,16 @@
 |--- | --- | 
 | **OS** | **Ubuntu 18.04 LTS or 20.04 LTS, 64 bit OS must be used** |
 
+2. Before starting the build, run the commands below on the Linux Host PC to install packages used for building the BSP.
+
+$ sudo apt-get update
+$ sudo apt-get install -y gawk wget git-core diffstat unzip texinfo gcc-multilib \
+build-essential chrpath socat cpio python python3 python3-pip python3-pexpect \
+xz-utils debianutils iputils-ping libsdl1.2-dev xterm p7zip-full sudo \
+libyaml-dev libssl-dev
+
+
+
 # 2. Flash image
 ## 2.1 Flash bootloader
 &nbsp;
