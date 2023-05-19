@@ -3,8 +3,8 @@
 1. **Build environment:**   
 
 | Linux Host PC | Used as build/debug environment, 100GB free space on HDD is necessary |
-| Tinker Board | TINKERBOARD_PIN3	 |
-| Tinker Board | TINKERBOARD_PIN3	 |
+|--- | --- | 
+| OS | Ubuntu 18.04 LTS or 20.04 LTS, 64 bit OS must be used |
 
 # 2. Flash image
 ## 2.1 Flash bootloader
