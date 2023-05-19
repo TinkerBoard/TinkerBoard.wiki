@@ -5,10 +5,10 @@
 | Linux Host PC | Used as build/debug environment, 100GB free space on HDD is necessary |
 
 
-| Tinker Board | Field | Index Value |
+| Tinker Board | Field |
 |--- | --- | --- |
-| Tinker Board | TINKERBOARD_PIN3	 | 3 |
-| Tinker Board | TINKERBOARD_PIN3	 | 5 |
+| Tinker Board | TINKERBOARD_PIN3	 |
+| Tinker Board | TINKERBOARD_PIN3	 |
 
 # 2. Flash image
 ## 2.1 Flash bootloader
