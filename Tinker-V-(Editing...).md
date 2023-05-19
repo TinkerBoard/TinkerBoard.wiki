@@ -6,7 +6,7 @@
 
 
 | Tinker Board | Field |
-|--- | --- | --- |
+|--- | --- | 
 | Tinker Board | TINKERBOARD_PIN3	 |
 | Tinker Board | TINKERBOARD_PIN3	 |
 
