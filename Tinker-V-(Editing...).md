@@ -7,6 +7,7 @@
 | **OS** | **Ubuntu 18.04 LTS or 20.04 LTS, 64 bit OS must be used** |
 
 2. Before starting the build, run the commands below on the Linux Host PC to install packages used for building the BSP.
+
 ````
 $ sudo apt-get update
 $ sudo apt-get install -y gawk wget git-core diffstat unzip texinfo gcc-multilib \
