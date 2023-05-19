@@ -1,6 +1,6 @@
 # 1. Build image
 
-1. **Build environment:**
+1. **Build environment:**   
 | Linux Host PC | Used as build/debug environment
                  100GB free space on HDD is necessary|
 
