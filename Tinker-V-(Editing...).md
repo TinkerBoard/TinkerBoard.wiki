@@ -3,7 +3,6 @@
 1. **Build environment:**   
 
 | Linux Host PC | Used as build/debug environment, 100GB free space on HDD is necessary |
-|--- | --- | 
 | Tinker Board | TINKERBOARD_PIN3	 |
 | Tinker Board | TINKERBOARD_PIN3	 |
 
