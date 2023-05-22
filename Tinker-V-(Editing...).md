@@ -131,9 +131,9 @@
 
       The message above shows the MicroSD card associated with the /dev/sdd. Please be careful not to use the other device names in the following steps.
 
-    4. Change the partition table   
+   4. Change the partition table   
       
-         microSD card needs two partitions as listed below:    
+      microSD card needs two partitions as listed below:    
 
       | Type/Number | Size | File system | Contents |
       |--- | --- | --- | --- |
