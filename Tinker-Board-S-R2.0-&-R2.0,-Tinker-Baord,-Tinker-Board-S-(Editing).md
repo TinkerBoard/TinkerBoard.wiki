@@ -26,6 +26,53 @@
    repo init -u https://github.com/TinkerBoard-Android/manifest.git -b REVISION -m NAME.xml
    ````
 
+   * **Android N:**  
+   **( For Tinker Board / Tinker Board S )**
+   ````
+   repo init -u https://github.com/TinkerBoard-Android/manifest.git -b n-mr1-rk3288-tb
+   ````
+   or
+   ````
+   repo init -u https://github.com/TinkerBoard-Android/manifest.git -b n-mr1-rk3288-tb -m 14.4.0.23.xml
+   ````
+   or
+   ````
+   repo init -u https://github.com/TinkerBoard-Android/manifest.git -b n-mr1-rk3288-tb -m 14.4.0.22.xml
+   ````
+   or
+   ````
+   repo init -u https://github.com/TinkerBoard-Android/manifest.git -b n-mr1-rk3288-tb -m 14.4.0.18.xml
+   ````
+   or
+   ````
+   repo init -u https://github.com/TinkerBoard-Android/manifest.git -b n-mr1-rk3288-tb -m 14.4.0.14.xml
+   ````
+   or
+   ````
+   repo init -u https://github.com/TinkerBoard-Android/manifest.git -b n-mr1-rk3288-tb -m 14.4.0.5.xml
+   ````
+
+   * **Android 11:**  
+   **( For Tinker Board R2.0 / Tinker Board S R2.0 )**
+   ````
+   repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android11-rockchip
+   ````
+   or
+   ````
+   repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android11-rockchip -m tinker_board-android11-1.0.0.xml
+   ````
+   or
+   ````
+   repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android11-rockchip -m tinker_board_2-android11-2.0.1.xml
+   ````
+   or
+   ````
+   repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android11-rockchip -m tinker_board_2-android11-2.0.3.xml
+   ````
+   or
+   ````
+   repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android11-rockchip -m tinker_board_2-android11-2.0.8.xml
+   ````
 
 &nbsp;
 
