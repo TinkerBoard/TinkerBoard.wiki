@@ -37,6 +37,8 @@
 
 # 2. Flash image
 ## 2.1 Flash bootloader
+1. Booting Flash Writer   
+1.1 Please set the SW1 dipswitches to ‘on-on-on-on’.
 
 &nbsp;
 
