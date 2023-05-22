@@ -50,8 +50,7 @@
 
       ![圖片1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/c00bf1d2-bbc1-445b-a328-de52a79e479d)
 
-
-   2. 
+   2. Connect the power adapter to the Tinker V, and it’ll print the message of ‘ Load Program to System RAM’ on Tera Term terminal
 
 &nbsp;
 
