@@ -3,10 +3,10 @@
 
 ## 1.1 Android Build Instruction
 
-   ** Establish a build environment **
+   **Establish a build environment**
    Please refer to [Install Docker Engine](https://docs.docker.com/engine/install/) to install Docker engine.
    
-   ** Download the Android source **
+   **Download the Android source**
    Please refer to [Installing Repo](https://source.android.com/setup/develop#installing-repo) to install the Repo Launcher and [Downloading the Source] 
   (https://source.android.com/setup/build/downloading) to understand how to download the Android source.  
    
