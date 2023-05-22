@@ -108,11 +108,17 @@
 
       ![圖片10](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/023c967a-23d9-4da8-8949-b9a132eb949f)
 
-
 &nbsp;
 
-
 ## 2.2 Create microSD card image
+1. Create a microSD card to boot Linux
+   It is necessary to have a microSD card with over 4GB size to create a bootable SD card. You can use a Linux machine as Host PC to expand the kernel and the rootfs, using equipment such as USB card reader. Please format the SD card with the following steps first:
+
+   
+
+2. Setting U-boot boot from microSD card
+
+
 &nbsp;
 
 ## 2.3 Flash image to eMMC
