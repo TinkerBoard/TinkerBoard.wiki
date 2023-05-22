@@ -24,9 +24,15 @@
 
 5. The image generated will be located in the _build/tmp/deploy/images_ directory.   
 **Image files for Tinker V**
-| Linux Host PC | Used as build/debug environment, 100GB free space on HDD is necessary |
-|--- | --- | 
-| **OS** | **Ubuntu 18.04 LTS or 20.04 LTS, 64 bit OS must be used** |
+
+   | Item | File Name |
+   |--- | --- | 
+   | Linux Kernel | Image-rzfive-tinker-v.bin |
+   | Device tree file | Image-r9a07g043f01-tinker-v.dtb |
+   | root file system | core-image-bsp-rzfive-tinker-v.tar.bz2 |
+   | Bootloader | spl-rzfive-tinker-v.srec |
+                | fit-rzfive-tinker-v.srec |
+   | Flash Writer | Flash_Writer_SCIF_TINKER_V.mot |   
 
 
 # 2. Flash image
