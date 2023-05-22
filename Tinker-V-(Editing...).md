@@ -116,10 +116,14 @@
    It is necessary to have a microSD card with over 4GB size to create a bootable SD card. You can use a Linux machine as Host PC to expand the kernel and the rootfs, using equipment such as USB card reader. Please format the SD card with the following steps first:
 
    1. When the microSD card is not connected to Linux Host PC:
+
       `$ lsblk`
+
       ![圖片2](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/fd543b6e-c67b-4024-9cb9-0fa7c0e86732)
 
+   2. When the microSD card is connected to Linux Host PC with USB adapter
 
+   3. Check the device name that is associated with the microSD card:
 
    
 
