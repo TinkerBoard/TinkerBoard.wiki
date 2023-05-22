@@ -173,12 +173,24 @@
       $ rm -rf tmp
       ````
 
-
-
-   
-
 2. Setting U-boot boot from microSD card
 
+   Insert the micro SD card to Tinker V, and then plug the power supply. Press any key on the keyboard to stop autoboot from the serial console. If U-Boot is stopped, it displays a command line console.
+   
+   ![圖片7](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/7fae709c-7119-476f-9c53-b370b0e47b4b)
+
+   Please set these values and save them to the Flash ROM.
+
+   ````
+   => env default -a
+   => saveenv
+   => setenv bootargs 'root=/dev/mmcblk1p2 rootwait'
+   => setenv bootcmd 'mmc dev 1;fatload mmc 1:1 0x48080000 Image-rzfive-tinker-v.bin;fatload mmc 1:1 0x48000000 Image-r9a07g043f01-tinker-v.dtb;booti 0x48080000 - 0x48000000'
+   => saveenv
+   ````
+   ![圖片8](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/fbec53e7-f9e7-49fd-a77b-592bb48b7c77)
+
+   
 
 &nbsp;
 
