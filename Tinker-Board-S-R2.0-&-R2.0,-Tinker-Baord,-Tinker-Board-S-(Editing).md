@@ -124,6 +124,7 @@ Once it is done. You are in the shell of this newly started Docker container and
    The UMS function is implemented in u-boot. During the u-boot boot-up stage, it will check whether the board is connected to a PC or not. If connected to a PC, the board will enter UMS mode automatically. If not, the board will follow the boot priority to continue the boot process.
 
    **1. Boot the board into the UMS mode from the internal storage (eMMC)**
+   
    If the u-boot in the internal storage (eMMC) is still workable with the UMS function, the follow the below steps.
    
    1. Make sure there is no SD card installed on the board.
@@ -131,6 +132,7 @@ Once it is done. You are in the shell of this newly started Docker container and
    3. Then, the board will boot into the UMS mode automatically.
 
    **2. Boot the device into the UMS from a SD card**
+   
    If there is no workable u-boot in the internal storage (eMMC), in this case the board can not boot into the UMS mode from the internal storage (eMMC), you can boot the board into the UMS mode from a SD card.
 
    1. Flash the image (with u-boot including UMS function) into a SD card.
@@ -139,6 +141,7 @@ Once it is done. You are in the shell of this newly started Docker container and
    4. Then, the board will boot into the UMS mode automatically. (You may need to enable the MASKROM jumper to force the device to boot from SD, jump out the eMMC.)
 
    **3. Without UMS mode**
+   
    Recovery from SD’s image system & without the PC mode 
 
    1. Plug the Jumper on the Maskrom mode. (force to boot from SD, jump out the eMMC)
