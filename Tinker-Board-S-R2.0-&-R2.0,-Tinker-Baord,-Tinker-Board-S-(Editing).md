@@ -3,16 +3,16 @@
 
 ## 1.1 Android Build Instruction
 
-   **Establish a build environment**
+   **1. Establish a build environment**
    
    Please refer to [Install Docker Engine](https://docs.docker.com/engine/install/) to install Docker engine.
    
-   **Download the Android source**
+   **2. Download the Android source**
    
    Please refer to [Installing Repo](https://source.android.com/setup/develop#installing-repo) to install the Repo Launcher and [Downloading the Source] 
   (https://source.android.com/setup/build/downloading) to understand how to download the Android source.  
    
-   **Initiale a Repo client**  
+   **3. Initiale a Repo client**  
    Run repo init to get the latest version of Repo with its most recent bug fixes. You must specify a URL for the manifest, which specifies where the 
    various repositories included in the Android source are placed within your working directory. For different projects, you must also specify the 
    manifest branch or revision with option "-b REVISION".
