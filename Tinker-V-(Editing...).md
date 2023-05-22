@@ -58,11 +58,11 @@
 
       ![圖片3](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/e4ac7ffb-eec3-44ed-be66-3a4576b6b578)
 
-   Then, select the image Flash_Writer_SCIF_TINKER_V.mot and click “Open”.
+      Then, select the image Flash_Writer_SCIF_TINKER_V.mot and click “Open”.
 
       ![圖片4](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/eb4bca07-46aa-4052-843e-59689e07e076)
 
-   After binary download is completed, Flash Writer starts automatically and shows a message of Flash writer version on the terminal.
+      After binary download is completed, Flash Writer starts automatically and shows a message of Flash writer version on the terminal.
       
       ![圖片5](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/929dc030-383d-4133-a872-16afae2654c5)
 
