@@ -48,7 +48,7 @@
       | SW1-3 | ON |
       | SW1-4 | ON |
 
-      ![圖片1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/c00bf1d2-bbc1-445b-a328-de52a79e479d)
+      ![圖片11](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/43d70fc6-c881-4091-bb1e-b8144523dd9d)
 
    2. Connect the power adapter to the Tinker V, and it’ll print the message of ‘ Load Program to System RAM’ on Tera Term terminal.
       
