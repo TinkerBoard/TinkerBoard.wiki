@@ -26,8 +26,7 @@
    repo init -u https://github.com/TinkerBoard-Android/manifest.git -b REVISION -m NAME.xml
    ````
 
-   * **Android N:**  
-   **( For Tinker Board / Tinker Board S )**
+   * **Android 7:**  
    ````
    repo init -u https://github.com/TinkerBoard-Android/manifest.git -b n-mr1-rk3288-tb
    ````
@@ -53,7 +52,6 @@
    ````
 
    * **Android 11:**  
-   **( For Tinker Board R2.0 / Tinker Board S R2.0 )**
    ````
    repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android11-rockchip
    ````
