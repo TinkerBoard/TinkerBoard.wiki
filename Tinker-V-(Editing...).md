@@ -30,8 +30,7 @@
    | Linux Kernel | Image-rzfive-tinker-v.bin |
    | Device tree file | Image-r9a07g043f01-tinker-v.dtb |
    | root file system | core-image-bsp-rzfive-tinker-v.tar.bz2 |
-   | Bootloader | spl-rzfive-tinker-v.srec |
-                | fit-rzfive-tinker-v.srec |
+   | Bootloader | spl-rzfive-tinker-v.srec, fit-rzfive-tinker-v.srec |
    | Flash Writer | Flash_Writer_SCIF_TINKER_V.mot |   
 
 
