@@ -66,8 +66,21 @@
       
       ![圖片5](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/929dc030-383d-4133-a872-16afae2654c5)
 
+2. Writing Bootloader   
+   1. Use “XLS2” command of Flash Writer to write boot loader binary files. This command is used for receiving binary data from the serial port and writing the data to a specified address of Flash ROM with information such as where the data should be loaded on the address of the main memory.
 
+      ![圖片6](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/c7e03f17-f22d-482d-bba9-74aabf311ea7)
 
+      Send the data of “spl-rzfive-tinker-v.srec” from terminal software after the message “please send !” is shown.
+
+      The terminal will print the message of ‘Qspi Save Information’ once the binary is downloaded successfully.
+
+      ![圖片7](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/39128f3d-b94a-4e67-b9f3-6e11660875dc)
+
+      ````
+      SPI Data Clear(H'FF) Check : H'00000000-0000FFFF,Clear OK?(y/n)
+      ````
+      Please press “y” when a message prompt asks to clear SPI data.
 
 &nbsp;
 
