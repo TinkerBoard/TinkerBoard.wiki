@@ -146,8 +146,33 @@
 
       ![圖片4](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/bec0b3e5-cf01-4139-88f1-4cba46ce35ac)   
 
-
+      Then, check the partition table with the commands `partprobe` and `fdisk -l /dev/sdd` below:
       
+      ![圖片5](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/6d1b0318-c0a8-4e73-88a9-d7f457852221)
+
+   5. Format partitions with command `mkfs`.(with device format, in this case it’s mkfs.vfat and mkfs ext4) 
+
+      ![圖片6](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/d7e29931-3baa-4417-8b5a-5e83285eb871)
+
+   6. Write kernel and device tree
+
+      ````
+      $ mkdir tmp
+      $ sudo mount /dev/sdd1 tmp
+      $ sudo cp Image-rzfive-tinker-v.bin tmp/
+      $ sudo cp Image-r9a07g043f01-tinker-v.dtb tmp/
+      $ sudo umount /dev/sdd1
+      ````
+
+   7. Write root filesystem
+
+      ````
+      $ sudo mount /dev/sdd2 tmp
+      $ sudo tar xf core-image-bsp-rzfive-tinker-v.tar.bz2 -C tmp/
+      $ sudo umount /dev/sdd2
+      $ rm -rf tmp
+      ````
+
 
 
    
