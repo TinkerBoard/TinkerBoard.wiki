@@ -106,7 +106,7 @@ Once it is done. You are in the shell of this newly started Docker container and
    ./build.sh -UCKAu
    ````
    
-    The image which is able to be flashed to the board via UMS mode will be stored as the following in the directory where you have downloaded the source.
+   The image which is able to be flashed to the board via UMS mode will be stored as the following in the directory where you have downloaded the source.
 
    ./rockdev/Image-WW_Tinker_Board/WW_Tinker_Board-raw.img  
 
