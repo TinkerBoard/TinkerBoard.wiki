@@ -124,6 +124,31 @@
    2. When the microSD card is connected to Linux Host PC with USB adapter
 
    3. Check the device name that is associated with the microSD card:
+      
+      `$ lsblk`
+
+      ![圖片3](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/99b25fe8-eb1a-4916-8d97-9cf68140f00d)
+
+      The message above shows the MicroSD card associated with the /dev/sdd. Please be careful not to use the other device names in the following steps.
+
+    4. Change the partition table
+
+      microSD card needs two partitions as listed below: 
+
+      | Type/Number | Size | File system | Contents |
+      |--- | --- | --- | --- |
+      | Primary#1 | 500MB (minimum 128MB) | FAT32 | Linux Kernel, Device Tree |
+      | Primary#2 | All remaining | Ext4 | root filesystem |
+
+      According to microSD block device, set the partition table using the `fdisk` command: 
+      
+      In the example below, the microSD block device is /dev/sdd
+
+      ![圖片4](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/bec0b3e5-cf01-4139-88f1-4cba46ce35ac)
+
+
+      
+
 
    
 
