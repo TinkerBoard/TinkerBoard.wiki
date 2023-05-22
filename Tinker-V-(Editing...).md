@@ -260,4 +260,22 @@
    $ umount /dev/mmcblk0p2
    ````
 
+6. Setting U-boot for eMMC boot.
+
+   Insert microSD card to Tinker V, then power on Tinker V. Press any key to stop autoboot from the serial console. If U-Boot is stopped, the terminal will stop show a command line console.
+
+   ![圖片12](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/e6dbff13-7631-4f63-a985-66f2d3ebc8d6)
+
+   Please set these values and save them to the Flash ROM.
+
+   ````
+   => env default -a
+   => saveenv
+   => setenv bootargs 'root=/dev/mmcblk0p2 rootwait'
+   => setenv bootcmd 'mmc dev 1;ext4load mmc 0:1 0x48080000 Image-rzfive-tinker-v.bin;ext4load mmc 0:1 0x48000000 Image-r9a07g043f01-tinker-v.dtb;booti 0x48080000 - 0x48000000'
+   => saveenv
+   ````
+
+   ![圖片13](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/f50c7088-2bf3-424f-abcd-987a6c8866ab)
+
 &nbsp;
