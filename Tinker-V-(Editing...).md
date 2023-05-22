@@ -19,6 +19,12 @@
 3. Run the commands below to start a build.   
 `$ ./build.sh`
 
+4. After the build is successfully completed, it will show a similar output, and the command prompt will return.
+![圖片1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/37dbe793-a7ee-41d3-8d4a-78098e846e1f)
+
+
+
+
 # 2. Flash image
 ## 2.1 Flash bootloader
 &nbsp;
