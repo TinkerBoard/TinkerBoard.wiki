@@ -133,7 +133,7 @@
 
     4. Change the partition table   
       
-      microSD card needs two partitions as listed below:    
+         microSD card needs two partitions as listed below:    
 
       | Type/Number | Size | File system | Contents |
       |--- | --- | --- | --- |
