@@ -8,13 +8,13 @@
 
 2. Before starting the build, run the commands below on the Linux Host PC to install packages used for building the BSP.
 
-````
-$ sudo apt-get update
-$ sudo apt-get install -y gawk wget git-core diffstat unzip texinfo gcc-multilib \
-build-essential chrpath socat cpio python python3 python3-pip python3-pexpect \
-xz-utils debianutils iputils-ping libsdl1.2-dev xterm p7zip-full sudo \
-libyaml-dev libssl-dev
-````
+   ````
+   $ sudo apt-get update
+   $ sudo apt-get install -y gawk wget git-core diffstat unzip texinfo gcc-multilib \
+   build-essential chrpath socat cpio python python3 python3-pip python3-pexpect \
+   xz-utils debianutils iputils-ping libsdl1.2-dev xterm p7zip-full sudo \
+   libyaml-dev libssl-dev
+   ````
 
 3. Run the commands below to start a build.   
 `$ ./build.sh`
