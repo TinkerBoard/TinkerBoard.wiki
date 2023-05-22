@@ -1,7 +1,7 @@
 # 1. Build image
    Build OS, Kernel & Uboot instruction
 
-## 1.1 Android Build Instruction
+## 1.1 Android build instruction
 
    **1. Establish a build environment**
    
@@ -114,3 +114,11 @@ Once it is done. You are in the shell of this newly started Docker container and
 &nbsp;
 
 # 2. Flash image
+
+## 2.1 Boot modes
+
+&nbsp;
+
+## 2.2 Flash image
+
+&nbsp;
