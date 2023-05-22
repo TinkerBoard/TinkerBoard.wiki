@@ -72,6 +72,20 @@
    repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android11-rockchip -m tinker_board_2-android11-2.0.8.xml
    ````
 
+   **4. Download the Android source tree** 
+
+   To download the Android source tree to your working directory from the repositories as specified in the default manifest, run:
+   ````
+   repo sync
+   ````
+
+   **5. Build Android**   
+
+   Go to to the directory where you have downloaded the Android source and execute the script as the following. This will take a while to install the necessary packages on the host, build the Docker image, and start the container:
+
+    ./docker_builder/docker-builder-run.sh
+Once it is done. You are in the shell of this newly started Docker container and you are ready to build Android.
+
 &nbsp;
 
 # 2. Flash image
