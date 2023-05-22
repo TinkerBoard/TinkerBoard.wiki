@@ -17,7 +17,7 @@ libyaml-dev libssl-dev
 ````
 
 3. Run the commands below to start a build.   
-ˋ $ ./build.sh ˋ   
+ˋ$ ./build.shˋ   
 
 
 # 2. Flash image
