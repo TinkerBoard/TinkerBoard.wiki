@@ -195,6 +195,37 @@
 ## 2.3 Flash image to eMMC
 1. Create a microSD card to boot linux for eMMC boot.
 
-   Please refer to the chapter **2.2. Create microSD card image** for creating microSD image.
+   Please refer to chapter **2.2. Create microSD card image** for creating microSD image.
+
+2. After creating the microSD card image, copy a kernel image, a device tree file and rootfs to the second partition of the microSD card.
+
+   e.g. microSD block device is /dev/sdd
+
+   ````
+   $ mkdir tmp
+   $ sudo mount /dev/sdd2 tmp
+   $ sudo cp Image-rzfive-tinker-v.bin tmp/home/root/
+   $ sudo cp Image-r9a07g043f01-tinker-v.dtb tmp/home/root/
+   $ sudo cp core-image-bsp-rzfive-tinker-v.tar.bz2 tmp/home/root/
+   $ sudo umount /dev/sdd2
+   $ rm -rf tmp
+   ````
+
+3. Set Boot from microSD.
+
+   Insert microSD card to Tinker V, then power on Tinker V. Press any key to stop autoboot from the serial console. If U-Boot is stopped, the terminal will stop show a command line console.
+
+   ![圖片9](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/4b9a0bbd-5970-4982-8f63-1e0cb4816a8c)
+
+   Please set these values and save them to the Flash ROM.
+
+   ````
+   => env default -a
+   => saveenv
+   => setenv bootargs 'root=/dev/mmcblk1p2 rootwait'
+   => setenv bootcmd 'mmc dev 1;fatload mmc 1:1 0x48080000 Image-rzfive-tinker-v.bin;fatload mmc 1:1 0x48000000 Image-r9a07g043f01-tinker-v.dtb;booti 0x48080000 - 0x48000000'
+   => saveenv
+
+   ````
 
 &nbsp;
