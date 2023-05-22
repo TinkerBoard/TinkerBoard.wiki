@@ -50,7 +50,12 @@
 
       ![圖片1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/c00bf1d2-bbc1-445b-a328-de52a79e479d)
 
-   2. Connect the power adapter to the Tinker V, and it’ll print the message of ‘ Load Program to System RAM’ on Tera Term terminal
+   2. Connect the power adapter to the Tinker V, and it’ll print the message of ‘ Load Program to System RAM’ on Tera Term terminal.
+      
+      ![2-1-2](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/8eebbdbf-b398-41c7-9152-cf86c901ddf4)
+
+   3. Below is an example using [Tera Term](https://ttssh2.osdn.jp/index.html.en). Open a “Send file” dialog by selecting “File” → “Send file” menu.
+
 
 &nbsp;
 
