@@ -190,9 +190,11 @@
    ````
    ![圖片8](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/fbec53e7-f9e7-49fd-a77b-592bb48b7c77)
 
-   
-
 &nbsp;
 
 ## 2.3 Flash image to eMMC
+1. Create a microSD card to boot linux for eMMC boot.
+
+   Please refer to the chapter **2.2. Create microSD card image** for creating microSD image.
+
 &nbsp;
