@@ -82,7 +82,35 @@
       ````
       Please press “y” when a message prompt asks to clear SPI data.
 
+   2. Next, write another loader file by using XLS2 command again.
+
+      ![圖片8](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/6a37c041-56d8-45c2-bc94-688b2ededcf1)
+
+      Send the data of “fit-rzfive-tinker-v.srec” from terminal software after the message “please send !” is shown.
+
+      The terminal will print the message of ‘Qspi Save Information’ once the binary is downloaded successfully.
+
+      ![圖片9](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/9a8e3145-b0d5-4329-bbc7-c5d85ae9e888)
+
+      ````
+      SPI Data Clear(H'FF) Check : H'00000000-0000FFFF,Clear OK?(y/n)
+      ````
+      Please press “y” when a message prompt asks to clear SPI data. 
+
+   3. After writing two loader files, turn off the power and set the SW1 dipswitches to ‘off-off-on-on’.
+
+      | SW1 Dip Switch | Status |
+      |--- | --- | 
+      | SW1-1 | OFF |
+      | SW1-2 | OFF |
+      | SW1-3 | ON |
+      | SW1-4 | ON |
+
+      ![圖片10](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/023c967a-23d9-4da8-8949-b9a132eb949f)
+
+
 &nbsp;
+
 
 ## 2.2 Create microSD card image
 &nbsp;
