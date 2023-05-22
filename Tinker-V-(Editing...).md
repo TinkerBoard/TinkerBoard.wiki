@@ -22,6 +22,9 @@
 4. After the build is successfully completed, it will show a similar output, and the command prompt will return.
 ![圖片1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/37dbe793-a7ee-41d3-8d4a-78098e846e1f)
 
+5. The image generated will be located in the _build/tmp/deploy/images_ directory.
+
+Image files for Tinker V
 
 
 
