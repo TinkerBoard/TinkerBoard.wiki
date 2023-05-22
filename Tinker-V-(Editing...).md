@@ -16,6 +16,8 @@ xz-utils debianutils iputils-ping libsdl1.2-dev xterm p7zip-full sudo \
 libyaml-dev libssl-dev
 ````
 
+3. Run the commands below to start a build.
+ˋ$ ./build.shˋ
 
 
 # 2. Flash image
