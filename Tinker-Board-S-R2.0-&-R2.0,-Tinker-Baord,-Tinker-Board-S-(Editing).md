@@ -9,8 +9,7 @@
    
    **2. Download the Android source**
    
-   Please refer to [Installing Repo](https://source.android.com/setup/develop#installing-repo) to install the Repo Launcher and [Downloading the Source] 
-  (https://source.android.com/setup/build/downloading) to understand how to download the Android source.  
+   Please refer to [Installing Repo](https://source.android.com/setup/develop#installing-repo) to install the Repo Launcher and [Downloading the Source] (https://source.android.com/setup/build/downloading) to understand how to download the Android source.  
    
    **3. Initiale a Repo client**  
    Run repo init to get the latest version of Repo with its most recent bug fixes. You must specify a URL for the manifest, which specifies where the 
