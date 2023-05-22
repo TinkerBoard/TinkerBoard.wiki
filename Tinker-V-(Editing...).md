@@ -228,4 +228,36 @@
 
    ````
 
+4. Power off Tinker V then Power on.
+
+5. After booting Linux, please login as root and create partitions on eMMC.
+
+   ![圖片1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/df06e383-aaec-4706-895b-c6724841a466)
+
+   ![圖片11](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/a0abd70b-04fc-4a72-81c3-8e7045ad1d3e)
+
+   Format eMMC.
+
+   ````
+   $ mkfs.ext4 /dev/mmcblk0p1
+   $ mkfs.ext4 /dev/mmcblk0p2
+   ````
+
+   Write the kernel, the device tree.
+
+   ````
+   $ mount /dev/mmcblk0p1 /mnt/
+   $ cp /home/root/Image-rzfive-tinker-v.bin /mnt/
+   $ cp /home/root/Image-r9a07g043f01-tinker-v.dtb /mnt/
+   $ umount /dev/mmcblk0p1
+   ````
+
+   Write the root filesystem.
+
+   ````
+   $ mount /dev/mmcblk0p2 /mnt/
+   $ tar xf /home/root/core-image-bsp-rzfive-tinker-v.tar.bz2 -C /mnt/
+   $ umount /dev/mmcblk0p2
+   ````
+
 &nbsp;
