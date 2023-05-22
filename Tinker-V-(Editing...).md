@@ -2,9 +2,9 @@
 
 1. Build environment:   
 
-| Linux Host PC | Used as build/debug environment, 100GB free space on HDD is necessary |
-|--- | --- | 
-| **OS** | **Ubuntu 18.04 LTS or 20.04 LTS, 64 bit OS must be used** |
+   | Linux Host PC | Used as build/debug environment, 100GB free space on HDD is necessary |
+   |--- | --- | 
+   | **OS** | **Ubuntu 18.04 LTS or 20.04 LTS, 64 bit OS must be used** |
 
 2. Before starting the build, run the commands below on the Linux Host PC to install packages used for building the BSP.
 
@@ -22,10 +22,11 @@
 4. After the build is successfully completed, it will show a similar output, and the command prompt will return.
 ![圖片1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/37dbe793-a7ee-41d3-8d4a-78098e846e1f)
 
-5. The image generated will be located in the _build/tmp/deploy/images_ directory.
-
-Image files for Tinker V
-
+5. The image generated will be located in the _build/tmp/deploy/images_ directory.   
+**Image files for Tinker V**
+| Linux Host PC | Used as build/debug environment, 100GB free space on HDD is necessary |
+|--- | --- | 
+| **OS** | **Ubuntu 18.04 LTS or 20.04 LTS, 64 bit OS must be used** |
 
 
 # 2. Flash image
