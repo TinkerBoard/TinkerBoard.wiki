@@ -33,9 +33,11 @@
    | Bootloader | spl-rzfive-tinker-v.srec, fit-rzfive-tinker-v.srec |
    | Flash Writer | Flash_Writer_SCIF_TINKER_V.mot |   
 
+&nbsp;
 
 # 2. Flash image
 ## 2.1 Flash bootloader
+
 &nbsp;
 
 ## 2.2 Create microSD card image
