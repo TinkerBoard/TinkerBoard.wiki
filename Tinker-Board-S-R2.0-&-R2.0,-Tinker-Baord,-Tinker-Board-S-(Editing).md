@@ -218,8 +218,8 @@ Alternatively, you can also use the command dd. Run the following command, repla
 
 ## 3.1 GPIO
 
-## 3.1.1 GPIO Config table
+> ## 3.1.1 GPIO Config table
 
-## 3.1.2 GPIO Sample Code
+> ## 3.1.2 GPIO Sample Code
 
 &nbsp;
