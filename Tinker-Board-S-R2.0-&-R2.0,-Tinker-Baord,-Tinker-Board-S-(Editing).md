@@ -269,3 +269,5 @@ Alternatively, you can also use the command dd. Run the following command, repla
 *please note that the .py has be located somewhere other than the source directory, otherwise the module will not be recognized: error ImportError: No module named 'ASUS.GPIO' 
 
 &nbsp;
+
+### 3.1.3 How to configure GPIO as an individual function and the function work
