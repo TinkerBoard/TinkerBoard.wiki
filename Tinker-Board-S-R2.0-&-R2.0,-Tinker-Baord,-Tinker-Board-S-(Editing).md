@@ -220,8 +220,6 @@ Alternatively, you can also use the command dd. Run the following command, repla
 
 ### 3.1.1 GPIO Config table
 
-GPIO Config Table 
-
 | Chip,line | Device Path | GPIO number | Function2 | Function1 | GPIO | Pin# | Pin# | GPIO | Function1 | Function2 | GPIO number | Device Path | Chip,line | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | --- | --- | --- | --- | VCC3.3V_IO | --- |  1   |   2  | --- | VCC5V_SYS | --- | --- | --- | --- |
@@ -248,5 +246,26 @@ GPIO Config Table
 &nbsp;
 
 ### 3.1.2 GPIO Sample Code
+
+- For GPIO API, please refer to the documentation on the Tinker Board website:  
+    https://tinker-board.asus.com/doc_tbs.html#gpio
+
+- WiringPi C:  
+    https://github.com/TinkerBoard/gpio_lib_c
+
+- ASUS.GPIO Python:  
+    Install gpio_lib_python steps:
+
+    ````
+    git clone https://github.com/TinkerBoard/gpio_lib_python.git
+    sudo apt-get install python-dev python2.7-dev python3-dev
+    cd gpio_lib_python/
+    sudo python3 setup.py install
+    sudo python setup.py install
+    python3 -c 'import ASUS; print(ASUS.__path__)'
+    cd test/
+    python3 GPIO_IN_OUT_test.py
+    ````
+*please note that the .py has be located somewhere other than the source directory, otherwise the module will not be recognized: error ImportError: No module named 'ASUS.GPIO' 
 
 &nbsp;
