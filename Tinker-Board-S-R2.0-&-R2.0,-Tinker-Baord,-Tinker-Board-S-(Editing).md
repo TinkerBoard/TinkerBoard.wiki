@@ -271,3 +271,6 @@ Alternatively, you can also use the command dd. Run the following command, repla
 &nbsp;
 
 ### 3.1.3 How to configure GPIO as an individual function and the function work
+
+The IO mapping can be found at:  
+        https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-and-tinker-board-s
