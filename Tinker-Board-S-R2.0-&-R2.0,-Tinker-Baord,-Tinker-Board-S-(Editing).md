@@ -1,4 +1,4 @@
-# 1. Build image
+# 1. Build Image
    Build OS, Kernel & Uboot instruction
 
 ## 1.1 Android build instruction
@@ -113,7 +113,7 @@ Once it is done. You are in the shell of this newly started Docker container and
 
 &nbsp;
 
-# 2. Flash image
+# 2. Flash Image
 
 ## 2.1 Boot modes
 
@@ -212,5 +212,14 @@ Alternatively, you can also use the command dd. Run the following command, repla
 
    5. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board to boot up.
 
+&nbsp;
+
+# 3. Hardware Guide
+
+## 3.1 GPIO
+
+## 3.1.1 GPIO Config table
+
+## 3.1.2 GPIO Sample Code
 
 &nbsp;
