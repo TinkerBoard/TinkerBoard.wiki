@@ -375,7 +375,7 @@ Alternatively, you can also use the command dd. Run the following command, repla
 The IO mapping can be found at:  
         https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-and-tinker-board-s
 
-**** WiringPi C library for Debian ****
+**WiringPi C library for Debian**
 
 **I2C WiringPi for C library for Debian**
 
