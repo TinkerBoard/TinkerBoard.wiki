@@ -363,6 +363,26 @@ https://manpages.debian.org/buster/dphys-swapfile/dphys-swapfile.8.en.html
 
 &nbsp;
 
+## 1.9 how to install OpenCV
+
+&nbsp;
+
+## 1.10 How to control the reserved LED
+
+&nbsp;
+
+## 1.11 How to set WIFI as a Hotspot
+
+&nbsp;
+
+## 1.12 How to run the application at startup
+
+&nbsp;
+
+## 1.13 How to set a script from startup
+
+&nbsp;
+
 # 2. Android Development
 
 ## 2.1 Build image
