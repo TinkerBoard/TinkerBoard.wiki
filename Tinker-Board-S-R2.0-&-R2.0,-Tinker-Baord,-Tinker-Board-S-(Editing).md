@@ -217,7 +217,9 @@ Once it is done. You are in the shell of this newly started Docker container and
 
 &nbsp;
 
-## 2.2 Boot mode
+## 2.2 Flash image
+
+### 2.2.1 Boot mode
 
    **UMS mode**
    
@@ -254,7 +256,7 @@ Once it is done. You are in the shell of this newly started Docker container and
 
 &nbsp;
 
-## 2.3 Flash image
+### 2.2.2 Flash image
 
 You can use the software such as balenaEthcher to flash the images into the SD cards or the internal storage (eMMC) on the board when the board is booted into the UMS mode.
 
