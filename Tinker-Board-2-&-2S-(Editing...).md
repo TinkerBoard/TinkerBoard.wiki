@@ -11,12 +11,14 @@ The USB mass storage class is a USB function which can be used to export and sha
 The UMS function is implemented in u-boot. During the u-boot boot-up stage, it will check whether the board is connected to a PC or not. If connected to a PC, the board will enter UMS mode automatically. If not, the board will follow the boot priority to continue the boot process.
 
 **1. Boot the board into the UMS mode from the internal storage (eMMC)**
+
 If the u-boot in the internal storage (eMMC) is still workable with the UMS function, the follow the below steps.
 1. Make sure there is no SD card installed on the board.
 2. Connect the board with a PC via USB and then power on the board.
 3. Then, the board will boot into the UMS mode automatically.
 
 **2. Boot the device into the UMS from a SD card**
+
 If there is no workable u-boot in the internal storage (eMMC), in this case the board can not boot into the UMS mode from the internal storage (eMMC), you can boot the board into the UMS mode from a SD card.
 1. Flash the image (with u-boot including UMS function) into a SD card.
 2. Install the SD card to the board.
@@ -24,6 +26,7 @@ If there is no workable u-boot in the internal storage (eMMC), in this case the 
 4. Then, the board will boot into the UMS mode automatically. (You may need to enable the MASKROM jumper to force the device to boot from SD, jump out the eMMC.)
 
 **3. Without UMS mode**
+
 Recovery from SD’s image system & without the PC mode 
 
 1. Plug the Jumper on the Maskrom mode.
@@ -148,20 +151,23 @@ The USB mass storage class is a USB function which can be used to export and sha
 
 The UMS function is implemented in u-boot. During the u-boot boot-up stage, it will check whether the board is connected to a PC or not. If connected to a PC, the board will enter UMS mode automatically. If not, the board will follow the boot priority to continue the boot process.
 
-#### Boot the board into the UMS mode from the internal storage (eMMC)
+**1. Boot the board into the UMS mode from the internal storage (eMMC)**
+
 If the u-boot in the internal storage (eMMC) is still workable with the UMS function, the follow the below steps.
 1. Make sure there is no SD card installed on the board.
 2. Connect the board with a PC via USB and then power on the board.
 3. Then, the board will boot into the UMS mode automatically.
 
-#### Boot the device into the UMS from a SD card
+**2. Boot the device into the UMS from a SD card**
+
 If there is no workable u-boot in the internal storage (eMMC), in this case the board can not boot into the UMS mode from the internal storage (eMMC), you can boot the board into the UMS mode from a SD card.
 1. Flash the image (with u-boot including UMS function) into a SD card.
 2. Install the SD card to the board.
 3. Connect the board with a PC via USB and then power on the board.
 4. Then, the board will boot into the UMS mode automatically. (You may need to enable the MASKROM jumper to force the device to boot from SD, jump out the eMMC.)
 
-#### Without UMS mode
+**3. Without UMS mode**
+
 Recovery from SD’s image system & without the PC mode 
 
 1. Plug the Jumper on the Maskrom mode.
@@ -187,7 +193,7 @@ Alternatively, you can also use the command dd. Run the following command, repla
 
     dd bs=4M if=/path/to/image of=/dev/sdx status=progress && sync
 
-### Booting from external Micro SD card
+**1. Booting from external Micro SD card**
 
 Requirement:
 
@@ -207,7 +213,7 @@ Setting Up:
 
 4. Insert the bootable micro SD card into your Tinker Board, then connect the power supply, keyboard, mouse, and monitor to boot up.
 
-### Booting  from  onboard  eMMC
+**2. Booting  from  onboard  eMMC**
 
 > NOTE: Booting from the onboard eMMC is only available for models with eMMC.
 
