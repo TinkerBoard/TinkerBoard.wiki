@@ -1,8 +1,14 @@
 # 1. Linux Development
 
-## 1.1 Flash image
+## 1.1 Build image
 
-### 1.1.1 Boot mode
+**Build OS, Kernel & Uboot instruction**
+
+&nbsp;
+
+## 1.2 Flash image
+
+### 1.2.1 Boot mode
 
 **UMS mode**
 
@@ -39,7 +45,7 @@ It would boot up to the RootFS.
 
 &nbsp;
 
-### 1.1.2 Flash image
+### 1.2.2 Flash image
 
 You can use the software such as balenaEthcher to flash the images into the SD cards or the internal storage (eMMC) on the board when the board is booted into the UMS mode.
 
@@ -100,40 +106,40 @@ Setting Up:
 
 &nbsp;
 
-## 1.2 How to check image version
+## 1.3 How to check image version
 &nbsp;
 
-## 1.3 How to get the SN
+## 1.4 How to get the SN
 &nbsp;
 
-## 1.4 Resize image/partition
+## 1.5 Resize image/partition
 &nbsp;
 
-## 1.5 Changing the boot logo
+## 1.6 Changing the boot logo
 &nbsp;
 
-## 1.6 Swapfile
+## 1.7 Swapfile
 &nbsp;
 
-## 1.7 Power management tool
+## 1.8 Power management tool
 &nbsp;
 
-## 1.8 How to use power manager APP
+## 1.9 How to use power manager APP
 &nbsp;
 
-## 1.9 How to install OpenCV
+## 1.10 How to install OpenCV
 &nbsp;
 
-## 1.10 How to control the reserved LED
+## 1.11 How to control the reserved LED
 &nbsp;
 
-## 1.11 How to set WIFI as a Hotspot
+## 1.12 How to set WIFI as a Hotspot
 &nbsp;
 
-## 1.12 How to run the application at startup
+## 1.13 How to run the application at startup
 &nbsp;
 
-## 1.13 How to set a script from startup
+## 1.14 How to set a script from startup
 &nbsp;
 
 # 2. Android development
