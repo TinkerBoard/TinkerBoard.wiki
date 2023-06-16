@@ -1178,7 +1178,7 @@ Support matrix:
 ### 3.2.3 How to configure GPIO as an individual function and the function work
 
 The IO mapping can be found at:  
-        https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-and-tinker-board-s
+        https://github.com/TinkerBoard/TinkerBoard/wiki/Tinker-Board-S-R2.0-&-R2.0,-Tinker-Baord,-Tinker-Board-S#321-gpio-config-table
 
 **WiringPi C library for Debian**
 
