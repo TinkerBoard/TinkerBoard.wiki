@@ -249,10 +249,10 @@ Setting Up:
 
 ## 2.1 Build image
 
-**1. Establish a build environment**
+**1. Establish a build environment**   
    Please refer to [Install Docker Engine](https://docs.docker.com/engine/install/) to install Docker engine.
 
-**2. Download the Android source**
+**2. Download the Android source**   
    Please refer to [Installing Repo](https://source.android.com/setup/develop#installing-repo) to install the Repo Launcher and [Downloading the Source](https://source.android.com/setup/build/downloading) to understand how to download the Android source.  
 &nbsp;
 
@@ -297,14 +297,14 @@ repo init -u https://github.com/TinkerBoard-Android/manifest.git -b REVISION -m 
     ````
     repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android11-rockchip -m tinker_board_2-android11-2.0.8.xml
     ````
-**4. Download the Android source tree**  
-To download the Android source tree to your working directory from the repositories as specified in the default manifest, run:
+**4. Download the Android source tree**   
+   To download the Android source tree to your working directory from the repositories as specified in the default manifest, run:
 ````
 repo sync
 ````
 
-**5. Build Android**
-Go to to the directory where you have downloaded the Android source and execute the script as the following. This will take a while to install the necessary packages on the host, build the Docker image, and start the container:
+**5. Build Android**   
+   Go to to the directory where you have downloaded the Android source and execute the script as the following. This will take a while to install the necessary packages on the host, build the Docker image, and start the container:
 
     ./docker_builder/docker-builder-run.sh
 Once it is done. You are in the shell of this newly started Docker container and you are ready to build Android.
