@@ -2409,6 +2409,23 @@ Log.d(TAG, "uart4 read: " + read);
 &nbsp;
 
 ## 3.4 Fan control
+
+* The FAN connector offers **500mA maximum** by hardware design.
+* It provides be controlled High/Low speed by software and kindly find the control method below:
+
+    1. **High speed** setting on **FAN_SPD_CTRL**
+
+        ```
+        sudo -i
+        echo "154" > /sys/class/gpio/export
+        echo "out" > /sys/class/gpio/gpio154/direction
+        echo "1" > /sys/class/gpio/gpio154/value
+        ```
+    2.  **Low speed** setting on **FAN_SPD_CTRL**
+
+        ```
+        echo "0" > /sys/class/gpio/gpio154/value
+        ```
 &nbsp;
 
 # 4. Peripherals Guide
