@@ -1200,7 +1200,825 @@ Recommended circuits:
 ![2](https://user-images.githubusercontent.com/97945168/192922637-8e17a1a8-ebfb-49c1-acc8-1bc7e333636c.png)
 &nbsp;
 
+
 ### 3.3.4 How to configure GPIO as an individual function and the function work
+
+* The IO mapping can be found at:  
+    https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2s
+
+### ****WiringPi C library for Debian (Tinker Board 2S)**** 
+
+
+**I2C WiringPi for C library for Debian**
+
+* Firstly, modify the /boot/config.txt file as following and then reboot to enable I2C6 (wiringPi only support 1 I2C interface).
+
+```
+##### Hardware Interface Config #####
+
+## Note: uart4 and spi1 are the same pins. Set the latter one while both on. ##
+
+intf:fiq_debugger=on
+#intf:uart0=off
+#intf:uart4=off
+intf:i2c6=on
+#intf:i2c7=off
+#intf:i2s0=off
+#intf:spdif=off
+#intf:spi1=off
+#intf:spi5=off
+#intf:pwm0=off
+#intf:pwm1=off
+#intf:pwm3a=off
+#intf:test_clkout2=off
+
+```
+*    Compiler the following sample codes for DS3231 RTC device
+
+```
+1. Sample codes ds3231.c
+==============================================================
+#include <wiringPi.h>
+#include <wiringPiI2C.h>  
+#include <stdio.h>
+ 
+#define DS3231_Address 0x68
+//seconds,minutes,hours,weekdays,days,months,yeas
+char  buf[]={0x00,0x00,0x22,0x06,0x27,0x12,0x19};
+char  *str[]  ={"SUN","Mon","Tues","Wed","Thur","Fri","Sat"};
+int fd,i;
+ 
+void pcf8563SetTime()
+{
+    for(i = 0;i < 7;i++)
+    {
+        wiringPiI2CWriteReg8(fd,i,buf[i]);
+    }
+}
+ 
+void pcf8563ReadTime() 
+{   
+    for(i = 0;i < 7;i++)
+    {
+        buf[i] = (char)wiringPiI2CReadReg8(fd,i);
+    }
+} 
+ 
+int main(int argc, char **argv)  
+{  
+    if(wiringPiSetup() < 0)return 1;  
+       fd = wiringPiI2CSetup(DS3231_Address);
+    printf("DS3231 Test Program ...\n\n"); 
+ 
+    pcf8563SetTime(); 
+    while(1)  
+    {  
+           pcf8563ReadTime();
+        buf[0] = buf[0]&0x7F; //sec
+        buf[1] = buf[1]&0x7F; //min
+        buf[2] = buf[2]&0x3F; //hour
+        buf[3] = buf[3]&0x07; //week
+        buf[4] = buf[4]&0x3F; //day
+        buf[5] = buf[5]&0x1F; //mouth
+        //year/month/day
+        printf("20%02x/%02x/%02x  ",buf[6],buf[5],buf[4]);
+        //hour:minute/second
+        printf("%02x:%02x:%02x  ",buf[2],buf[1],buf[0]);
+        //weekday
+        printf("%s\n",str[(unsigned char)buf[3]]);
+        delay(1000); 
+    } 
+    return 0;  
+}
+==============================================================
+
+```
+1. Compiler sample code by wiringPi library and then get the ds3231 binary file
+  
+` $ gcc -o ds3231 ds3231.c -lwiringPi`
+
+2. Execute the ds3231 file to get the RTC time
+
+` $ ./ds3231`
+
+.C file of ds3231: https://github.com/TinkerBoard/TinkerBoard/files/8108998/ds3231.zip
+
+
+Reference of the wiringPi API:  http://wiringpi.com/reference/i2c-library/
+
+**Pwm wiringPi for C library**:
+
+* Firstly, modify the /boot/config.txt file as following and then reboot for SoftPwm function.
+
+
+```
+
+##### Hardware Interface Config #####
+
+## Note: uart4 and spi1 are the same pins. Set the latter one while both on. ##
+
+intf:fiq_debugger=on
+#intf:uart0=off
+#intf:uart4=off
+#intf:i2c6=off
+#intf:i2c7=off
+#intf:i2s0=off
+#intf:spdif=off
+#intf:spi1=off
+#intf:spi5=off
+#intf:pwm0=off
+#intf:pwm1=off
+#intf:pwm3a=off
+#intf:test_clkout2=off
+
+```
+
+* Compiler the following sample codes for SPI interface
+
+
+```
+
+1. Sample codes /usr/local/share/gpio_lib_c_rk3399/examples/softPwm.c
+==============================================================
+#include 
+#include 
+#include 
+
+#include 
+#include 
+
+#define RANGE		100
+#define	NUM_LEDS	  8
+
+int ledMap [NUM_LEDS] = { 0, 1, 2, 3, 4, 5, 6, 7 } ;
+
+int values [NUM_LEDS] = { 0, 25, 50, 75, 100, 75, 50, 25 } ;
+
+int main ()
+{
+  int i, j ;
+  char buf [80] ;
+
+  wiringPiSetup ()  ;
+
+  for (i = 0 ; i < NUM_LEDS ; ++i)
+  {
+    softPwmCreate (ledMap [i], 0, RANGE) ;
+    printf ("%3d, %3d, %3d\n", i, ledMap [i], values [i]) ;
+  }
+
+  fgets (buf, 80, stdin) ;
+
+// Bring all up one by one:
+
+  for (i = 0 ; i < NUM_LEDS ; ++i)
+    for (j = 0 ; j <= 100 ; ++j)
+    {
+      softPwmWrite (ledMap [i], j) ;
+      delay (10) ;
+    }
+
+  fgets (buf, 80, stdin) ;
+
+// All Down
+
+  for (i = 100 ; i > 0 ; --i)
+  {
+    for (j = 0 ; j < NUM_LEDS ; ++j)
+      softPwmWrite (ledMap [j], i) ;
+    delay (10) ;
+  }
+
+  fgets (buf, 80, stdin) ;
+
+  for (;;)
+  {
+    for (i = 0 ; i < NUM_LEDS ; ++i)
+      softPwmWrite (ledMap [i], values [i]) ;
+
+    delay (50) ;
+
+    i = values [0] ;
+    for (j = 0 ; j < NUM_LEDS - 1 ; ++j)
+      values [j] = values [j + 1] ;
+    values [NUM_LEDS - 1] = i ;
+  }
+}
+==============================================================
+
+```
+
+
+```
+
+1. Compiler sample code by wiringPi library and then get the softPwm binary file
+   $ gcc -o softPwm softPwm.c -lwiringPi
+2. Execute the softPwm file to simulate by GPIO pins.
+   $ sudo ./softPwm
+   0,    0,    0
+   1,    1,   25
+   2,    2,   50
+   3,    3,   75
+   4,    4,  100
+   5,    5,   75
+   6,    6,   50
+   7,    7,   25
+
+```
+
+[softPwm.zip](https://github.com/TinkerBoard/TinkerBoard/files/8113148/softPwm.zip)
+
+Reference for the wiringPi API: http://wiringpi.com/reference/software-pwm-library/
+
+**Spi wiringPi for C library**:
+
+* Firstly, modify the /boot/config.txt file as following and then reboot to enable  SPI1 and SPI5.
+
+
+```
+##### Hardware Interface Config #####
+
+## Note: uart4 and spi1 are the same pins. Set the latter one while both on. ##
+
+intf:fiq_debugger=on
+#intf:uart0=off
+#intf:uart4=off
+#intf:i2c6=off
+#intf:i2c7=off
+#intf:i2s0=off
+#intf:spdif=off
+intf:spi1=on
+intf:spi5=on
+#intf:pwm0=off
+#intf:pwm1=off
+#intf:pwm3a=off
+#intf:test_clkout2=off
+
+```
+
+
+* Compiler the folloiwng sample codes for SPI interface
+
+
+```
+1. Sample codes /usr/local/share/gpio_lib_c_rk3399/examples/spiSpeed.c
+==============================================================
+/*
+ * spiSpeed.c:
+ *    Code to measure the SPI speed/latency.
+ *    Copyright (c) 2014 Gordon Henderson
+ ***********************************************************************
+ * This file is part of wiringPi:
+ *    https://projects.drogon.net/raspberry-pi/wiringpi/
+ *
+ *    wiringPi is free software: you can redistribute it and/or modify
+ *    it under the terms of the GNU Lesser General Public License as
+ *    published by the Free Software Foundation, either version 3 of the
+ *    License, or (at your option) any later version.
+ *
+ *    wiringPi is distributed in the hope that it will be useful,
+ *    but WITHOUT ANY WARRANTY; without even the implied warranty of
+ *    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ *    GNU Lesser General Public License for more details.
+ *
+ *    You should have received a copy of the GNU Lesser General Public
+ *    License along with wiringPi.
+ *    If not, see <http://www.gnu.org/licenses/&gt;.
+ ***********************************************************************
+ */
+
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <unistd.h>
+#include <stdint.h>
+#include <string.h>
+#include <errno.h>
+
+#include <wiringPi.h>
+#include <wiringPiSPI.h>
+
+#define    TRUE    (1==1)
+#define    FALSE    (!TRUE)
+
+#define    SPI_CHAN        1
+#define    NUM_TIMES        100
+#define    MAX_SIZE        (1024*1024)
+
+static int myFd ;
+
+
+void spiSetup (int speed)
+{
+  if ((myFd = wiringPiSPISetup (SPI_CHAN, speed)) < 0)
+  {
+    fprintf (stderr, "Can't open the SPI bus: %s\n", strerror (errno)) ;
+    exit (EXIT_FAILURE) ;
+  }
+}
+
+
+int main (void)
+{
+  int speed, times, size ;
+  unsigned int start, end ;
+  int spiFail ;
+  unsigned char *myData ;
+  double timePerTransaction, perfectTimePerTransaction, dataSpeed ;
+
+  if ((myData = malloc (MAX_SIZE)) == NULL)
+  {
+    fprintf (stderr, "Unable to allocate buffer: %s\n", strerror (errno)) ;
+    exit (EXIT_FAILURE) ;
+  }
+
+  wiringPiSetup () ;
+
+  for (speed = 1 ; speed <= 32 ; speed *= 2)
+  {
+    printf ("+-------+--------+----------+----------+-----------+------------+\n") ;
+    printf ("|   MHz |   Size | mS/Trans |      TpS |    Mb/Sec | Latency mS |\n") ;
+    printf ("+-------+--------+----------+----------+-----------+------------+\n") ;
+
+    spiFail = FALSE ;
+    spiSetup (speed * 1000000) ;
+    for (size = 1 ; size <= MAX_SIZE ; size *= 2)
+    {
+      printf ("| %5d | %6d ", speed, size) ;
+
+      start = millis () ;
+      for (times = 0 ; times < NUM_TIMES ; ++times)
+    if (wiringPiSPIDataRW (SPI_CHAN, myData, size) == -1)
+    {
+      printf ("SPI failure: %s\n", strerror (errno)) ;
+      spiFail = TRUE ;
+      break ;
+    }
+      end = millis () ;
+
+      if (spiFail)
+    break ;
+
+      timePerTransaction        = ((double)(end - start) / (double)NUM_TIMES) / 1000.0 ;
+      dataSpeed                 =  (double)(size * 8)    / (1024.0 * 1024.0) / timePerTransaction  ;
+      perfectTimePerTransaction = ((double)(size * 8))   / ((double)(speed * 1000000)) ;
+
+      printf ("| %8.3f ", timePerTransaction * 1000.0) ;
+      printf ("| %8.1f ", 1.0 / timePerTransaction) ;
+      printf ("| %9.5f ", dataSpeed) ;
+      printf ("|   %8.5f ", (timePerTransaction - perfectTimePerTransaction) * 1000.0) ;
+      printf ("|\n") ;
+
+    }
+
+    close (myFd) ;
+    printf ("+-------+--------+----------+----------+-----------+------------+\n") ;
+    printf ("\n") ;
+  }
+
+  return 0 ;
+}
+==============================================================
+
+```
+
+
+```
+
+1. Compiler sample code by wiringPi library and then get the piSpeed binary file
+   $ gcc -o spiSpeed spiSpeed.c -lwiringPi
+2. Execute the spiSpeed file to get the RTC time
+   $ ./spiSpeed
++-------+--------+----------+----------+-----------+------------+
+|   MHz |   Size | mS/Trans |      TpS |    Mb/Sec | Latency mS |
++-------+--------+----------+----------+-----------+------------+
+|     1 |      1 |    0.170 |   5882.4 |   0.04488 |    0.16200 |
+|     1 |      2 |    0.220 |   4545.5 |   0.06936 |    0.20400 |
+|     1 |      4 |    0.230 |   4347.8 |   0.13269 |    0.19800 |
+|     1 |      8 |    0.230 |   4347.8 |   0.26537 |    0.16600 |
+|     1 |     16 |    0.430 |   2325.6 |   0.28388 |    0.30200 |
+|     1 |     32 |    0.410 |   2439.0 |   0.59546 |    0.15400 |
+|     1 |     64 |    0.910 |   1098.9 |   0.53657 |    0.39800 |
+|     1 |    128 |    1.650 |    606.1 |   0.59186 |    0.62600 |
+|     1 |    256 |    3.470 |    288.2 |   0.56286 |    1.42200 |
+|     1 |    512 |    6.610 |    151.3 |   0.59096 |    2.51400 |
+|     1 |   1024 |   12.590 |     79.4 |   0.62053 |    4.39800 |
+|     1 |   2048 |   24.540 |     40.7 |   0.63672 |    8.15600 |
+|     1 |   4096 |   48.750 |     20.5 |   0.64103 |   15.98200 |
+|     1 |   8192 SPI failure: Message too long
++-------+--------+----------+----------+-----------+------------+
+....
+
+```
+
+[spiSpeed.zip](https://github.com/TinkerBoard/TinkerBoard/files/8113157/spiSpeed.zip)
+
+Reference for the wiringPi API: http://wiringpi.com/reference/spi-library/
+
+
+**Uart wiringPi for C library**: 
+
+* Firstly, modify the /boot/config.txt file as following and then reboot to enable UART0 and UART4.
+
+
+```
+
+##### Hardware Interface Config #####
+
+## Note: uart4 and spi1 are the same pins. Set the latter one while both on. ##
+
+intf:fiq_debugger=on
+intf:uart0=on
+intf:uart4=on
+#intf:i2c6=off
+#intf:i2c7=off
+#intf:i2s0=off
+#intf:spdif=off
+#intf:spi1=off
+#intf:spi5=off
+#intf:pwm0=off
+#intf:pwm1=off
+#intf:pwm3a=off
+#intf:test_clkout2=off
+
+```
+
+
+* Compiler the following sample codes by Uart cable
+
+
+```
+
+1. Test the Uart0 TX/RX by Sample codes /usr/local/share/gpio_lib_c_rk3399/examples/serialTest.c
+==============================================================
+/*
+ * serialTest.c:
+ *	Very simple program to test the serial port. Expects
+ *	the port to be looped back to itself
+ *
+ * Copyright (c) 2012-2013 Gordon Henderson. 
+ ***********************************************************************
+ * This file is part of wiringPi:
+ *	https://projects.drogon.net/raspberry-pi/wiringpi/
+ *
+ *    wiringPi is free software: you can redistribute it and/or modify
+ *    it under the terms of the GNU Lesser General Public License as published by
+ *    the Free Software Foundation, either version 3 of the License, or
+ *    (at your option) any later version.
+ *
+ *    wiringPi is distributed in the hope that it will be useful,
+ *    but WITHOUT ANY WARRANTY; without even the implied warranty of
+ *    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ *    GNU Lesser General Public License for more details.
+ *
+ *    You should have received a copy of the GNU Lesser General Public License
+ *    along with wiringPi.  If not, see www.gnu.org="">.
+ ***********************************************************************
+ */
+
+#include 
+#include 
+#include 
+
+#include 
+#include 
+
+int main ()
+{
+  int fd ;
+  int count ;
+  unsigned int nextTime ;
+
+  if ((fd = serialOpen ("/dev/ttyS0", 115200)) < 0)
+  {
+    fprintf (stderr, "Unable to open serial device: %s\n", strerror (errno)) ;
+    return 1 ;
+  }
+
+  if (wiringPiSetup () == -1)
+  {
+    fprintf (stdout, "Unable to start wiringPi: %s\n", strerror (errno)) ;
+    return 1 ;
+  }
+
+  nextTime = millis () + 300 ;
+
+  for (count = 0 ; count < 256 ; )
+  {
+    if (millis () > nextTime)
+    {
+      printf ("\nOut: %3d: ", count) ;
+      fflush (stdout) ;
+      serialPutchar (fd, count) ;
+      nextTime += 300 ;
+      ++count ;
+    }
+
+    delay (3) ;
+
+    while (serialDataAvail (fd))
+    {
+      printf (" -> %3d", serialGetchar (fd)) ;
+      fflush (stdout) ;
+    }
+  }
+
+  printf ("\n") ;
+  return 0 ;
+}
+
+==============================================================
+
+```
+
+
+
+```
+
+1. Compiler sample code by wiringPi library and then get the serialTest binary file
+   $ gcc -o serialTest serialTest.c -lwiringPi
+2. Execute the serialTest file to test Uart TX/RX
+   $ ./serialTest
+   -> Device log for RX
+      "Out:  17:  ->  53 ->  53 ->  53 ->  53 ->  53 ->  53 ->  53 ->  52 ->  52 ->  52 ->  52 ->"
+   -> PC putty log for TX
+      "123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}..."
+
+```
+
+[serialTest.zip](https://github.com/TinkerBoard/TinkerBoard/files/8113170/serialTest.zip)
+
+
+Reference for the wiringPi API: http://wiringpi.com/reference/serial-library/
+
+
+
+***
+
+
+
+
+ ### **Mraa library for android**
+
+The IO mapping can be found at: https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2s
+
+Android Archive file for the IO interface of 40 pin on ASUS Tinker Board 2: 
+[mraa-2.2.0.zip](https://github.com/TinkerBoard/TinkerBoard/files/8113275/mraa-2.2.0.zip)
+
+The Sample codes of Mraa API for Tinker Board 2:
+[Android-MraaDemo_tinkerboard2.zip](https://github.com/TinkerBoard/TinkerBoard/files/8113283/Android-MraaDemo_tinkerboard2.zip)
+
+The apk of Mraa API for Tinker Board 2:
+[Android-MraaDemo_tinkerboard2_APK.zip](https://github.com/TinkerBoard/TinkerBoard/files/8113319/Android-MraaDemo_tinkerboard2_APK.zip)
+
+GPIO pin test SOP:
+[GPIOpins_Test_SOP.pdf](https://github.com/TinkerBoard/TinkerBoard/files/9696218/GPIOpins_Test_SOP.pdf)
+
+I2C test SOP
+[I2C_Test_SOP.pdf](https://github.com/TinkerBoard/TinkerBoard/files/9696221/I2C_Test_SOP.pdf)
+
+PWM test SOP
+[PWM_Test_SOP.pdf](https://github.com/TinkerBoard/TinkerBoard/files/9696235/PWM_Test_SOP.pdf)
+
+SPI test SOP
+[SPI_Test_SOP.pdf](https://github.com/TinkerBoard/TinkerBoard/files/9696239/SPI_Test_SOP.pdf)
+
+UART test SOP
+[UART_Test_SOP.pdf](https://github.com/TinkerBoard/TinkerBoard/files/9696243/UART_Test_SOP.pdf)
+
+
+* Class
+
+| class | constructor | class | constructor |
+| --- | --- | --- | --- |
+| Gpio | Gpio(int pin_index) | Pwm | Pwm (int pin_index) |
+| I2c | I2c (int i2c_index) | Uart | Uart(int uart_index) | 
+| Spi | Spi (int spi_index)	| --- | --- | 
+
+
+* Index Class
+
+-GPIO
+
+| Tinker Board | Field | Index Value |
+|--- | --- | --- |
+| Tinker Board | TINKERBOARD_PIN3	 | 3 |
+| Tinker Board | TINKERBOARD_PIN3	 | 5 |
+| Tinker Board | TINKERBOARD_PIN3	 | 7 |
+| Tinker Board | TINKERBOARD_PIN3	 | 8 |
+| Tinker Board | TINKERBOARD_PIN3	 | 10 |
+| Tinker Board | TINKERBOARD_PIN3	 | 11 |
+| Tinker Board | TINKERBOARD_PIN3	 | 12 |
+| Tinker Board | TINKERBOARD_PIN3	 | 13 |
+| Tinker Board | TINKERBOARD_PIN3	 | 15 |
+| Tinker Board | TINKERBOARD_PIN3	 | 16 |
+| Tinker Board | TINKERBOARD_PIN3	 | 18 |
+| Tinker Board | TINKERBOARD_PIN3	 | 19 |
+| Tinker Board | TINKERBOARD_PIN3	 | 21 |
+| Tinker Board | TINKERBOARD_PIN3	 | 22 |
+| Tinker Board | TINKERBOARD_PIN3	 | 23 |
+| Tinker Board | TINKERBOARD_PIN3	 | 24 |
+| Tinker Board | TINKERBOARD_PIN3	 | 26 |
+| Tinker Board | TINKERBOARD_PIN3	 | 27 |
+| Tinker Board | TINKERBOARD_PIN3	 | 28 |
+| Tinker Board | TINKERBOARD_PIN3	 | 29 |
+| Tinker Board | TINKERBOARD_PIN3	 | 31 |
+| Tinker Board | TINKERBOARD_PIN3	 | 32 |
+| Tinker Board | TINKERBOARD_PIN3	 | 33 |
+| Tinker Board | TINKERBOARD_PIN3	 | 35 |
+| Tinker Board | TINKERBOARD_PIN3	 | 36 |
+| Tinker Board | TINKERBOARD_PIN3	 | 37 |
+| Tinker Board | TINKERBOARD_PIN3	 | 38 |
+| Tinker Board | TINKERBOARD_PIN3	 | 40 |
+
+
+
+-I2C
+
+| TinkerBoard2I2C |	Field |	Index Value | The Uart Interface |
+|--- | --- | --- | --- |
+| TinkerBoard2I2C | TINKERBOARD_2_I2C6 | 0 | I2c6 |
+| TinkerBoard2I2C | TINKERBOARD_2_I2C7 | 1 | I2c7 |
+
+
+
+-SPI
+
+| TinkerBoard2UART | Field | Index Value | The Uart Interface |
+|--- | --- | --- | --- |
+| TinkerBoard2UART | TINKERBOARD_2_SPI1 | 0 | Spi1 |
+| TinkerBoard2UART | TINKERBOARD_2_SPI5 | 1	| Spi5 |
+ 
+
+-UART
+
+| TinkerBoard2UART | Field | Index Value | The Uart Interface |
+|--- | --- | --- | --- |
+| TinkerBoard2UART | TINKERBOARD_2_UART0 | 0 | uart0 |
+| TinkerBoard2UART | TINKERBOARD_2_UART4 | 1 | uart4 |
+
+
+
+
+* The mraa API Class for Android
+
+
+
+
+- Gpio
+	      
+| Methods | Parameter | Description | Return |
+| --- | --- | --- | --- |
+| dir(Dir dir) | Dir | Set input/output | Result | 
+| readDir() | void | Read input/output dir | Dir |
+| read() | void | Set input and read gpio value | 0/1 |
+| write(int v) | 0/1 | Set output value | Result |
+
+
+
+
+- I2c
+
+| Methods | Parameter | Description | Return |
+| --- | --- | --- | --- |
+| address(short a) | 0x00-0xFF | Set i2c address | Result |
+| readByte() | void | Read a byte data form i2c  |	short |
+| writeByte(short b) | Mode | Write a byte data to i2c | Result |
+| read(byte[] buf) | byte[] | Read a byte[] data form i2c | read size |
+| write(byte[] buf)	byte[] | Write a byte[] data to i2c | Result | 
+| readReg(short a) | 0x00-0xFF | Read a byte data form i2c addr | short |
+| writeReg(short a, short d) | 0x00-0xFF, 0x00-0xFF| Write a byte data to i2c addr | Result
+| readWordReg(short a) | 0x00-0xFF | Read a byte[2] data form i2c addr | int |
+| writeWordReg(short a, int d) | 0x00-0xFF, 0x0000-0xFFFF | Write a byte[2] data to i2c addr | Result
+| readBytesReg(short a, byte[] b) | 0x00-0xFF, byte[] | Read a byte[] data form i2c addr | int
+
+
+
+
+- Pwm
+
+| Methods | Parameter | Description | Return |
+| --- | --- | --- | --- |
+| period(float s) | 0.0001 - 2.147483 | Set pwm period | Result |
+| period_ms(int m) | 1 - 2147 | Set pwm period | Result | 
+| period_us(int u) | 1 - 2147483 | Set pwm period | Result |
+| pulsewidth(float s) | 0.0001 - 2.147483 | Set pwm duty | Result |
+| pulsewidth_ms(int m) | 1 - 2147 | Set pwm duty | Result |
+| pulsewidth_us(int u) | 1 - 2147483 | Set pwm duty | Result |
+| max_period() | void | Get pwm max period | int(us) |
+| min_period() | void | Get pwm min period | int(us) |
+| read() | void | Get pwm period/duty | 0.0 - 1.0 |
+| write(float p) | 0.0 - 1.0 | Set pwm period/duty percentage | Result |
+| enable(boolean e) | true/false | dis/enable pwm | Result | 
+
+
+
+
+- Spi
+
+| Methods | Parameter | Description | Return |
+| --- | --- | --- | --- |
+| defaultConfig() | void | Set mraa default config (mode0,lsb=0,bits=8) | Result |
+| mode(Spi_Mode m) | void | Set spi mode | Result |
+| frequency(int f) | int | Set spi frequency max=48000000 | Result |
+| lsbmode(boolean l) | true/false | Set spi lsmode | Result |
+| bitPerWord(long b) | 8/16 | Set spi bit_pre_word | Result |
+| writeByte(short a) | 0x00-0xFF | Write a byte data to spi | int(recv data) |
+| writeWord(int a) | 0x0000-0xFFFF | Write a byte[2] data to spi | int(recv data) |
+| write(byte[] b) | byte[] | Write a byte[] data to spi | byte[](recv data) |
+
+
+
+- Uart
+
+| Methods | Parameter | Description | Return |
+| --- | --- | --- | --- |
+| defaultConfig() | void | Set mraa default config (9600 8N1, no echo or special character) | Result |
+| setBaudRate(long b) | long | Set uart baudrate max=150000000 | Result |
+| setMode(int bytesize, UartParity parity, int stopbits) | int | Set the transfer mode | Result |
+| setFlowcontrol(boolean xonxoff, boolean rtscts) | true/false | Set the flowcontrol | Result |
+| setTimeout(int read, int write, int interchar) | -1 - int_max | Set the timeout for read and write operations | Result |
+| setNonBlocking(boolean b) | true/false | Set the blocking state for write operations | Result |
+| sendBreak(int b) | 0 - max_int | Send a break to the device. | Result |
+| flush() | void | Flush the outbound data. | Result |
+| dataAvailable() | void | Check to see if data is available on the device for reading, return immediately | boolean
+| dataAvailable(long timeout) | 1 - int_max | Check to see if data is available on the device for reading and time out | boolean |
+| readStr(int length) | 1 - int_max | Read bytes from the device into a String object | String |
+| writeStr(String s) | String | Write bytes in String object to a device | int |
+| read(byte[] data) | byte[] | Check to see if data is available on the device for reading and time out | int(read size) |
+| wrtie(byte[] data) | byte[] | Check to see if data is available on the device for reading and time out | int(write size) |
+
+
+* Example for 40 pin hardware interface
+
+-GPIO
+
+```
+import mraa.*;
+
+//Test GPIO 3 hardware interface
+Gpio gpio3 = new Gpio(TinkerBoard.TINKERBOARD_PIN3.swigValue());
+gpio3.dir(Dir.DIR_OUT);
+gpio3.write(1);
+```
+
+-I2c
+```
+import mraa.*;
+
+//Test I2c6 interface
+I2c i2c = new I2c(TinkerBoard2I2C.TINKERBOARD_2_I2C6.swigValue());
+//Test by ADXL345 accelerometer I2c device
+i2c.address((short) 0x53);
+i2c.writeReg((short)0x01, (short) 0x57);
+try {
+    Thread.sleep(1000);
+} catch (InterruptedException e) {
+    e.printStackTrace();
+}
+i2c.adress((short) 0x50);
+Log.d(TAG, "i2c2 read: 0x" + Integer.toHexString(i2c.readReg((short)0x01)));
+```
+
+
+-Pwm
+
+```
+import mraa.*;
+
+//enable the pwm0 signal
+Pwm pwm =  new Pwm(TinkerBoard.TINKERBOARD_PIN32.swigValue());
+pwm.period_us(20000);
+pwm.write((float) 0.5);
+pwm.enable(true);
+
+//release the pwm signal
+pwm.enable(false);
+pwm.unexport();
+```
+
+-Spi
+```
+import mraa.*;
+
+//Test Spi5 interface
+Spi spi = new Spi(TinkerBoard2SPI.TINKERBOARD_2_SPI5.swigValue());
+byte[] recv = spi.write(new byte[]{0x41, 0x61});
+Log.d(TAG, String.format("onCreate: recv[0]=0x%x, recv[1]=0x%x, recv[0], recv[1]"));
+```
+
+-Uart
+```
+import mraa.*;
+
+//Test Uart4 interface
+Uart uart = new Uart(TinkerBoard2UART.TINKERBOARD_2_UART4.swigValue());
+uart.defaultConfig();
+uart.setBaudRate(115200);
+uart.writeStr("ASUS Tinker Board");
+String read = uart.readStr(6);
+Log.d(TAG, "uart4 read: " + read);
+```
 
 &nbsp;
 
