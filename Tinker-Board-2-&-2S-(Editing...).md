@@ -250,17 +250,14 @@ Setting Up:
 ## 2.1 Build image
 
 **1. Establish a build environment**
-
-Please refer to [Install Docker Engine](https://docs.docker.com/engine/install/) to install Docker engine.
+   Please refer to [Install Docker Engine](https://docs.docker.com/engine/install/) to install Docker engine.
 
 **2. Download the Android source**
-
-Please refer to [Installing Repo](https://source.android.com/setup/develop#installing-repo) to install the Repo Launcher and [Downloading the Source](https://source.android.com/setup/build/downloading) to understand how to download the Android source.  
-&nbsp;  
+   Please refer to [Installing Repo](https://source.android.com/setup/develop#installing-repo) to install the Repo Launcher and [Downloading the Source](https://source.android.com/setup/build/downloading) to understand how to download the Android source.  
+&nbsp;
 
 **3. Initiale a Repo client**  
-
-Run repo init to get the latest version of Repo with its most recent bug fixes. You must specify a URL for the manifest, which specifies where the various repositories included in the Android source are placed within your working directory. For different projects, you must also specify the manifest branch or revision with option "-b REVISION".
+   Run repo init to get the latest version of Repo with its most recent bug fixes. You must specify a URL for the manifest, which specifies where the various repositories included in the Android source are placed within your working directory. For different projects, you must also specify the manifest branch or revision with option "-b REVISION".
 ````
 repo init -u https://github.com/TinkerBoard-Android/manifest.git -b REVISION
 ````
@@ -322,17 +319,7 @@ Once it is done. You are in the shell of this newly started Docker container and
 
     ./rockdev/Image-WW_Tinker_Board_2/WW_Tinker_Board_2-raw.img
 
-  * **Android 11:**  
-    ````
-    source build/envsetup.sh
-    lunch WW_Tinker_Board-userdebug
-    ./build.sh -UCKAu
-    ````
-    The image which is able to be flashed to the board via UMS mode will be stored as the following in the directory where you have downloaded the source.
-
-    ./rockdev/Image-WW_Tinker_Board/WW_Tinker_Board-raw.img  
-
-    **( For Tinker Board 2 / Tinker Board 2S )**  
+* **Android 11:**  
     ````
     source build/envsetup.sh
     lunch WW_Tinker_Board_2-userdebug
