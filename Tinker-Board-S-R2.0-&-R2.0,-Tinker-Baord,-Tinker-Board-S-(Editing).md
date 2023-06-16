@@ -252,6 +252,88 @@ as shown below:
 
 &nbsp;
 
+## 1.6 Swapfile
+
+* **For Debian OS**
+
+Follow along the steps to use eMMC as swap: 
+1. ```sudo mkdir /media/linaro/emmc ```
+2. add command line below in  ```sudo vi /etc/fstab```
+   ```
+   /dev/mmcblk1p1  /media/linaro/emmc           ext4        defaults      1      1 
+   ```
+3. `sudo mount -a`
+4. `df`
+
+5. `sudo vi /etc/dphys-swapfile` to adjust the size and location of the swap
+    ```
+    CONF_SWAPFILE=/media/linaro/emmc/swap
+    CONF_SWAPSIZE=1000 #(Unit = MB, so it'd be 1G)
+    ```
+6. `sudo service dphys-swapfile restart`
+7. `sudo swapon` and the result prints
+    ```
+    linaro@tinkerboard:/media/linaro/emmc$ sudo swapon
+    NAME                    TYPE  SIZE USED PRIO
+    /var/swap               file  100M   0B   -1
+    /media/linaro/emmc/swap file 1000M   0B   -2
+    ```
+
+Reference:
+https://manpages.debian.org/buster/dphys-swapfile/dphys-swapfile.8.en.html
+
+&nbsp;
+
+## 1.7 Power management tool
+
+* **For Debian OS**
+
+1. Open a terminal in full screen mode and run the following command:
+
+    `$ tinker-power-management`
+
+2. Adjust CPU or GPU Governor:
+
+    a. Press 'C' or 'G' to open the menu. 'C' is for CPU Governor and 'G' is for GPU Governor. 
+
+    There are 4 options to select: "auto", "manual", "powersave", and "performance".
+
+    b. Use the left or right arrow key to select. Option selected is shown in bold.
+
+    Press the space bar to confirm, or press 'q' to cancel. 
+
+3. Adjust CPU frequency:
+
+    a. Follow Step 2 above to adjust CPU or GPU Governor to "manual"
+
+    b. Take CPU as example:
+
+        When CPU Governor = manual, options for CPU frequency adjustment will be highlighted.
+        
+        There are 4 options: "min.freq for A53", "max.freq for A53", "min.freq for A72", and "max.freq for A72".
+        
+        Use the arrow keys to select. Option selected is shown in bold.
+        
+        Press the space bar to confirm and open the selected CPU frequency menu.
+        
+        Follow step 2. to adjust CPU or GPU Governor.
+
+    c. Once the frequency menu is shown
+
+        Use the left or right arrow key to select. Option selected is shown in bold.
+        
+        Press the space bar to confirm, or press 'Q' to cancel. 
+        
+    Frequency menu needs to be confirmed or closed before adjusting CPU or GPU Governor again.
+
+4. Press "Ctrl" + "C" to exit Tinker Power Management anytime. 
+
+&nbsp;
+
+## 1.8 How to use power manager APP
+
+&nbsp;
+
 # 2. Android Development
 
 ## 2.1 Build image
