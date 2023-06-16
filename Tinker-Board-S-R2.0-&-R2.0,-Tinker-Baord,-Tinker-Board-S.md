@@ -1180,7 +1180,7 @@ Support matrix:
 The IO mapping can be found at:  
         https://github.com/TinkerBoard/TinkerBoard/wiki/Tinker-Board-S-R2.0-&-R2.0,-Tinker-Baord,-Tinker-Board-S#321-gpio-config-table
 
-**WiringPi C library for Debian**
+#### 3.2.3.1 WiringPi C library for Debian
 
 **I2C WiringPi for C library for Debian**
 
