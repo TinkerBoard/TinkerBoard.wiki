@@ -365,21 +365,212 @@ https://manpages.debian.org/buster/dphys-swapfile/dphys-swapfile.8.en.html
 
 ## 1.9 how to install OpenCV
 
+### 1.9.1 Install library from Debian repo
+
+OpenCV for Python:
+ ```sh
+$ sudo apt-get update 
+$ sudo apt-get install python-dev python-opencv
+ ```
+
+OpenCV for Python3:
+ ```sh
+$ sudo apt-get update
+$ sudo apt-get install python3-dev python3-opencv
+ ```
+
+Confirm the Opencv library
+
+OpenCV for Python:
+```shell
+$ python -c "import cv2; print(cv2.__version__)"
+```
+OpenCV for Python3:
+```
+$ python3 -c "import cv2; print(cv2.__version__)"
+```
+
+### 1.9.2 Install OpenCV manually
+
+1. Install the required packages
+
+    ```
+    $ sudo apt-get update
+    $ sudo apt-get -y upgrade
+    $ sudo apt-get -y install aptitude
+    $ sudo apt-get aptitude libavcodec-dev
+    $ sudo apt-get -y install build-essential cmake git pkg-config libgtk-3-dev \
+        libavcodec-dev libavformat-dev libswscale-dev libv4l-dev \
+        libxvidcore-dev libx264-dev libjpeg-dev libpng-dev libtiff-dev \
+        gfortran openexr libatlas-base-dev python3-dev python3-numpy \
+        libtbb2 libtbb-dev libdc1394-22-dev`
+    ```
+
+2. Clone the OpenCV’s and OpenCV contrib repositories with the following commands:
+
+    ```
+    $ mkdir ~/opencv_build && cd ~/opencv_build
+    $ git clone https://github.com/opencv/opencv.git
+    $ git clone https://github.com/opencv/opencv_contrib.git
+    ```
+
+3. Set up the build
+    ```
+    $ cd ~/opencv_build/opencv
+    $ mkdir build && cd build
+    $ cmake -D CMAKE_BUILD_TYPE=RELEASE \
+        -D CMAKE_INSTALL_PREFIX=/usr/local \
+        -D INSTALL_C_EXAMPLES=ON \
+        -D INSTALL_PYTHON_EXAMPLES=ON \
+        -D OPENCV_GENERATE_PKGCONFIG=ON \
+        -D OPENCV_EXTRA_MODULES_PATH=~/opencv_build/opencv_contrib/modules \
+        -D BUILD_EXAMPLES=ON ..
+    ```
+
+4. Build & install OpenCV
+
+    ```
+    $ make -j4
+    $ sudo make install
+    ```
+
+Reference:
+https://linuxize.com/post/how-to-install-opencv-on-debian-10/
+
 &nbsp;
 
 ## 1.10 How to control the reserved LED
+
+**Use the terminal to enter commands**
+* Bright on the reserved led
+
+    echo 1 > /sys/devices/platform/gpio-leds/leds/led1-led/brightness
+* Bright off the reserved led
+
+    echo 0 > /sys/devices/platform/gpio-leds/leds/led1-led/brightness
 
 &nbsp;
 
 ## 1.11 How to set WIFI as a Hotspot
 
+   1. Update packages and then install dnsmasq & hostapd package: 
+ 
+     sudo apt-get update
+     sudo apt install dnsmasq hostapd 
+
+   2. Unzip SoftAP.zip:
+
+      For Tinker Board (S)
+
+      [SoftAP_debian10_20220127.zip](https://github.com/TinkerBoard/TinkerBoard/files/8107749/SoftAP_debian10_20220127.zip)
+
+      For Tinker Board 2/S
+
+      [SoftAP_tinker2_debian10_20220223.zip](https://github.com/TinkerBoard/TinkerBoard/files/8121127/SoftAP_tinker2_debian10_20220223.zip)
+
+
+   3. Open terminal and go to SoftAP folder, then execute the command line: 
+    ` chmod 755 Enable_SoftAP.sh Disable_SoftAP.sh `
+
+   4. Enable SoftAP mode：
+ 
+     ./Enable_SoftAP.sh 
+
+      default SSID = TinkerSoftAP 
+
+      default Password = 87654321 
+
+      Disable SoftAP mode：
+
+     ./Disable_SoftAP.sh 
+
+   5. You can modify /etc/hostapd/hostapd.conf for your own softap settings. 
+
+     For example: 
+
+     ssid=TinkerSoftAP 
+
+     wpa_passphrase=87654321 
+
+     channel=6 
+
+        For MAC address access-list 
+        0 = accept unless in deny list, deny_mac_file is used to specify deny list. 
+        1 = deny unless in accept list, accept_mac_file is used to specify accept list. 
+        macaddr_acl=1 
+ 
+       Accept/deny lists are read from separate files (containing list of # MAC addresses, one per line). 
+       `accept_mac_file=/etc/hostapd/hostapd.accept` 
+       `deny_mac_file=/etc/hostapd/hostapd.deny` 
+
+       After modify hostapd.conf, you need to disable / re-enable softap again.
+
 &nbsp;
 
 ## 1.12 How to run the application at startup
 
+Applications can be automatically started in a couple of ways:
+
+1. Via GUI
+
+    a. Click “Default applications for LXSession” from start menu.
+
+    Startup → Preferences → Default applications for LXSession
+
+    ![image](https://user-images.githubusercontent.com/5523365/154647817-2d944080-c62e-4233-bb56-233bf82eab7b.png)
+
+    b. Click “Autostart”
+
+    ![image](https://user-images.githubusercontent.com/5523365/154648089-8c6af0db-f771-493f-b63d-254c462a8a6e.png)
+
+    c. Add application name starts with @ in “Manual autostarted applications”.
+
+    For example: Add LXTerminal app on startup, enter “@lxterminal” in the field.
+
+    ![image](https://user-images.githubusercontent.com/5523365/154648140-c261ba07-a761-4ad8-a0f7-7dfb054e1cb8.png)
+
+    d. Click “+Add” button to add application to autostart.
+
+    ![image](https://user-images.githubusercontent.com/5523365/154648180-16f0a6cb-4901-4489-923c-53288d2f4f32.png)
+
+2. Via config file
+
+    a. Edit autostart file
+
+    `$ vim ~/.config/lxsession/LXDE/autostart`
+
+    b. Add application name starts with @.
+
+    For example: Add LXTerminal app on startup, enter “@lxterminal” in the end of the line.
+
+    ![image](https://user-images.githubusercontent.com/5523365/154648336-7edf36e4-42db-44af-8a22-464fc4e67ea3.png)
+
+Reference: https://wiki.archlinux.org/title/LXDE#Autostart  
+
 &nbsp;
 
 ## 1.13 How to set a script from startup
+
+* **For Debian OS**
+
+**Sample setting for starting up the applications when into Debian**  
+This is a sample for the RTC clock, to set the applications will automatically run when into the Debian system.  
+
+1. Create rtc_clock_init.sh or copy rtc_clock_init.sh file into `/usr/local/bin/` folder   
+  ![image](https://user-images.githubusercontent.com/51226852/164404490-b7dfffa4-41a1-4b46-84bc-87802a56d17b.png)  
+  Add above green parts in rtc_clock_init.sh file  
+
+2. Setting the permission  
+  ![image](https://user-images.githubusercontent.com/51226852/164405524-7475207c-b1f3-4a7f-aa74-f66078aaa4b4.png)
+
+3. Create rtc-ds3231.service or copy rtc-ds3231.service into `/lib/systemd/system/` folder  
+   ![image](https://user-images.githubusercontent.com/51226852/164405577-faff6072-68e2-46fa-9517-f92335f6f3bb.png)  
+  Add above green parts in rtc_clock_init.sh file.  
+
+4. Execute below command to enable RTC  
+  ![image](https://user-images.githubusercontent.com/51226852/164406103-a85aaf7c-cce7-4711-833d-20ee2a134e17.png)  
+
+5. Reboot the Debian system  
 
 &nbsp;
 
