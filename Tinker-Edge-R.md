@@ -1,6 +1,6 @@
 # 1. Hardware Guide
 
-## 1.1 GPIO Application note:
+## 1.1 GPIO Application note
 
 Due to hardware design limitations of certain pins, some designs incorporate level shifters, so there are a few things to keep in mind when using them.
 
