@@ -322,6 +322,49 @@ as shown below:
 
 * **For Debian OS**
 
+* **Method 1:**
+
+1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion.
+
+    **Note:** After converting to 24 bit BMP file, the BMP file MUST less than 700K bytes.
+
+2. Rename the BMP file to logo.bmp
+
+3. Copy logo.bmp and rename it to logo_kernel.bmp
+
+4. Replace logo.bmp and logo_kernel.bmp with logo.bmp and logo_kernel.bmp under sourcecode/kernel.
+
+5. Build kernel image and flash kernel image.
+
+
+* **Method 2:**
+
+1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion
+
+    **Note:** After converting to 24 bit BMP file, the BMP file MUST less than 700K bytes.
+
+2. Rename the BMP file to logo.bmp
+
+3. Copy logo.bmp to sourcecode/kernel/scripts/
+
+4. Execute the following command on the ubuntu server:
+
+    `./bmpconvert logo.bmp`
+
+5. You will see the following message after the command is successful
+
+    ![image](https://user-images.githubusercontent.com/5523365/156532686-49227918-771c-4b4d-a414-41bd66b7710e.png)
+
+6. Powering on device, and open terminal. 
+
+    Enter “reboot-bootloader” in terminal to enter fastboot mode
+
+7. Execute command to flash logo.bmp into splash partition
+
+    `fastboot flash splash logo.bmp`
+
+
+
 &nbsp;
 
 ## 1.7 Swapfile
@@ -839,6 +882,67 @@ Support matrix:
 &nbsp;
 
 ## 2.7 Changing the boot logo
+
+1. Download and Install Tinker Config App
+
+    Download the apk file [Tinker Config App](https://github.com/TinkerBoard/TinkerBoard/files/8110293/TinkerConfig_1.0.2_20220210.apk.zip) and use the following command to install app
+    ```
+    $ adb install TinkerConfig_1.0.2_20220210.apk
+    ```
+2. Launch Tinker Config App
+
+    ![Tinker Board 2_ChangeBootLogo_1](https://user-images.githubusercontent.com/89904531/154982475-6bb758fc-57af-4eb1-a409-d296f376ab5f.png)
+
+3. Press “Boot Logo” button.
+
+    ![Tinker Board 2_ChangeBootLogo_2](https://user-images.githubusercontent.com/89904531/154982497-1f22acd3-f013-4b44-92d6-76179bf8dae9.png)
+
+4. Press “Change Image” button.
+
+    ![Tinker Board 2_ChangeBootLogo_3](https://user-images.githubusercontent.com/89904531/154982505-2f8a8abc-d01c-48ee-8752-c110386917b1.png)
+
+5. Select the image you want to set, and press “Apply” button.
+
+    ![Tinker Board 2_ChangeBootLogo_4](https://user-images.githubusercontent.com/89904531/154982511-9e8227f8-8fbf-4e8a-bcc3-d3d2e816b20f.png)
+
+6. Reboot the device, and you can get your own boot logo.  
+
+
+&nbsp;
+
+* **Changing the Android 11 Boot Animation**
+
+This instruction is applicable for Tinker Board and Tinker Board 2 with Android 11 OS
+
+1. Requirements  
+
+    1. adb connection
+        * For Tinker Board 2 / Tinker Board 2S:
+            USB Type-C cable or WIFI available
+        * For Tinker Board / Tinker Board S / Tinker Board R2.0 / Tinker Board S R2.0:
+            WIFI available 
+   
+    2. bootanimation.zip file
+
+        * You can create a bootanimation.zip by yourself or download it from the [Internet](https://forum.xda-developers.com/t/bootanimations-collection.3721978/).  
+
+2. Connect Tinker Board 2 to PC with USB Type-C cable or connect to the device over WIFI as bellow
+
+    ````
+    $ adb connect <Tinker IP address>
+    ````
+
+3. Push bootanimation.zip to Tinker Board 2 / Tinker Board 2S
+
+      ````
+      $ adb root
+      $ adb remount 
+      $ adb push bootanimation.zip product/media/bootanimation.zip 
+      $ adb reboot
+      ````
+4. After reboot, you can get your own Android boot animation.
+
+
 &nbsp;
 
 ## 2.8 Tinker Config Application
