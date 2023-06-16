@@ -103,7 +103,7 @@ Alternatively, you can also use the command dd. Run the following command, repla
 
 ## 1.5 Changing the Boot Logo
 
-* **Debian OS
+* **For Debian OS**
 
 * Download
 
@@ -604,7 +604,7 @@ Support matrix:
 
 ## 2.6 Changing the boot logo
 
-* **For Android M/N**
+* **For Android 7**
 * **Static boot logo**
 
     * **Requirement**
