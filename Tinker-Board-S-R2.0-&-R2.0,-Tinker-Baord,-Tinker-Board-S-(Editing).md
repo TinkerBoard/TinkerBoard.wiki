@@ -121,7 +121,9 @@ You can execute the following command to get the version of the image:
 
 &nbsp;
 
-## 1.4 Resize image/partition for Debian
+## 1.4 Resize image/partition
+
+* **For Debian OS**
 
 **Purpose:**
 
