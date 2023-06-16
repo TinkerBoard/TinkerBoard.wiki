@@ -989,6 +989,219 @@ Hardware:
 
 ## 3.3 GPIO
 
+### 3.3.1 GPIO Config table
+
+| Chip,line | Device Path | Function2 | Function1 | GPIO| Pin# | Pin# | GPIO | Function1 | Function2 | Device Path |  Chip,line | 
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| --- | --- | --- | VCC3.3V_IO | --- | 1 | 2 | --- | VCC5V_SYS | --- | --- | --- |
+| 2,9 | GPIO: /sys/class/gpio/gpio73 I2C: /dev/i2c-6 | --- | I2C6_SDA | GPIO2_B1 | 3 | 4 | --- | VCC5V_SYS | --- | --- | --- |
+| 2,10 | GPIO: /sys/class/gpio/gpio74 I2C: /dev/i2c-6 | --- | I2C6_SCL | GPIO2_B2 | 5 | 6 | --- | GND | --- | --- | --- |
+| 0,8 | GPIO: /sys/class/gpio/gpio8	 | --- | TEST_CLKOUT2 | GPIO2_B0 | 7 | 8 | GPIO2_C1 | UART0_TXD | --- | GPIO: /sys/class/gpio/gpio81 UART: /dev/ttyS0 | 2,17 |
+| --- | --- | --- |GND | --- | 9 | 10 | GPIO0_C0 | UART0_RXD | --- | GPIO: /sys/class/gpio/gpio80 UART: /dev/ttyS0 | 2, 16 |
+| 2,19 | GPIO: /sys/class/gpio/gpio83 UART: /dev/ttyS0 | --- | UART0_RTSN | GPIO2_C3 | 11 | 12 | GPIO3_D0 | I2S0_SCLK | --- | GPIO: /sys/class/gpio/gpio120	| 3,24 |
+| 2,21 | GPIO: /sys/class/gpio/gpio85 SPI: /dev/spidev5 | --- | SPI5_TX | GPIO2_C5 | 13 | 14 | --- | GND | --- | --- | --- |
+| 2,20 | GPIO: /sys/class/gpio/gpio84 SPI: /dev/spidev5 | --- | SPI5_RX | GPIO2_C4 | 15 | 16 | GPIO2_C6 | SPI5_CLK | --- | GPIO: /sys/class/gpio/gpio86 SPI: /dev/spidev5 | 2,22 |
+| --- | --- | --- | VCC3.3V_IO | --- | 17 | 18 | GPIO2_C7 | SPI5_CSN | --- | GPIO: /sys/class/gpio/gpio87 SPI: /dev/spidev5.0 | 2, 23 |
+| 1,8 | GPIO: /sys/class/gpio/gpio40 SPI: /dev/spidev1 UART: /dev/ttyS4 | UART4_TXD | SPI1_TXD | GPIO1_B0 | 19 | 20 | --- | GND | --- | --- | --- |
+| 1,7 | GPIO: /sys/class/gpio/gpio39 SPI: /dev/spidev1 UART: /dev/ttyS4 | UART4_RXD | SPI1_RXD | GPIO1_A7 | 21 | 22 | GPIO3_D4 | I2S0_SDO3 | --- | GPIO: /sys/class/gpio/gpio124 | 3,28 |
+| 1,9 | GPIO: /sys/class/gpio/gpio41 SPI: /dev/spidev1 | --- | SPI1_CLK | GPIO1_B1 | 23 | 24 | GPIO1_B2 | SPI1_CSN | --- | GPIO: /sys/class/gpio/gpio42 SPI: /dev/spidev1.0 | 1,10 |
+| --- | --- | --- | GND | --- | 25 | 26 | GPIO0_A6 | PWM3A_IR | --- | GPIO: /sys/class/gpio/gpio6 PWM: /sys/class/pwm/pwmchip3 | 0,6 |
+| 2,7 | GPIO: /sys/class/gpio/gpio71 I2C: /dev/i2c-7 | --- | I2C7_SDA | GPIO2_A7 | 27 | 28| GPIO2_B0 | I2C7_SCL | --- | GPIO: /sys/class/gpio/gpio72 I2C: /dev/i2c-7 | 2,8 |
+| 3,30 | GPIO: /sys/class/gpio/gpio126 | --- | I2S0_SDO1 | GPIO3_D6 | 29 | 30 | --- | GND | --- | --- | --- |
+| 3,29 | GPIO: /sys/class/gpio/gpio125 | --- | I2S0_SDO2 | GPIO3_D5 | 31 | 32 | GPIO4_C2 | PWM0 | --- | GPIO: /sys/class/gpio/gpio146 PWM: /sys/class/pwm/pwmchip0 | 4,18 |
+| 4,22 | GPIO: /sys/class/gpio/gpio150 PWM: /sys/class/pwm/pwmchip1 | --- | PWM1 | GPIO4_C6 | 33 | 34 | --- | GND | --- | --- | --- |
+| 3,25 | GPIO: /sys/class/gpio/gpio121 | --- | I2S0_FS | GPIO3_D1 | 35 | 36 | GPIO2_C2 | UART0_CTSN | --- | GPIO: /sys/class/gpio/gpio82 UART: /dev/ttyS0 | 2,18 |
+| 4,21 | GPIO: /sys/class/gpio/gpio149 | --- | SPDIF_TX | GPIO4_C5 | 37 | 38 | GPIO3_D3 | I2S0_SDI0 | --- | GPIO: /sys/class/gpio/gpio123 | 3,27 | 
+| --- | --- | --- | GND | ---| 39 | 40 | GPIO3_D7 | I2S0_SDO0 | --- | GPIO: /sys/class/gpio/gpio127 | 3,31 |
+
+&nbsp;
+
+### 3.3.2 GPIO Sample Code
+
+**C:**
+
+C is a general-purpose, imperative computer programming language, supporting structured programming, lexical variable scope and recursion, while a static type system prevents many unintended operations.
+
+Ps: The GPIO WiringPi for C library has been installed in Tinker Board 2 series by default. Step 1 and 2 can be ignored.
+
+1. Navigate to folder
+
+`cd /usr/local/share/gpio_lib_c_rk3399`
+
+2. Install C GPIO library for Tinker Board 2 series
+
+`sudo ./build`
+
+3. Check install success or not
+
+`gpio readall`
+
+![Tinker 2S_GPIO](https://user-images.githubusercontent.com/89904531/154948131-d2750741-b174-4a2a-add4-d81e8bfe6945.png)
+
+4. Reference codes
+
+There’re few sample codes under this folder
+
+`/usr/local/share/gpio_lib_c_rk3399/examples`
+
+To make a simple script create a file with ‘nano blink.c’ and input the following code.
+
+Sample LED blink: Please reference the pin map results about gpio readall.
+
+ - GPIO
+
+```
+#include <stdio.h>
+#include <wiringPi.h>
+
+// LED Pin - wiringPi pin 30 is GPIO2A7 71.
+#define LED     30
+
+int main (void)
+{
+  printf ("Tinker board 2 blink\n") ;
+  wiringPiSetup () ;
+  pinMode (LED, OUTPUT) ;
+
+for (;;)
+  {
+    digitalWrite (LED, HIGH) ;  // On
+    delay (500) ;               // mS
+    digitalWrite (LED, LOW) ;   // Off
+    delay (500) ;
+  }
+
+  return 0 ;
+}
+```
+
+To run the script run the command:
+
+`sudo gcc -o blink blink.c -lwiringPi`
+
+To run the newly compiled led run the command ‘`sudo ./blink`’ 
+
+.sh file for Tinker_2S_Test_input_gpio: https://github.com/TinkerBoard/TinkerBoard/files/8109019/Tinker_2S_Test_input_gpio.zip
+
+
+
+
+**Python:**
+
+Python is a programming language that lets you work quickly and integrate systems more effectively.
+
+Ps: The ASUS.GPIO for Python library has been installed in Tinker Board 2 series by default. Step 1 and 2 can be ignored.
+
+1. Please refer to the pin mapping table above
+
+2. Navigate to folder
+
+`cd /usr/local/share/gpio_lib_python_rk3399`
+
+3. Install Python GPIO library for Tinker Board 2 series for python and python3
+
+```
+
+sudo python setup.py install
+
+sudo python3 setup.py install
+```
+
+4. Reference codes
+
+There’re few sample codes under this folder
+
+`cd /usr/local/share/gpio_lib_python_rk3399/test`
+
+To check the sample code by ‘`nano forloop.py`’ and you can see the following codes.
+
+Sample forloop functions: set the all gpio value to high and then set all gpio value to low
+
+```
+import ASUS.GPIO as GPIO
+import unittest
+import time
+# to use ASUS tinker board pin numbers
+GPIO.setmode(GPIO.BOARD)
+
+# set up GPIO output channel, we set GPIO4 (Pin 7) to OUTPUT
+
+n = 40
+
+for counter in range (1, n+1):
+        if counter == 1 or \
+           counter == 2 or \
+           counter == 4 or \
+           counter == 6 or \
+           counter == 9 or \
+           counter == 14 or \
+           counter == 17 or \
+           counter == 20 or \
+           counter == 25 or \
+           counter == 30 or \
+           counter == 34 or \
+           counter == 39 :
+                continue
+
+        GPIO.setup(counter, GPIO.OUT)
+        GPIO.output(counter,GPIO.HIGH)
+        time.sleep(1)
+
+for counter in range (1, n+1):
+        if counter == 1 or \
+           counter == 2 or \
+           counter == 4 or \
+           counter == 6 or \
+           counter == 9 or \
+           counter == 14 or \
+           counter == 17 or \
+           counter == 20 or \
+           counter == 25 or \
+           counter == 30 or \
+           counter == 34 or \
+           counter == 39 :
+                continue
+
+        GPIO.output(counter,GPIO.LOW)
+        time.sleep(1)
+```
+
+To run the python sample code by the following commands:
+
+`sudo python forloop.py`
+
+Ps: Please reference the pin value by ‘gpio readall’.
+
+&nbsp;
+
+### 3.3.3 Application note
+
+Due to hardware design limitations of certain pins, some designs incorporate level shifters, so there are a few things to keep in mind when using them.
+
+- The location of pins with level shifter:
+- Pins number: 7, 13, 15, 16, 18, 26
+![image](https://user-images.githubusercontent.com/97945168/192920845-185e949e-ca3d-4d22-ab8c-8c41af04dea7.png)
+
+**Precautions for use:**
+
+If used as a GPI
+
+- A pull-up/ pull-down resistor is needed to automatically restore the default state.
+- If default status=1, need to add an external pull-up resistor and must be less than 1.65KΩ.
+- If default status=0, it is recommended to use 100KΩ resistor to pull-down.
+- This pin can no longer be set to GPO by the software (unless the external resistor design is modified!).
+
+Requirements in the datasheet for input:
+
+![1](https://user-images.githubusercontent.com/97945168/192922029-1f36e537-d083-43f2-a102-5ac168efdad1.png)
+
+Recommended circuits:
+
+![2](https://user-images.githubusercontent.com/97945168/192922637-8e17a1a8-ebfb-49c1-acc8-1bc7e333636c.png)
+&nbsp;
+
+### 3.3.4 How to configure GPIO as an individual function and the function work
+
 &nbsp;
 
 ## 3.4 Fan control
