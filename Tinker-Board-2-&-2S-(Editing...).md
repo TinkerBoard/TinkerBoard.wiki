@@ -280,7 +280,7 @@ repo init -u https://github.com/TinkerBoard-Android/manifest.git -b REVISION -m 
     ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android10-rk3399 -m tinker_board_2-android10-1.0.0.xml
     ````
-  * **Android 11:**    
+ * **Android 11:**    
     ````
     repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android11-rockchip
     ````
