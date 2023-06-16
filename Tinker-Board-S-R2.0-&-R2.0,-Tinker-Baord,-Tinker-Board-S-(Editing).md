@@ -1097,9 +1097,9 @@ Support matrix:
 
 # 3. Hardware Guide
 
-## 3.1 GPIO
+## 3.2 GPIO
 
-### 3.1.1 GPIO Config table
+### 3.2.1 GPIO Config table
 
 | Chip,line | Device Path | GPIO number | Function2 | Function1 | GPIO | Pin# | Pin# | GPIO | Function1 | Function2 | GPIO number | Device Path | Chip,line | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1126,7 +1126,7 @@ Support matrix:
 
 &nbsp;
 
-### 3.1.2 GPIO Sample Code
+### 3.2.2 GPIO Sample Code
 
 - For GPIO API, please refer to the documentation on the Tinker Board website:  
     https://tinker-board.asus.com/doc_tbs.html#gpio
