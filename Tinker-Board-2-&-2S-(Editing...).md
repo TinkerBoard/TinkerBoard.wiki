@@ -527,7 +527,7 @@ Reference: https://wiki.archlinux.org/title/LXDE#Autostart
 
 ## 1.14 How to set a script from startup
 
-**For Tinker Board 2 and Tinker Board 2S - Debian**
+* **For Debian OS**
 
 **Sample setting for starting up the applications when into Debian**  
 This is a sample for the RTC clock, to set the applications will automatically run when into the Debian system.  
@@ -2353,4 +2353,11 @@ Log.d(TAG, "uart4 read: " + read);
 &nbsp;
 
 # 5. Others
+
+## 5.1 ASUS IoT API
+
+* [ASUS API Programming Guide](https://tinker-board.asus.com/images/doc/download/Asus_API_Programming_Guide_v1.00_20211008.pdf)
+
+* [ASUS API (Library, Header files, Sample code)](https://tinker-board.asus.com/images/doc/download/asusapi_1.0.0-1_aarch64-linux-gnu.tgz.zip)
+
 &nbsp;
