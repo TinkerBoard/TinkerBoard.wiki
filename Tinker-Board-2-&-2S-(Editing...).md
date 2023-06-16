@@ -4,7 +4,7 @@
 
 ### 1.1.1 Boot mode
 
-   **UMS mode**
+**UMS mode**
 
 The USB mass storage class is a USB function which can be used to export and share the storage. When the board is booted into the UMS mode, it shares the internal storage (eMMC) to the connected PC just like a hard drive connected to the PC. Then, the users can use the software such as [balenaEtcher](https://www.balena.io/etcher/) to flash the image into the internal storage (eMMC).
 
@@ -145,7 +145,7 @@ Setting Up:
 
 ### 2.2.1 Boot mode
 
-### UMS mode
+**UMS mode**
 
 The USB mass storage class is a USB function which can be used to export and share the storage. When the board is booted into the UMS mode, it shares the internal storage (eMMC) to the connected PC just like a hard drive connected to the PC. Then, the users can use the software such as [balenaEtcher](https://www.balena.io/etcher/) to flash the image into the internal storage (eMMC).
 
