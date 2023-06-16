@@ -1657,5 +1657,102 @@ int main ()
 
 Reference for the wiringPi API: http://wiringpi.com/reference/serial-library/
 
+&nbsp;
 
-***
+# 4. Peripherals Guide
+
+## 4.1 Pi Supply
+### 4.1.1 Pi PoE Switch HAT - Power over Ethernet for Raspberry Pi
+  1. **Open the terminal and run the following command**　
+      ````
+      git clone --recursive https://github.com/PiSupply/PiPoE.git
+      ````
+  2. **Move install_tinkerboard.sh, removepower_tinkerboard.py, pipoe_tinkerboard.service and uninstall_tinkerboard.sh to the folder PiPoE**
+  3. **Execute install_tinker.sh for installation**
+  4. **For uninstallation, please execute uninstall_tinkerboard.sh**
+  5. **Commands for LED controlling**
+      ````
+      gpio -g mode 23 out
+      gpio -g write 23 1
+      ````
+  6. **This will turn on the green of the dual LED**   
+      ````
+      gpio -g mode 22 out
+      gpio -g mode 24 out
+      gpio -g write 22 1
+      gpio -g write 24 0
+      ````
+  7. **This will turn on the amber of the dual LED**   
+      ````
+      gpio -g mode 22 out
+      gpio -g mode 24 out
+      gpio -g write 22 0
+      gpio -g write 24 1
+      ````
+[PiPoE.zip](https://github.com/TinkerBoard/TinkerBoard/files/9856880/PiPoE.zip)
+
+### 4.1.2 IoT Gateway HAT for Raspberry Pi (868MHz/915MHz) with LoRa®
+   IOT LoRa Gateway HAT at Raspberry Pi GPIO Pinout
+   |Product | SPI interface ID | Reset GPIO ID|
+   |-- | -- | --|
+   |Tinker/Tinker S | 2.0 | 167|
+   |Tinker 2 | 1.0 | 84|
+   |Raspberry Pi 3 | 0.0 | 22|
+
+  1. **Enable spi in tinker-config then reboot**
+      ````
+      sudo tinker-config
+      # Enable spi2 when using Tinker/Tinker S
+      sudo reboot
+      ````
+  2. **Copy lorthon_libloragw_modified into device**
+  3. **Connect to network**
+  4. **Install dependencies as following steps**
+      ````
+      cd lorthon_libloragw_modified
+      # Install pip on python2.7
+      sudo python get-pip.py
+      # Install cython
+      sudo pip install cython
+      ````
+  5. **Modify library.cfg in lorthon_libloragw_modified/libloragw**
+      ````
+      nano libloragw/library.cfg
+      # The value of PLATFORM represents the config file at libloragw/inc folder, eg iotloragw_tnk2 = inc/iotloragw_tnk2.h
+      # For Tinker/Tinker S, set PLATFORM value to iotloragw_tnk
+      ````
+  6. **Build python library**
+      ````
+      cd lorthon_libloragw_modified
+      make
+      sudo cp output/lorthon.so /usr/lib/python2.7/lorthon.so
+      ````
+  7. **Use python with lorthon library**
+      ````
+      sudo python
+      =========== in python ============
+      import lorthon
+      import time
+      lorthon.py_LoRaInit("global_conf.json")
+      while True:
+          time.sleep(1)
+          lorthon.py_LoRaRx()
+      ````
+
+  **Note**
+   1. Use lora-gateway-reset.sh to trigger gateway reset via gpio
+      ````
+      # For Tinker/Tinker S
+      sudo ./tinker-lora-gateway-reset.sh
+      # For Tinker2
+      sudo ./tinker2-lora-gateway-reset.sh
+      ````
+  2. To setup gateway, please follow guide at https://www.mobilefish.com/download/lora/lora_part30.pdf to change global_conf.json
+  3. For LoRa raw TX test, please use util_tx_test instead of lorthon
+      ````
+      cd util_tx_test
+      ./util_tx_test -r 1257 -f 915 -k 1 -m LORA -b 125 -s 9 -c 2 -l 9
+      ````
+  4. All modification based on following links, and just for research https://github.com/galalmounir/lorthon https://github.com/PiSupply/lora_gateway
+
+&nbsp;
