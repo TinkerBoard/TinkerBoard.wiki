@@ -318,7 +318,7 @@ Alternatively, you can also use the command dd. Run the following command, repla
 
 &nbsp;
 
-## 2.3 How to use adb (Android Debug Bridge)
+## 2.3 How to use adb 
 
 1. Prepare an USB Type-C to Type-A cable
 
