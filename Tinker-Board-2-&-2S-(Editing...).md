@@ -363,14 +363,82 @@ as shown below:
 
     `fastboot flash splash logo.bmp`
 
-
-
 &nbsp;
 
 ## 1.7 Swapfile
+
+Follow along the steps to use eMMC as swap: 
+1. ```sudo mkdir /media/linaro/emmc ```
+2. add command line below in  ```sudo vi /etc/fstab```
+   ```
+   /dev/mmcblk1p1  /media/linaro/emmc           ext4        defaults      1      1 
+   ```
+3. `sudo mount -a`
+4. `df`
+
+5. `sudo vi /etc/dphys-swapfile` to adjust the size and location of the swap
+    ```
+    CONF_SWAPFILE=/media/linaro/emmc/swap
+    CONF_SWAPSIZE=1000 #(Unit = MB, so it'd be 1G)
+    ```
+6. `sudo service dphys-swapfile restart`
+7. `sudo swapon` and the result prints
+    ```
+    linaro@tinkerboard:/media/linaro/emmc$ sudo swapon
+    NAME                    TYPE  SIZE USED PRIO
+    /var/swap               file  100M   0B   -1
+    /media/linaro/emmc/swap file 1000M   0B   -2
+    ```
+
+Reference:
+https://manpages.debian.org/buster/dphys-swapfile/dphys-swapfile.8.en.html
+
 &nbsp;
 
 ## 1.8 Power management tool
+
+* ** For Debian OS**
+
+1. Open a terminal in full screen mode and run the following command:
+
+    `$ tinker-power-management`
+
+2. Adjust CPU or GPU Governor:
+
+    a. Press 'C' or 'G' to open the menu. 'C' is for CPU Governor and 'G' is for GPU Governor. 
+
+    There are 4 options to select: "auto", "manual", "powersave", and "performance".
+
+    b. Use the left or right arrow key to select. Option selected is shown in bold.
+
+    Press the space bar to confirm, or press 'q' to cancel. 
+
+3. Adjust CPU frequency:
+
+    a. Follow Step 2 above to adjust CPU or GPU Governor to "manual"
+
+    b. Take CPU as example:
+
+        When CPU Governor = manual, options for CPU frequency adjustment will be highlighted.
+        
+        There are 4 options: "min.freq for A53", "max.freq for A53", "min.freq for A72", and "max.freq for A72".
+        
+        Use the arrow keys to select. Option selected is shown in bold.
+        
+        Press the space bar to confirm and open the selected CPU frequency menu.
+        
+        Follow step 2. to adjust CPU or GPU Governor.
+
+    c. Once the frequency menu is shown
+
+        Use the left or right arrow key to select. Option selected is shown in bold.
+        
+        Press the space bar to confirm, or press 'Q' to cancel. 
+        
+    Frequency menu needs to be confirmed or closed before adjusting CPU or GPU Governor again.
+
+4. Press "Ctrl" + "C" to exit Tinker Power Management anytime. 
+
 &nbsp;
 
 ## 1.9 How to use power manager APP
@@ -415,6 +483,79 @@ as shown below:
 &nbsp;
 
 ## 1.10 How to install OpenCV
+
+### 1.10.1 Install library from Debian repo
+
+OpenCV for Python:
+ ```sh
+$ sudo apt-get update 
+$ sudo apt-get install python-dev python-opencv
+ ```
+
+OpenCV for Python3:
+ ```sh
+$ sudo apt-get update
+$ sudo apt-get install python3-dev python3-opencv
+ ```
+
+Confirm the Opencv library
+
+OpenCV for Python:
+```shell
+$ python -c "import cv2; print(cv2.__version__)"
+```
+OpenCV for Python3:
+```
+$ python3 -c "import cv2; print(cv2.__version__)"
+```
+
+###1.10.2 Install OpenCV manually
+
+1. Install the required packages
+
+    ```
+    $ sudo apt-get update
+    $ sudo apt-get -y upgrade
+    $ sudo apt-get -y install aptitude
+    $ sudo apt-get aptitude libavcodec-dev
+    $ sudo apt-get -y install build-essential cmake git pkg-config libgtk-3-dev \
+        libavcodec-dev libavformat-dev libswscale-dev libv4l-dev \
+        libxvidcore-dev libx264-dev libjpeg-dev libpng-dev libtiff-dev \
+        gfortran openexr libatlas-base-dev python3-dev python3-numpy \
+        libtbb2 libtbb-dev libdc1394-22-dev`
+    ```
+
+2. Clone the OpenCV’s and OpenCV contrib repositories with the following commands:
+
+    ```
+    $ mkdir ~/opencv_build && cd ~/opencv_build
+    $ git clone https://github.com/opencv/opencv.git
+    $ git clone https://github.com/opencv/opencv_contrib.git
+    ```
+
+3. Set up the build
+    ```
+    $ cd ~/opencv_build/opencv
+    $ mkdir build && cd build
+    $ cmake -D CMAKE_BUILD_TYPE=RELEASE \
+        -D CMAKE_INSTALL_PREFIX=/usr/local \
+        -D INSTALL_C_EXAMPLES=ON \
+        -D INSTALL_PYTHON_EXAMPLES=ON \
+        -D OPENCV_GENERATE_PKGCONFIG=ON \
+        -D OPENCV_EXTRA_MODULES_PATH=~/opencv_build/opencv_contrib/modules \
+        -D BUILD_EXAMPLES=ON ..
+    ```
+
+4. Build & install OpenCV
+
+    ```
+    $ make -j4
+    $ sudo make install
+    ```
+
+Reference:
+https://linuxize.com/post/how-to-install-opencv-on-debian-10/
+
 &nbsp;
 
 ## 1.11 How to control the reserved LED
@@ -1067,6 +1208,134 @@ This instruction is applicable for Tinker Board and Tinker Board 2 with Android 
 &nbsp;
 
 ## 2.8 Tinker Config Application
+
+**Introduction**
+
+Tinker Config is an Android-based application that offers flexibility
+and an easy way to configure I/O interfaces on 40pin header, DSI/CSI
+connectors as well as Linux kernel Devicetree overlays while using
+Tinker Board 2S.
+
+![1](https://user-images.githubusercontent.com/51226852/159633579-886fcfa4-9a02-47a4-bbcb-6f727fcd23fa.png)
+
+**Prerequisites**
+
+Tinker Board 2S with Android OS v.2.0.6 (or later) installed. For image
+installation, please visit Tinker Board's [wiki
+page](https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#flash-image)
+on Github.
+
+Optional: hardware accessories such as LED modules, monitors ... etc.
+
+Tinker Config is built-in and can be found in the app list.
+
+![2](https://user-images.githubusercontent.com/51226852/159661220-dda03c39-22ac-48f6-9547-56386e2c91a6.png)
+
+**Features**
+
+-   ***Interfaces:** allows users to configure functions for 40 pin GPIO
+    header. The complete GPIO config table can be found on [Github
+    wiki](https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2-series).
+    Below are the supported functions:*
+
+> UART Settings: UART0, UART4
+>
+> I2C Settings: I2C6, I2C7
+>
+> I2S Settings: I2S0
+>
+> SPI Settings: SPI1, SPI5
+>
+> PWM Settings: PWM0, PWM1, PWM3A
+
+![3](https://user-images.githubusercontent.com/51226852/159636738-1c8c4ca7-14a3-4e0f-b6f6-e9e16b40fdb5.png)
+
+> *Note: Changes will not take effect immediately, please reboot the
+> board each time after changes are made.*
+
+-   ***Linux Kernel Devicetree Overlays:** The display controller of
+    Tinker Board 2S is called VOP (Visual Output Processor) and it's
+    used to transfer image data from video memory to different types of
+    interface.*
+
+*There are two VOPs in Tinker Board 2S:* VOPB supports up to 4K
+resolution, and VOPL supports up to 2560x1440 resolution.
+
+*The default setting for HDMI is VOPB, and it can be configured to VOPL
+by checking "HDMI_VOPL" in Tinker Config; the default setting for DP is
+VOPL, and it can be configured to VOPB by checking "DP_VOPB" in Tinker
+Config. For other DSI such as MIPI or DAC, simply tick the box (one at a
+time) to change configuration.*
+
+> Device tree blob (DTB) supported include: DP_VOPB, HDMI_VOPL,
+> console-uart-overlay, hifiberry-dacplus-overlay, mipi2edp_G156HAB02,
+> mipi2lvds_G133HAN01, mipi2lvds_G156BGE-L01, mipi2lvds_G185XW01,
+> mipi2lvds_G240HVT01, mipi2lvds_LM215WFF3-SLN1
+>
+
+![4](https://user-images.githubusercontent.com/51226852/159636899-fae02698-bf77-4c91-87cb-1e3ec644683c.png)
+
+>
+> *Note: Changes will not take effect immediately, please reboot the
+> board each time after changes are made.*
+
+-   ***Application Whitelisting:** allows users to prevent running
+    applications being terminated when out of memory (OOM) occurred.
+    Applications ticked in the Whitelist will be allowed running when
+    OOM.*
+
+![5](https://user-images.githubusercontent.com/51226852/159637299-87234860-9442-4963-aa5b-abedfe3edda3.png)
+
+> *Note: Changes will not take effect immediately, please reboot the
+> board each time after changes are made.*
+
+-   ***Power Management:** users can scale the CPU and GPU frequency in
+    order to either save power or enhance improvement. Below are the
+    supported options of power policies:*
+
+CPU:
+
+Governor: interactive, performance, powersave
+
+Little Core Min Frequency: 408000, 600000, 816000, 1008000, 1200000,
+1416000, 1512000
+
+Little Core Max Frequency: 408000, 600000, 816000, 1008000, 1200000,
+1416000, 1512000
+
+Big Core Min Frequency: 408000, 600000, 816000, 1008000, 1200000,
+1416000, 1512000
+
+Big Core Max Frequency: 408000, 600000, 816000, 1008000, 1200000,
+1416000, 1512000
+
+GPU:
+
+Governor: simple_ondemand, performance, powersave
+
+![6](https://user-images.githubusercontent.com/51226852/159637718-b2077846-f61f-4d1e-9547-5494476fddb2.png)
+![7](https://user-images.githubusercontent.com/51226852/159637728-4b89c071-fa88-48f7-bf1f-c80ba6f91498.png)
+
+> *Note: Changes will not take effect immediately, please reboot the
+> board each time after changes are made.*
+
+-   ***Boot Logo: This feature allows user to change the image shown
+    when the board is booting.***
+
+*Select an image (size limit: 233k pixels / 700KB), click "Change
+image", and click "Apply".*
+
+![8](https://user-images.githubusercontent.com/51226852/159638114-2e8d8b1a-80f6-438b-8d67-54ec7344987c.png)
+![9](https://user-images.githubusercontent.com/51226852/159638133-8069fc58-e80b-495c-924c-a3b6671df4e9.png)
+
+*Reboot to make the change take effect.*
+
+![10](https://user-images.githubusercontent.com/51226852/159637967-6b4ec2d6-db7e-404a-8ffe-9e6dc4a39fd3.png)
+
+*The boot image change stays even when the board is reset to factory
+settings. Please wipe and re-flash the OS image to change boot logo back
+to default settings.*
+
 &nbsp;
 
 
