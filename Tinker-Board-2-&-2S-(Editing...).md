@@ -6,8 +6,8 @@
 
 * **Debian build instruction**
 
-Source code: 
-https://github.com/TinkerBoard2/kernel (Debian) https://github.com/TinkerBoard2-Android/kernel (Android)
+*Source code: 
+https://github.com/TinkerBoard2/kernel (Debian)
 
 ### 1.1.1 Kernel 4.4  
   1. **Installing the build tools**  
@@ -248,6 +248,9 @@ Setting Up:
 # 2. Android development
 
 ## 2.1 Build image
+
+*Source code: 
+https://github.com/TinkerBoard2-Android/kernel (Android)
 
 **1. Establish a build environment**   
    Please refer to [Install Docker Engine](https://docs.docker.com/engine/install/) to install Docker engine.
