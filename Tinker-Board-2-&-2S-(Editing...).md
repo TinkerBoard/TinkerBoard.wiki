@@ -418,9 +418,69 @@ as shown below:
 &nbsp;
 
 ## 1.11 How to control the reserved LED
+
+**Use the terminal to enter commands**
+* Bright on the reserved led
+
+    echo 1 > /sys/devices/platform/gpio-leds/leds/led1-led/brightness
+* Bright off the reserved led
+
+    echo 0 > /sys/devices/platform/gpio-leds/leds/led1-led/brightness
+
 &nbsp;
 
 ## 1.12 How to set WIFI as a Hotspot
+
+1. Update packages and then install dnsmasq & hostapd package: 
+ 
+     sudo apt-get update
+     sudo apt install dnsmasq hostapd 
+
+   2. Unzip SoftAP.zip:
+
+      For Tinker Board 2/S
+
+      [SoftAP_tinker2_debian10_20220223.zip](https://github.com/TinkerBoard/TinkerBoard/files/8121127/SoftAP_tinker2_debian10_20220223.zip)
+
+
+   3. Open terminal and go to SoftAP folder, then execute the command line: 
+    ` chmod 755 Enable_SoftAP.sh Disable_SoftAP.sh `
+
+   4. Enable SoftAP mode：
+ 
+     ./Enable_SoftAP.sh 
+
+      default SSID = TinkerSoftAP 
+
+      default Password = 87654321 
+
+      Disable SoftAP mode：
+
+     ./Disable_SoftAP.sh 
+
+   5. You can modify /etc/hostapd/hostapd.conf for your own softap settings. 
+
+     For example: 
+
+     ssid=TinkerSoftAP 
+
+     wpa_passphrase=87654321 
+
+     channel=6 
+
+        For MAC address access-list 
+        0 = accept unless in deny list, deny_mac_file is used to specify deny list. 
+        1 = deny unless in accept list, accept_mac_file is used to specify accept list. 
+        macaddr_acl=1 
+ 
+       Accept/deny lists are read from separate files (containing list of # MAC addresses, one per line). 
+       `accept_mac_file=/etc/hostapd/hostapd.accept` 
+       `deny_mac_file=/etc/hostapd/hostapd.deny` 
+
+       After modify hostapd.conf, you need to disable / re-enable softap again.
+
+
+
 &nbsp;
 
 ## 1.13 How to run the application at startup
