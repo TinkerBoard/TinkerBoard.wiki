@@ -509,7 +509,7 @@ OpenCV for Python3:
 $ python3 -c "import cv2; print(cv2.__version__)"
 ```
 
-###1.10.2 Install OpenCV manually
+### 1.10.2 Install OpenCV manually
 
 1. Install the required packages
 
