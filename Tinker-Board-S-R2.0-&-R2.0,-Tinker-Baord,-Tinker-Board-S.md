@@ -578,7 +578,7 @@ This is a sample for the RTC clock, to set the applications will automatically r
 
 ## 2.1 Build image
 
-Build OS, Kernel & Uboot instruction
+**Build OS, Kernel & Uboot instruction**
 
    **1. Establish a build environment**
    
