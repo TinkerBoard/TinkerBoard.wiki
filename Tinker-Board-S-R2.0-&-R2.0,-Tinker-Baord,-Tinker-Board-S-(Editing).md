@@ -1,6 +1,8 @@
 # 1. Linux Development
 
-## 1.1 Boot mode
+## 1.1 Flash image
+
+### 1.1.1 Boot mode
 
  **UMS mode**
    
@@ -37,7 +39,7 @@
 
 &nbsp;
 
-## 1.2 Flash image
+### 1.1.2 Flash image
 
 You can use the software such as balenaEthcher to flash the images into the SD cards or the internal storage (eMMC) on the board when the board is booted into the UMS mode.
 
