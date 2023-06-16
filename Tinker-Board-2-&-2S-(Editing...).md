@@ -1083,9 +1083,6 @@ To run the newly compiled led run the command ‘`sudo ./blink`’
 
 .sh file for Tinker_2S_Test_input_gpio: https://github.com/TinkerBoard/TinkerBoard/files/8109019/Tinker_2S_Test_input_gpio.zip
 
-
-
-
 **Python:**
 
 Python is a programming language that lets you work quickly and integrate systems more effectively.
@@ -1204,10 +1201,9 @@ Recommended circuits:
 ### 3.3.4 How to configure GPIO as an individual function and the function work
 
 * The IO mapping can be found at:  
-    https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2s
+    https://github.com/TinkerBoard/TinkerBoard/wiki/Tinker-Board-2-&-2S-(Editing...)#33-gpio
 
-### ****WiringPi C library for Debian (Tinker Board 2S)**** 
-
+#### 3.3.4.1 WiringPi C library for Debian 
 
 **I2C WiringPi for C library for Debian**
 
@@ -1758,7 +1754,7 @@ Reference for the wiringPi API: http://wiringpi.com/reference/serial-library/
 
 
 
- ### **Mraa library for android**
+#### 3.3.4.2 Mraa library for android
 
 The IO mapping can be found at: https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2s
 
