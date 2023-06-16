@@ -319,6 +319,9 @@ as shown below:
 &nbsp;
 
 ## 1.6 Changing the boot logo
+
+* **For Debian OS**
+
 &nbsp;
 
 ## 1.7 Swapfile
@@ -328,6 +331,44 @@ as shown below:
 &nbsp;
 
 ## 1.9 How to use power manager APP
+
+* **CPU (A53)** Governor setting is in
+
+        ```
+        /sys/devices/system/cpu/cpufreq/policy0/scaling_governor
+        ```
+        use '**echo**' to change.  
+        EX:  
+        ```
+        echo ondemand > /sys/devices/system/cpu/cpufreq/policy0/scaling_governor
+        ```
+        ```
+        CPU(A53) minimum frequency: /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq
+        CPU(A53) maximum frequency: /sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq
+        ```
+
+        **Note:** Check available parameter for **CPU (A53)** in `/sys/devices/system/cpu/cpufreq/policy0` before setting.
+
+        ```
+        CPU(A72) Governor setting: /sys/devices/system/cpu/cpufreq/policy4/scaling_governor
+        CPU(A72) minimum frequency: /sys/devices/system/cpu/cpufreq/policy4/scaling_min_freq
+        CPU(A72) maximum frequency: /sys/devices/system/cpu/cpufreq/policy4/scaling_max_freq
+        ```
+
+        **Note:** Check available parameter for **CPU (A72)** in `/sys/devices/system/cpu/cpufreq/policy4` before setting.
+
+
+    * **GPU (T86X)** Governor setting:
+        ```
+        /sys/class/devfreq/ff9a0000.gpu/governor
+        ```
+        ```
+        GPU minimum frequency: /sys/class/devfreq/ff9a0000.gpu/min_freq
+        GPU maximum frequency: /sys/class/devfreq/ff9a0000.gpu/max_freq
+        ```
+
+        **Note:** Note: Check available parameter for **GPU (T86X)** in `/sys/class/devfreq/ff9a0000.gpu` before setting.
+
 &nbsp;
 
 ## 1.10 How to install OpenCV
@@ -535,9 +576,51 @@ Setting Up:
 &nbsp;
 
 ## 2.3 How to use adb
+
+1. Prepare an USB Type-C to Type-A cable
+
+2. Enable USB debugging in the device system settings, under Developer options.
+
+3. The Developer options screen is hidden by default. To make it visible, go to Settings > About tablet and tap Build number seven times. Return to the previous screen to find Developer options at the System > Advanced.
+
+4. You can now connect your device with USB. Connect cable Type-C side to Tinker Board 2 and Type-A side to PC.
+
+5. You can verify that your device is connected by check Device Manager.
+
+![Tinker Board 2_UsingAdb_1](https://user-images.githubusercontent.com/89904531/154975660-5f5d3d0f-264e-4613-b2f9-8ef06c493146.png)
+
+6. If you have ever installed the ASUS_Android_USB_drivers_for_Windows, the device will appear as ASUS Android device.
+
+![Tinker Board 2_UsingAdb_2](https://user-images.githubusercontent.com/89904531/154975793-4028b9d7-286a-4bb0-bd4f-8df0c4872044.png)
+
+7. Executing adb devices from the android_sdk/platform-tools/ directory. If connected, you'll see the device name listed as a device. The platform-tools can download from android website.
+
+![Tinker Board 2_UsingAdb_3](https://user-images.githubusercontent.com/89904531/154975871-002fa24a-07e0-4be7-ba3b-d5fd7a6fa0bb.png)
+
+[Ref: Android Debug Bridge (adb)  |  Android Developers](https://developer.android.com/studio/command-line/adb)
+
+Please visit Android's official website for more information: https://developer.android.com/studio/command-line/adb
+
 &nbsp;
 
 ## 2.4 Get log file through adb
+
+For Logcat:
+
+`$ adb logcat > logcat.txt`
+
+Logcat will save as logcat.txt
+
+For Kernel:
+
+`$ adb shell dmesg > kernel.txt`
+
+Logcat will save as kernel.txt
+
+Reference:
+https://developer.android.com/studio/command-line/adb
+https://developer.android.com/studio/command-line/logcat
+
 &nbsp;
 
 ## 2.5 How to get the SN
@@ -559,6 +642,200 @@ Setting Up:
 &nbsp;
 
 ## 2.6 How to use ASUS debugger
+
+Support matrix: 
+
+| - | Android 7 | Android 10 | Android 11 |
+| --- | --- | --- | --- |
+| ASUS Debugger v.3.03 | ✓ | - | - |
+| ASUS Debugger v.3.10 | - | ✓ | - |
+| ASUS Debugger v.3.11 | - | - | ✓ |
+
+### 2.6.1 Android 10
+* **This instruction describes behaviors with the version AsusDebugger v3.10**
+
+1. **Start AsusDebugger:**
+
+    You **CAN’T** find AsusDebugger icon in Launcher. Please get into it from "**Settings**" Application
+    1. In Launcher, you can find the Settings icon. Click it to start Settings.
+    2. Click **"About tablet"** at the bottom of the preference list.
+
+        ![AsusDebugger_1_1](https://user-images.githubusercontent.com/51226852/167129333-43183416-d02d-4d1b-9627-69ebe6b3c1bf.png)
+
+    3. Click the **“Android Version”** preference.
+
+        ![AsusDebugger_1_2](https://user-images.githubusercontent.com/51226852/167129360-7f974e73-61fd-422f-8741-8dc08b70acb4.png)
+
+    4. Continuously click the preference of **“Build number”** 10 times and will start open the AsusDebugger.
+
+        <img width="574" alt="AsusDebugger_1_3" src="https://user-images.githubusercontent.com/51226852/167129504-b0bf6015-31df-40f5-a2e1-d5fe3cfd7146.png">
+     
+        **NOTE:** There is a quick way. Please see **Section 6**.
+
+2. **Set the configuration of logs:**
+    1. The path of capturing logs is shown at **"Log file location"**, it is default set to **"/sdcard/Logs"**.
+    2. **"Logcat/kernel/tcpdump rotate number"** is used to decide the number of log rotation. It affects logcat, kernel, and tcpdump.
+    3. **"Logcat/kernel file size"** is used to decide the size of log files. It affects logcat, and kernel.
+
+        ![AsusDebugger_2](https://user-images.githubusercontent.com/89904531/154931142-34829d9b-7131-4ce5-977d-52410978695d.png)
+
+3. **Start to catch logs:**
+    1. In Debugger, the logcat logs and kernel logs have been separated, if you need "**Enable capture logcat**" and "**Enable capture kernel**", make sure those toggles are checked. 
+    2. To enable tcpdump log for debugging internet related issue, make sure "**Enable tcpdump**" toggle is checked.
+
+        ![AsusDebugger_3](https://user-images.githubusercontent.com/89904531/154935572-dcd6e5b7-3929-488b-8596-057cef13313c.png)
+
+4. **Collecting Logs:**
+    1. When a bug is found, please press **"COLLECT LOGS"** button in AsusDebugger. You can describe your findings with short log or simply leave it blank.
+
+        ![AsusDebugger_4-1](https://user-images.githubusercontent.com/89904531/154931539-bfff8a3e-9698-43cd-a676-820bf2aab29f.png)
+
+    2. AsusDebugger runs dumpstate automatically when you request collecting logs and it will take some time (2~3 minutes) to generate current system state and information. 
+
+        ![AsusDebugger_4-2](https://user-images.githubusercontent.com/89904531/154931669-31d4ec9c-4872-46fc-8c96-9544aa7c21c6.png)
+
+        Moreover, AsusDebugger collect logs you captured. Once collecting procedure is done, a dialog will be prompted to inform you of the path of the collected logs as follow.
+
+        ![AsusDebugger_4-3](https://user-images.githubusercontent.com/89904531/154931755-0cb7b045-3fc0-46bc-bf60-6ed2d3cf97f8.png)
+
+5. **Output Debugger files:**
+    1. After connecting device to computer, drag the status bar and press **"USB connected"**. Then select **"File Transfer"**. 
+
+        ![AsusDebugger_5_1](https://user-images.githubusercontent.com/51226852/167595142-acef1d94-2b2c-4915-9b57-629acc95d6d7.png)
+        ![AsusDebugger_5_2](https://user-images.githubusercontent.com/51226852/167595190-393f7214-c28b-44db-95e7-238c61e5530c.png)
+
+    2. Log files in **/sdcard/logs** are logs for current capture session.
+    3. All collected logs go to **/sdcard/Logs_collected/** directory
+
+6. **Quickly enter AsusDebugger:**  
+    In **Section 3 - "Start to catch logs"**, if any log toggles are enabled, you can see a notification shown the Logging mode is Debugger. You can quickly get into AsusDebugger activity by clicking. 
+
+    ![AsusDebugger_6](https://user-images.githubusercontent.com/89904531/154932645-b0fe7346-64ac-4e04-ab48-4ba3a573343d.png)
+
+7. **Other function:**
+
+    1. **Detect reboot:**
+
+        If you want to detect whether the device is rebooted, make sure **"Detect reboot"** toggle is checked.
+
+        ![AsusDebugger_7-1](https://user-images.githubusercontent.com/89904531/154932845-c50bd246-e170-40e3-abfe-f564ad025e7a.png)
+
+        If detect the device is rebooted, there is a full-screen floating window shown and display timestamp. Remove window by clicking it.
+
+         ![AsusDebugger_7-2](https://user-images.githubusercontent.com/51226852/167600424-58c30578-25ce-4843-9e1d-2ef97bb224ba.png)
+
+    2. **Display usage:**
+
+        If you want to know the device’s usage, includes the information of CPU, GPU, Memory, and Battery, make sure **"Display CPU/GPU/MEM usage and battery level"** toggle is checked. A floating window displays information at right-bottom corner. 
+
+        ![AsusDebugger_7-3](https://user-images.githubusercontent.com/89904531/154933295-58300366-5de4-4a38-8cc6-f8a6b1a0d243.png)
+
+    3. **Ping test:**
+
+        If you want to test the network connection, can use **"Run PING test command"** to run ping test
+
+        ![AsusDebugger_7-4](https://user-images.githubusercontent.com/89904531/154933618-24980ffb-17f1-4b55-9c0f-12648e62b81d.png)
+        ![AsusDebugger_7-5](https://user-images.githubusercontent.com/89904531/154933632-2af4eedf-7fab-4b32-b73f-70aa8c8abbde.png)
+
+### 2.6.2 Android 11
+* **This instruction describes behaviors with the version AsusDebugger v3.11**
+
+1. **Start AsusDebugger:**  
+
+    You **CAN’T** find AsusDebugger icon in Launcher. Please get into it from **"Settings"** Application
+    1. In Launcher, you can find the Settings icon. Click it to start Settings.
+    2. Click **"About tablet"** at the bottom of the preference list.
+
+        <img width="539" alt="AsusDebugger_v3 11_1" src="https://user-images.githubusercontent.com/89904531/155090354-e3191c90-ac41-40b7-a4da-36bca63256fb.png">
+
+    3. Click **“Android Version”** preference.
+
+        <img width="556" alt="AsusDebugger_v3 11_2" src="https://user-images.githubusercontent.com/89904531/155090406-1281b48c-cfba-4715-a9ba-5a8fd7def640.png">
+
+    4. Continuously click **“Kernel version“** preference 10 times and the AsusDebugger will start.
+
+        <img width="494" alt="AsusDebugger_v3 11_3" src="https://user-images.githubusercontent.com/89904531/155090452-13188dd6-4769-4b32-bca4-46704932f809.png">
+
+        **NOTE:** There is a quick way. Please see **Section 6.**
+
+2. **Set the configuration of logs:**
+
+    1. The path of capturing logs is shown at **"Log file location"**, it is default set to **"/sdcard/Logs"**.
+    2. **"Logcat/kernel/tcpdump rotate number"** is used to decide the number of log rotation. It affects logcat, kernel, and tcpdump. 
+    3. **"Logcat/kernel file size"** is used to decide the size of log files. It affects logcat, and kernel. 
+
+        ![AsusDebugger_v3 11_4](https://user-images.githubusercontent.com/89904531/155090476-34a2db68-d77b-45a9-8a26-93cf437554bf.png)
+
+3. **Start to catch logs:**
+
+    1. In Debugger, the logcat logs and kernel logs have been separated, if you need **"Enable capture logcat"** and **"Enable capture kernel"**, make sure those toggles are checked.
+
+        ![AsusDebugger_v3 11_5](https://user-images.githubusercontent.com/89904531/155090500-30e254a5-94ec-40a1-80c3-970054fa79e6.png)
+
+    2. To enable tcpdump log for debugging internet related issue, make sure **"Enable tcpdump"** toggle is checked.
+
+        ![AsusDebugger_v3 11_6](https://user-images.githubusercontent.com/89904531/155090523-a69cd5bc-5993-423f-a651-a1bc2eeca504.png)
+
+
+4. **Collecting Logs:**
+
+    1. When a bug is found, please press **"COLLECT LOGS"** button in AsusDebugger. You can describe your findings with short log or simply leave it blank.
+
+        ![AsusDebugger_v3 11_7](https://user-images.githubusercontent.com/89904531/155090549-3c6d4f3e-9645-4a6f-8449-9b66bd984913.png)
+
+    2. AsusDebugger runs dumpstate automatically when you request collecting logs and it will take some time (1~2 minutes) to generate current system state and information.
+
+        ![AsusDebugger_v3 11_8](https://user-images.githubusercontent.com/89904531/155090582-682c4a27-fe8e-4b25-a292-2aeb08dd580f.png)
+
+        Moreover, AsusDebugger collect logs you captured. Once collecting procedure is done, a dialog will be prompted to inform you of the path of the collected logs as follows.
+
+        ![AsusDebugger_v3 11_9](https://user-images.githubusercontent.com/89904531/155090609-578afe18-7f9b-4b29-bb63-aab5e850e998.png)
+
+
+5. **Output Debugger files:**
+
+    1. After connecting device to computer, drag the status bar and press **"USB connected"**. Then select **"File transfers"**.
+
+        ![AsusDebugger_v3 11_10](https://user-images.githubusercontent.com/89904531/155090663-784bc1b8-7a9b-42ec-871c-b7d4cb896d70.png)
+
+        ![AsusDebugger_v3 11_11](https://user-images.githubusercontent.com/89904531/155090680-67738bf3-f82e-41f0-8329-23e886059ca5.png)
+
+
+    2. Log files in **/sdcard/logs** are logs for current capture session.
+    3. All collected logs go to **/sdcard/Logs_collected/** directory
+
+6. **Quickly enter AsusDebugger:**
+
+    In **Section 3 - "Start to catch logs"**, if any log toggles are enabled, you can see a notification shown the Logging mode is Debugger. You can quickly get into AsusDebugger activity by clicking.
+
+    ![AsusDebugger_v3 11_12](https://user-images.githubusercontent.com/89904531/155090716-71ce3672-22e7-4ba0-b269-599e7ad7ade7.png)
+
+7. **Other function:**
+
+    1. **Detect reboot:**
+
+        If you want to detect whether the device is rebooted, make sure **"Detect reboot"** toggle is checked.
+
+        ![AsusDebugger_v3 11_13](https://user-images.githubusercontent.com/89904531/155090747-a4acd157-f199-40e4-827c-18312f7889cb.png)
+
+        If detect the device is rebooted, there is a full-screen floating window shown and display timestamp. Remove window by clicking it.
+ 
+        ![AsusDebugger_v3 11_14](https://user-images.githubusercontent.com/89904531/155090786-acbee000-a337-4af0-a35c-67407ef67715.png)
+
+
+    2. **Display usage:**
+
+        If you want to know the device’s usage, includes the information of CPU, Memory, and Battery, make sure **"Display CPU/GPU/MEM usage and battery level"** toggle is checked. A floating window displays information at right-bottom corner. 
+
+        ![AsusDebugger_v3 11_15](https://user-images.githubusercontent.com/89904531/155090818-92699db3-d29a-4c6d-9caf-0060327ccf79.png)
+
+
+    3. **Ping test:**
+
+        If you want to test the network connection, can use **"Run PING test command"** to run ping test.
+
+        ![AsusDebugger_v3 11_16](https://user-images.githubusercontent.com/89904531/155090832-6810c9f9-2032-443f-9dc4-f8b1c3891efb.png)
+
 &nbsp;
 
 ## 2.7 Changing the boot logo
@@ -587,6 +864,22 @@ Setting Up:
 &nbsp;
 
 ## 3.2 Setting up a serial port console
+
+Hardware:
+
+![TinkerBoard2S_serialportconsole_1](https://user-images.githubusercontent.com/89904531/154971537-c9ae65e3-025e-47a2-8d4d-7b3cc9ab05c3.png)
+
+![Tinker Board 2S Block diagram](https://tinker-board.asus.com/images/doc/tb2_qsg_05.jpg)
+
+1.	Connect Tinker Board 2S to PC with a USB serial cable
+
+2.	On PC, open Putty and select Serial. 
+
+3.	The Serial line can be checked from Windows >Device Manager >Ports (COM & LPT). The speed is 115200 baud.
+
+![TinkerBoard2S_serialportconsole_2](https://user-images.githubusercontent.com/89904531/154972496-06c7b06d-6c68-4793-9126-cfc155e5fdf8.png)
+
+4.	Click the Open button on Putty and power the board, and some boot logs will be printed on Putty from PC
 
 &nbsp;
 
