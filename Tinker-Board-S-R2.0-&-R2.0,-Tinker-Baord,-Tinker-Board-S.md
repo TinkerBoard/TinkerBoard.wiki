@@ -463,12 +463,7 @@ https://linuxize.com/post/how-to-install-opencv-on-debian-10/
       For Tinker Board (S)
 
       [SoftAP_debian10_20220127.zip](https://github.com/TinkerBoard/TinkerBoard/files/8107749/SoftAP_debian10_20220127.zip)
-
-      For Tinker Board 2/S
-
-      [SoftAP_tinker2_debian10_20220223.zip](https://github.com/TinkerBoard/TinkerBoard/files/8121127/SoftAP_tinker2_debian10_20220223.zip)
-
-
+   
    3. Open terminal and go to SoftAP folder, then execute the command line: 
     ` chmod 755 Enable_SoftAP.sh Disable_SoftAP.sh `
 
