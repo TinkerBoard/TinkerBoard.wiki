@@ -213,7 +213,7 @@ Setting Up:
 
 1. Prepare a T-Flash (microSD) card with any Tinker Board 2S image ([Tinker Board (asus.com)](https://tinker-board.asus.com/download-list.html?product=tinker-board-2s)) using Balena Etcher ([balenaEtcher - Flash OS images to SD cards & USB drives](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.balena.io%2Fetcher%23download-etcher&data=05%7C01%7CSumantR%40datacom.co.nz%7C060b4b437a4b4d4c641708db301d3d90%7C866c7a4c8a594bd3ad9f8512a581efc0%7C0%7C0%7C638156674395057128%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=Jj7pL5RV0G1xzEU8Oz9f2ZrhnTSMIQ7AqXsXoinK8gc%3D&reserved=0))
 
-**T-Flash spec: SDHC/SDXC**
+   **• T-Flash spec: SDHC/SDXC**
 
 2. Ensure the DC power is disconnected from the Tinker System 2.
 
@@ -229,7 +229,7 @@ Setting Up:
 6. Plug in the DC adaptor and wait a few seconds for Tinkerboard 2S or Tinker System 2 to boot. Your system will detect an USB mass storage on your computer.
 7. Then you can flash the eMMC with Balena Etcher ([balenaEtcher - Flash OS images to SD cards & USB drives](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.balena.io%2Fetcher%23download-etcher&data=05%7C01%7CSumantR%40datacom.co.nz%7C060b4b437a4b4d4c641708db301d3d90%7C866c7a4c8a594bd3ad9f8512a581efc0%7C0%7C0%7C638156674395057128%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=Jj7pL5RV0G1xzEU8Oz9f2ZrhnTSMIQ7AqXsXoinK8gc%3D&reserved=0)) using the desirable build downloaded earlier.
 
-**Note: Win32DiskImager is not recommended.**
+   **Note: Win32DiskImager is not recommended.**
 
 8. After finishing the image flash, unplug the USB Type-C from PC, then unplug the DC power
 
