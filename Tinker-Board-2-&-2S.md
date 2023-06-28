@@ -209,7 +209,7 @@ Setting Up:
 
 &nbsp;
 
-### 1.2.1 How to recover a failed flash
+### 1.2.3 How to recover a failed flash
 
 1. Prepare a T-Flash (microSD) card with any Tinker Board 2S image ([Tinker Board (asus.com)](https://tinker-board.asus.com/download-list.html?product=tinker-board-2s)) using Balena Etcher ([balenaEtcher - Flash OS images to SD cards & USB drives](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.balena.io%2Fetcher%23download-etcher&data=05%7C01%7CSumantR%40datacom.co.nz%7C060b4b437a4b4d4c641708db301d3d90%7C866c7a4c8a594bd3ad9f8512a581efc0%7C0%7C0%7C638156674395057128%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=Jj7pL5RV0G1xzEU8Oz9f2ZrhnTSMIQ7AqXsXoinK8gc%3D&reserved=0))
 
@@ -911,6 +911,40 @@ Setting Up:
 4. After the TinkerOS image is successfully burned, disconnect all cables from the Tinker Board.
 
 5. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board to boot up.
+
+&nbsp;
+
+### 2.2.3 How to recover a failed flash
+
+1. Prepare a T-Flash (microSD) card with any Tinker Board 2S image ([Tinker Board (asus.com)](https://tinker-board.asus.com/download-list.html?product=tinker-board-2s)) using Balena Etcher ([balenaEtcher - Flash OS images to SD cards & USB drives](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.balena.io%2Fetcher%23download-etcher&data=05%7C01%7CSumantR%40datacom.co.nz%7C060b4b437a4b4d4c641708db301d3d90%7C866c7a4c8a594bd3ad9f8512a581efc0%7C0%7C0%7C638156674395057128%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=Jj7pL5RV0G1xzEU8Oz9f2ZrhnTSMIQ7AqXsXoinK8gc%3D&reserved=0))
+
+   **• T-Flash spec: SDHC/SDXC**
+
+2. Ensure the DC power is disconnected from the Tinker System 2.
+
+3. Open up the Tinker System 2, and insert this T-Flash into the SD card port on your Tinker System 2
+
+![圖片3](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/8d8a5bc5-ae19-430e-b548-6b529d01c6e7)
+
+4. Move the J3 Jumper from the default Disabled state to **MASKROM (Recovery) state**.
+
+![圖片4](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/00888340-5c29-4440-bf77-6b9d88c43532)
+
+5. Connect the Tinker System 2 to PC via USB Type-c
+6. Plug in the DC adaptor and wait a few seconds for Tinkerboard 2S or Tinker System 2 to boot. Your system will detect an USB mass storage on your computer.
+7. Then you can flash the eMMC with Balena Etcher ([balenaEtcher - Flash OS images to SD cards & USB drives](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.balena.io%2Fetcher%23download-etcher&data=05%7C01%7CSumantR%40datacom.co.nz%7C060b4b437a4b4d4c641708db301d3d90%7C866c7a4c8a594bd3ad9f8512a581efc0%7C0%7C0%7C638156674395057128%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=Jj7pL5RV0G1xzEU8Oz9f2ZrhnTSMIQ7AqXsXoinK8gc%3D&reserved=0)) using the desirable build downloaded earlier.
+
+   **Note: Win32DiskImager is not recommended.**
+
+8. After finishing the image flash, unplug the USB Type-C from PC, then unplug the DC power
+
+9. Switch the J3 jumper back to Disabled state.
+
+![圖片5](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/cfc859c1-ee55-450e-ac14-4131b1e91597)
+
+10. Remove the T-Flash from the Tinker System 2 and reassemble the system.
+
+11. Plug in the DC adaptor to boot the device.
 
 &nbsp;
 
