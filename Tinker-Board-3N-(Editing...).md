@@ -66,7 +66,7 @@
       ````
       $ ./build.sh uboot
       ````
-      It will generate a file which named uboot.img and located at [source tree]/u-boot/uboot.img
+         It will generate a file which named uboot.img and located at [source tree]/u-boot/uboot.img
 
       * Kernel
       ````
