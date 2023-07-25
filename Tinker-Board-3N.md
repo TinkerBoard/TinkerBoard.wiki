@@ -111,6 +111,14 @@
 
 ### 1.2.2 Booting from onboard eMMC
 
+* **Requirement:**   
+• 1 x USB Type-C® cable with data transfer function   
+• 1 x 12~19V, DC 5.5/2.5 power supply   
+• 1 x Monitor with HDMI™ cable or USB Type-C® (DP) cable   
+• 1 x Keyboard and Mouse set   
+
+* **Setting Up:**  
+
 **1. Flash emmc by emmc UMS mode**
 
 &nbsp;
