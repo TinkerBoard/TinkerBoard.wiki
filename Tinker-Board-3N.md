@@ -193,7 +193,7 @@ $ cat /etc/version
 
 1. Copy the tinker_3N_read_sn.zip file to device.
 
-[tinker_3N_read_sn.zip](https://github.com/TinkerBoard/TinkerBoard/files/12159516/tinker_3N_read_sn.zip)
+   [tinker_3N_read_sn.zip](https://github.com/TinkerBoard/TinkerBoard/files/12159516/tinker_3N_read_sn.zip)
 
 2. Unzip tinker_3N_read_sn.zip.
 
