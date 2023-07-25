@@ -6,7 +6,7 @@
    https://github.com/TinkerBoard3N/kernel (Debian)
 
 ### 1.1.1 Kernel 5.10  
-  1. **Install Docker environment**  
+  **1. Install Docker environment**  
 
       * Uninstall old versions
       ````
@@ -36,7 +36,7 @@
        **Reference: https://docs.docker.com/engine/install/linux-postinstall/**
 &nbsp;
 
-   2. **Code compiling**  
+   **2. Code compiling**  
 
       * Go to the directory where you have downloaded the code base and execute the script. This will take a while to install the necessary packages on the host and build the Docker image.
       ````
@@ -60,7 +60,7 @@
 
 &nbsp;
    
-   3. **Compiling u-boot/Kernel/Debian separately**  
+   **3. Compiling u-boot/Kernel/Debian separately**  
 
       * u-boot
       ````
