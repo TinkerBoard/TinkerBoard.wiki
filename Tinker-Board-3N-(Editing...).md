@@ -43,7 +43,7 @@
       $ ./docker_builder/docker-builder-run.sh
       ````
 
-         Once the above is done, you are in the shell of the newly started Docker container as the following. You can start to issue commands as usual.
+      Once the above is done, you are in the shell of the newly started Docker container as the following. You can start to issue commands as usual.
      
       ````
       Options to run docker: --privileged --rm -it --volume /mnt/2T-disk/linux5.10-rk356x_0620:/source
@@ -58,7 +58,27 @@
       ````    
       It will generate a file which named sdcard_full.img and located at [source tree]/rockdev/sdcard_full.img
 
+&nbsp;
+   
+   3. **Compiling u-boot/Kernel/Debian separately**  
 
+      * u-boot
+      ````
+      $ ./build.sh uboot
+      ````
+      It will generate a file which named uboot.img and located at [source tree]/u-boot/uboot.img
+
+      * Kernel
+      ````
+      $ ./build.sh kernel
+      ````
+      It will generate a file which named boot.img and located at [source tree]/kernel/boot.img
+
+      * Debian
+      ````
+      $ ./build.sh debian
+      ````
+      It will generate a file which named linaro-rootfs.img and located at [source tree]/debian/linaro-rootfs.img
 
 &nbsp;
 
