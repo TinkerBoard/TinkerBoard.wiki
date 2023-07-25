@@ -121,7 +121,7 @@
 
    **1. Flash emmc by emmc UMS mode**
    
-   1. Keep SPINOR flash jumper and EMMC pin (Right) -> connect type c usb to pc -> Power on the device
+   1. Keep SPINOR flash jumper and EMMC pin **(Right)** -> connect type c usb to pc -> Power on the device
 
    ![圖片1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/d6967861-2ed7-4814-93ff-40e83fe0d0fa)
 
@@ -139,9 +139,45 @@
 
    **2. Flash emmc by SPINOR flash UMS mode**
 
+   1. Remove SPINOR flash jumper and EMMC pin **(Right)** -> connect type c usb to pc -> Power on the device
+
+   ![圖片2](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/2e98af3c-81cb-477a-a7f1-0c18e7190bf2)
+
+   2. Connect the Tinker Board 3N to a PC using a USB Type-C® cable.
+
+   3. Connect the power adapter to the Tinker Board 3N.
+
+   4. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download. html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
+
+   5. After the TinkerOS image is successfully burned, disconnect all cables from the Tinker Board 3N.
+
+   6. Insert the SPINOR flash jumper and EMMC pin **(Right)**
+
+   ![圖片3](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/8ae005be-ad17-4614-87f5-4cc9801b57c2)
+
+   7. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board 3N to boot up.
+
 &nbsp;
 
    **3. Flash emmc by SD card UMS mode**
+
+   1. Insert the micro SD card into a Windows® PC.
+
+   2. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the micro SD card using a third-party ISO software, such as Etcher.
+
+   3. Insert the SD card to Tinker Board 3 -> Keep SPINOR flash jumper and EMMC pin **(Right)**.
+
+   ![圖片4](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/0c8f6c69-e104-41a8-aac7-d66d0c14f8d0)
+
+   4. Connect the Tinker Board 3N to a PC using a USB Type-C® cable.
+ 
+   5. Connect the power adapter to the Tinker Board 3N.
+
+   6. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download. html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
+
+   7. After the TinkerOS image is successfully burned, disconnect all cables and remove the sd card from the Tinker Board 3N
+
+   8. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board 3N to boot up.
 
 &nbsp; 
 
