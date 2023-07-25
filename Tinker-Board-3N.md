@@ -119,15 +119,29 @@
 
 * **Setting Up:**  
 
-**1. Flash emmc by emmc UMS mode**
+   **1. Flash emmc by emmc UMS mode**
+   
+   1. Keep SPINOR flash jumper and EMMC pin (Right) -> connect type c usb to pc -> Power on the device
+
+   ![圖片1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/d6967861-2ed7-4814-93ff-40e83fe0d0fa)
+
+   2. Connect the Tinker Board 3N to a PC using a USB Type-C® cable.
+   
+   3. Connect the power adapter to the Tinker Board 3N.
+
+   4. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download. html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
+
+   5. After the TinkerOS image is successfully burned, disconnect all cables from the Tinker Board 3N.
+
+   6. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board 3N to boot up.
 
 &nbsp;
 
-**2. Flash emmc by SPINOR flash UMS mode**
+   **2. Flash emmc by SPINOR flash UMS mode**
 
 &nbsp;
 
-**3. Flash emmc by SD card UMS mode**
+   **3. Flash emmc by SD card UMS mode**
 
 &nbsp; 
 
