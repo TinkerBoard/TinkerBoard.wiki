@@ -113,6 +113,9 @@
    ````
 
    * **Android 12**
+   ````
+   repo init -u https://github.com/TinkerBoard3N-Android/manifest.git -b android12-rockchip
+   ````
 
 
 &nbsp; 
