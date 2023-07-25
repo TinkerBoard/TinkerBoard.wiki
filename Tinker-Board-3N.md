@@ -84,6 +84,22 @@
 
 ## 1.2 Flash image
 
+### 1.2.1 Booting from external Micro SD card
+
+&nbsp;
+
+### 1.2.2 Booting from onboard eMMC
+
+**1. Flash emmc by emmc UMS mode**
+
+&nbsp;
+
+**2. Flash emmc by SPINOR flash UMS mode**
+
+&nbsp;
+
+**3. Flash emmc by SD card UMS mode**
+
 &nbsp; 
 
 # 2. Android Development
