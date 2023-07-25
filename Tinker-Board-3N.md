@@ -42,7 +42,7 @@
        **Reference: https://docs.docker.com/engine/install/linux-postinstall/**
 
 
-   **2. Code compiling**  
+   2. **Code compiling**  
 
       * Go to the directory where you have downloaded the code base and execute the script. This will take a while to install the necessary packages on the host and build the Docker image.
       ````
@@ -66,7 +66,7 @@
 
 
    
-   **3. Compiling u-boot/Kernel/Debian separately**  
+   3. **Compiling u-boot/Kernel/Debian separately**  
 
       * u-boot
       ````
