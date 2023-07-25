@@ -34,7 +34,7 @@
       $ docker run hello-world
       ````
        **Reference: https://docs.docker.com/engine/install/linux-postinstall/**
-&nbsp;
+
 
    **2. Code compiling**  
 
@@ -58,7 +58,7 @@
       ````    
       It will generate a file which named sdcard_full.img and located at [source tree]/rockdev/sdcard_full.img
 
-&nbsp;
+
    
    **3. Compiling u-boot/Kernel/Debian separately**  
 
