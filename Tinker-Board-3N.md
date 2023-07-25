@@ -189,6 +189,22 @@ $ cat /etc/version
 ````
 &nbsp;
 
+## 1.4 How to Get the Serial Number
+
+1. Copy the tinker_3N_read_sn.zip file to device.
+
+[tinker_3N_read_sn.zip](https://github.com/TinkerBoard/TinkerBoard/files/12159516/tinker_3N_read_sn.zip)
+
+2. Unzip tinker_3N_read_sn.zip.
+
+3. You can issue the following command to get the serial number.
+
+````
+$ sudo bash tinker_3N_read_sn.sh
+````
+
+&nbsp;
+
 # 2. Android Development
 
 ## 2.1 Build image
