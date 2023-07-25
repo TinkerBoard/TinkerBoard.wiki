@@ -92,6 +92,13 @@
 
 ### 1.2.1 Booting from external Micro SD card
 
+* **Requirement:**
+• 1 x Micro SD card with at least 8GB capacity
+• 1 x 12~19V, DC 5.5/2.5 power supply
+• 1 x Monitor with HDMI™ cable or USB Type-C® (DP) cable
+• 1 x Keyboard and Mouse set
+
+
 &nbsp;
 
 ### 1.2.2 Booting from onboard eMMC
