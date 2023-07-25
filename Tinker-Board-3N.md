@@ -9,11 +9,13 @@
   **1. Install Docker environment**  
 
       * Uninstall old versions
+      
       ````
       $ sudo apt-get remove docker docker-engine docker.io containerd runc
       ````
 
       * Install Docker Engine – Community
+      
       ````
       $ sudo apt-get update
       $ sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common
@@ -24,15 +26,18 @@
       $ sudo apt-get install docker-ce docker-ce-cli containerd.io
       $ sudo docker run hello-world
       ````
+      
        **Reference: https://docs.docker.com/engine/install/ubuntu/**
 
       * Manage Docker as a non-root user
+      
       ````
       $ sudo groupadd docker
       $ sudo usermod -aG docker $USER
       $ newgrp docker
       $ docker run hello-world
       ````
+       
        **Reference: https://docs.docker.com/engine/install/linux-postinstall/**
 
 
