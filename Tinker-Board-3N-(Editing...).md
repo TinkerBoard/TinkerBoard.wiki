@@ -117,6 +117,34 @@
    repo init -u https://github.com/TinkerBoard3N-Android/manifest.git -b android12-rockchip
    ````
 
+**4. Download the Android source tree**
+
+   To download the Android source tree to your working directory from the repositories as specified in the default manifest, run:
+   ````
+   repo sync
+   ````
+
+**5. Build Android**
+
+   Go to to the directory where you have downloaded the Android source and execute the script as the following. This will take a while to install the necessary packages on the host, build the Docker image, and start the container:
+   
+   ````
+   ./docker_builder/docker-builder-run.sh
+   ````
+   Once it is done. You are in the shell of this newly started Docker container and you are ready to build Android.
+
+   * **Android 12**
+   ````
+   source build/envsetup.sh
+   lunch Tinker_Board_3N-userdebug
+   ./build.sh -UCKAu
+   ````
+
+   The image which is able to be flashed to the board via UMS mode will be stored as the following in the directory where you have downloaded the source.
+
+   ````
+   ./rockdev/ Image-Tinker_Board_3N/ Tinker_Board_3N-raw.img
+   ````
 
 &nbsp; 
 
