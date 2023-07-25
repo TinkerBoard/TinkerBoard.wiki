@@ -43,19 +43,20 @@
       $ ./docker_builder/docker-builder-run.sh
       ````
 
-      Once the above is done, you are in the shell of the newly started Docker container as the following. You can start to issue commands as usual.
+         Once the above is done, you are in the shell of the newly started Docker container as the following. You can start to issue commands as usual.
      
       ````
       Options to run docker: --privileged --rm -it --volume /mnt/2T-disk/linux5.10-rk356x_0620:/source
       your_usernmae@292c696527f6:/source$
-
       ````
 
       * You can issue the following command to build all the images for Debian. All the images will be saved in the directory rockdev.
       
       ````
-      $ ./docker_builder/docker-builder-run.sh
+      $ ./build.sh rockchip_rk3568_tinker_board_3n_debain_defconfig
+      $ ./build.sh
       ````    
+      It will generate a file which named sdcard_full.img and located at [source tree]/rockdev/sdcard_full.img
 
 
 
