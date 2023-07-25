@@ -95,4 +95,14 @@
 
 &nbsp; 
 
+**1. Establish a build environment**   
+   Please refer to [Install Docker Engine](https://docs.docker.com/engine/install/) to install Docker engine.
+
+**2. Download the Android source**   
+   Please refer to [Installing Repo](https://source.android.com/setup/develop#installing-repo) to install the Repo Launcher and [Downloading the Source](https://source.android.com/setup/build/downloading) to understand how to download the Android source.
+
+
+
 ## 2.2 Flash image
+
+&nbsp;
