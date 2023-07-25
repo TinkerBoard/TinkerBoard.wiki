@@ -180,6 +180,15 @@
 
 &nbsp; 
 
+## 1.3 How to Check Image Version
+
+You can issue the following command to get the version of the image.
+
+````
+$ cat /etc/version
+````
+&nbsp;
+
 # 2. Android Development
 
 ## 2.1 Build image
