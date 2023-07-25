@@ -23,11 +23,18 @@
       $ sudo apt-get update
       $ sudo apt-get install docker-ce docker-ce-cli containerd.io
       $ sudo docker run hello-world
-
       ````
-
       **Reference: https://docs.docker.com/engine/install/ubuntu/**
 
+      * Manage Docker as a non-root user
+      ````
+      $ sudo groupadd docker
+      $ sudo usermod -aG docker $USER
+      $ newgrp docker
+      $ docker run hello-world
+      ````
+
+      **Reference: https://docs.docker.com/engine/install/linux-postinstall/**
 
 &nbsp;
 
