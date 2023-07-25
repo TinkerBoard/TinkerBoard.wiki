@@ -157,7 +157,6 @@
 
    7. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board 3N to boot up.
 
-&nbsp;
 
    **3. Flash emmc by SD card UMS mode**
 
