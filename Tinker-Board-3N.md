@@ -8,8 +8,7 @@
 ### 1.1.1 Kernel 5.10  
   **1. Install Docker environment**  
 
-      * Uninstall old versions
-      
+      * Uninstall old versions         
       ````
       $ sudo apt-get remove docker docker-engine docker.io containerd runc
       ````
