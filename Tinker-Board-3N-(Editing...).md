@@ -34,6 +34,24 @@
       $ docker run hello-world
       ````
        **Reference: https://docs.docker.com/engine/install/linux-postinstall/**
+&nbsp;
+
+   2. **Code compiling**  
+
+      * Go to the directory where you have downloaded the code base and execute the script. This will take a while to install the necessary packages on the host and build the Docker image.
+      ````
+      $ ./docker_builder/docker-builder-run.sh
+      ````
+
+      * Once the above is done, you are in the shell of the newly started Docker container as the following. You can start to issue commands as usual.
+      ````
+      Options to run docker: --privileged --rm -it --volume /mnt/2T-disk/linux5.10-rk356x_0620:/source
+      your_usernmae@292c696527f6:/source$
+
+      ````
+
+
+
 
 &nbsp;
 
