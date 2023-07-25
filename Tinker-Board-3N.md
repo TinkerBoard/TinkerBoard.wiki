@@ -7,7 +7,7 @@
 
 ### 1.1.1 Kernel 5.10  
   
-   **1. Install Docker environment**   
+   1. **Install Docker environment**   
       
       * Uninstall old versions         
       
