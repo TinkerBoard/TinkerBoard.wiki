@@ -685,3 +685,19 @@ https://developer.android.com/studio/command-line/adb
 https://developer.android.com/studio/command-line/logcat
 
 &nbsp;
+
+## 2.4 How to use ASUS debugger
+
+**This file describes behaviors with the new version - AsusdeDugger v3.11**
+
+1. Start AsusDebugger
+
+You **CAN’T** find AsusDebugger icon in Launcher, now. Please get into it from **"Setting"** Application
+
+   1. In Launcher, You can find Setting APK. Click to start Setting.
+   
+   2. Click “About tablet” on the bottom of the list of the preference
+
+
+
+&nbsp;
