@@ -280,12 +280,12 @@ The steps below show how to add swap space on Debian 10.
    $ sudo swapon /swapfile
    ````
 
-to make the change permanent open the /etc/fstab file:
+   to make the change permanent open the /etc/fstab file:
  
    ````
    $ sudo vim /etc/fstab
    ````
-and paste the following line:
+   and paste the following line:
 
    ````
    /swapfile swap swap defaults 0 0
@@ -313,6 +313,8 @@ and paste the following line:
    Swap:          1.0G        506M        517M
 
    ````
+
+**Reference link: https://linuxize.com/post/how-to-add-swap-space-on-debian-10/**
 
 &nbsp;
 
