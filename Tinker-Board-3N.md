@@ -766,28 +766,28 @@ https://developer.android.com/studio/command-line/logcat
 
    1. **Detect reboot**
 
-   If you want to detect whether the device is rebooted, make sure **"Detect reboot"** toggle is checked.
+      If you want to detect whether the device is rebooted, make sure **"Detect reboot"** toggle is checked.
 
-   ![12](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/fda0ee68-4921-4aed-8e1e-a30d59286bfd)
+      ![12](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/fda0ee68-4921-4aed-8e1e-a30d59286bfd)
 
-   If detect the device is rebooted, there is a full-screen floating window shown and display timestamp. Remove window by clicking it.
+      If detect the device is rebooted, there is a full-screen floating window shown and display timestamp. Remove window by clicking it.
 
-   ![13](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/94f78782-987b-41bd-95a7-1f495dd4637d)
+      ![13](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/94f78782-987b-41bd-95a7-1f495dd4637d)
 
    2. **Display usage** 
 
-   If you want to know the device’s usage, includes the information of CPU, Memory, and Battery, make sure **"Display CPU/GPU/MEM usage and battery level"** toggle is checked. A floating window displays information at right-bottom corner. 
+      If you want to know the device’s usage, includes the information of CPU, Memory, and Battery, make sure **"Display CPU/GPU/MEM usage and battery level"** toggle is checked. A floating window displays information at right-bottom corner. 
 
-   ![14](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/cb9bf67b-1c82-4391-a612-c0996f7c69a8)
+      ![14](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/cb9bf67b-1c82-4391-a612-c0996f7c69a8)
 
-   ![15](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/05dcde03-0609-4892-919c-4a044ebdbf22)
+      ![15](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/05dcde03-0609-4892-919c-4a044ebdbf22)
 
    3. **Ping test**
 
-   If you want to test the network connection, can use **"Run PING test command"** to run ping test
+      If you want to test the network connection, can use **"Run PING test command"** to run ping test
 
-   ![16](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/af56654b-2c41-4fc2-9496-6e452b107f56)
+      ![16](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/af56654b-2c41-4fc2-9496-6e452b107f56)
 
-   ![17](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/487272b0-205e-435b-9752-949a81433212)
+      ![17](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/487272b0-205e-435b-9752-949a81433212)
 
 &nbsp;
