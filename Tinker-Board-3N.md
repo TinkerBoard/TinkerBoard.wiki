@@ -710,4 +710,84 @@ https://developer.android.com/studio/command-line/logcat
 
    **NOTE:** There is a quick way. Please see Section 6
 
+2. Set the configuration of logs
+
+   1. The path of capturing logs is shown at **"Log file location"**, it is default set to **"/sdcard/Logs"**
+
+   2. **"Logcat/kernel/tcpdump rotate number"** is used to decide the number of log rotation. It affects logcat, kernel, and tcpdump. 
+
+   3. **"Logcat/kernel file size"** is used to decide the size of log files. It affects logcat, and kernel. 
+
+   ![4](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/6e61ac01-f3c1-45b9-a7e5-d4deb99a80e2)
+
+3. Start to catch logs
+
+   1. In Debugger, the logcat logs and kernel logs have been separated, if you need **"Enable capture logcat"** and **"Enable capture kernel"**, make sure those toggles are checked.
+
+   ![5](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/3960657b-cb5f-4ddd-b670-3e05113d6cda)
+
+   2. To enable tcpdump log for debugging internet related issue, make sure **"Enable tcpdump"** toggle is checked.
+
+   ![6](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/43598bc3-324f-41d7-b884-2a7faaa46002)
+
+4. Collecting Logs
+
+   1. When a bug is found, please press **"COLLECT LOGS"** button in AsusDebugger. You can describe your findings with short log or simply leave it blank.
+
+   ![7](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/d12173b0-2bd1-431b-af92-ace2846ac471)
+
+   2. AsusDebugger runs dumpstate automatically when you request collecting logs and it will take some time (1~2 minutes) to generate current system state and information.
+
+   ![8](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/3400865f-f6eb-4451-8f67-0cbd3defd402)
+
+   Moreover, AsusDebugger collect logs you captured. Once collecting procedure is done, a dialog will be prompted to inform you of the path of the collected logs as follow. 
+
+   ![9](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/1d8564b7-6b97-4f23-a07b-8b0a4ff0ff49)
+
+5. Output Debugger files
+
+   1. After connecting device to computer, drag the status bar and press **"USB connected"**. Then select **"File transfers"**
+
+   ![10](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/d364fd1a-02c8-4862-a251-e08267c2b229)
+
+   ![11](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/5ad825a0-a71d-4833-8eb7-91232cc88214)
+
+   2. Log files in **/sdcard/logs** are logs for current capture session.
+
+   3. All collected logs go to **/sdcard/Logs_collected/** directory
+
+6. Quickly enter AsusDebugger
+
+   In **Section 3 - "Start to catch logs"**, if any log toggles are enabled, you can see a notification shown the Logging mode is Debugger. You can quickly get into AsusDebugger activity by clicking.
+
+   ![12](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/265cd28e-6d6c-4bd1-84d3-197c53f0d70f)
+
+7. Other function
+
+   1. **Detect reboot**
+
+   If you want to detect whether the device is rebooted, make sure **"Detect reboot"** toggle is checked.
+
+   ![12](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/fda0ee68-4921-4aed-8e1e-a30d59286bfd)
+
+   If detect the device is rebooted, there is a full-screen floating window shown and display timestamp. Remove window by clicking it.
+
+   ![13](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/94f78782-987b-41bd-95a7-1f495dd4637d)
+
+   2. **Display usage** 
+
+   If you want to know the device’s usage, includes the information of CPU, Memory, and Battery, make sure **"Display CPU/GPU/MEM usage and battery level"** toggle is checked. A floating window displays information at right-bottom corner. 
+
+   ![14](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/cb9bf67b-1c82-4391-a612-c0996f7c69a8)
+
+   ![15](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/05dcde03-0609-4892-919c-4a044ebdbf22)
+
+   3. **Ping test**
+
+   If you want to test the network connection, can use **"Run PING test command"** to run ping test
+
+   ![16](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/af56654b-2c41-4fc2-9496-6e452b107f56)
+
+   ![17](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/487272b0-205e-435b-9752-949a81433212)
+
 &nbsp;
