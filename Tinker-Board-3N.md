@@ -483,6 +483,12 @@ Applications can be automatically started in a couple of ways:
 
 &nbsp;
 
+## 1.12 How to set a script from startup
+
+
+
+&nbsp;
+
 # 2. Android Development
 
 ## 2.1 Build image
