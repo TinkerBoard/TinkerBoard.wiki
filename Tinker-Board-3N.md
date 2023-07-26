@@ -531,7 +531,8 @@ $ adb shell dmesg > kernel.txt
 ````
 Logcat will save as kernel.txt
 
-**Reference:**
+**Reference:**   
+
 https://developer.android.com/studio/command-line/adb  
    
 https://developer.android.com/studio/command-line/logcat
