@@ -442,6 +442,47 @@ The steps below show how to add swap space on Debian 10.
 
 &nbsp;
 
+## 1.11 How to run the application at startup
+
+Applications can be automatically started in a couple of ways:
+
+1. Via GUI
+
+   a. Click Applications Menu > Settings > Settings Manager and then choose the Session and Startup option
+
+   ![圖片1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/49935eff-b54b-4161-b06c-34a82af13a4f)
+
+   b. Click “Apllication Autostart”
+
+   ![圖片2](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/9176bd02-013b-4a42-8212-010e62ae7e79)
+
+   c. Add application name by the following item
+
+   ![圖片3](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/e34e818f-5184-4e01-90d5-4b9209129d25)
+
+   d. Click “OK” button to get the following item.
+
+   ![圖片4](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/2b40c2c9-7242-4f23-89f8-198ab3a2fe6d)
+
+2. Via config file
+
+   a. Edit autostart file
+
+   ````
+   $ vim ~/.config/autostart/termianl-xfce4.desktop
+   ````
+
+   b. Add application contents
+
+      For example: Execute the xfce4-terminal autostart
+
+   ![圖片5](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/99b48f32-c88b-4d08-9dc5-8a59b5caf2b1)
+
+
+**Reference link: https://wiki.archlinux.org/title/xfce**
+
+&nbsp;
+
 # 2. Android Development
 
 ## 2.1 Build image
