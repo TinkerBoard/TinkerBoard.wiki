@@ -698,6 +698,9 @@ https://developer.android.com/studio/command-line/logcat
    
    2. Click “About tablet” on the bottom of the list of the preference
 
+   <img width="539" alt="1" src="https://github.com/TinkerBoard/TinkerBoard/assets/97945168/f43f2b87-6bb3-4186-95a9-67d8d1958f5a">
+
+
 
 
 &nbsp;
