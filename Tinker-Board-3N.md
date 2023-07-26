@@ -189,7 +189,7 @@ $ cat /etc/version
 ````
 &nbsp;
 
-## 1.4 How to Get the Serial Number
+## 1.4 How to Get the SN
 
 1. Copy the tinker_3N_read_sn.zip file to device.
 
