@@ -791,3 +791,57 @@ https://developer.android.com/studio/command-line/logcat
       ![17](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/487272b0-205e-435b-9752-949a81433212)
 
 &nbsp;
+
+## 2.5 Changing the boot logo
+
+### 2.5.1 Changing the boot logo
+
+1. Download and Install Tinker Config App
+
+    Download the apk file [Tinker Config App](https://github.com/TinkerBoard/TinkerBoard/files/8110293/TinkerConfig_1.0.2_20220210.apk.zip) and use the following command to install app
+    ```
+    $ adb install TinkerConfig_1.0.2_20220210.apk
+    ```
+2. Launch Tinker Config App
+
+    ![Tinker Board 2_ChangeBootLogo_1](https://user-images.githubusercontent.com/89904531/154982475-6bb758fc-57af-4eb1-a409-d296f376ab5f.png)
+
+3. Press “Boot Logo” button.
+
+    ![Tinker Board 2_ChangeBootLogo_2](https://user-images.githubusercontent.com/89904531/154982497-1f22acd3-f013-4b44-92d6-76179bf8dae9.png)
+
+4. Press “Change Image” button.
+
+    ![Tinker Board 2_ChangeBootLogo_3](https://user-images.githubusercontent.com/89904531/154982505-2f8a8abc-d01c-48ee-8752-c110386917b1.png)
+
+5. Select the image you want to set, and press “Apply” button.
+
+    ![Tinker Board 2_ChangeBootLogo_4](https://user-images.githubusercontent.com/89904531/154982511-9e8227f8-8fbf-4e8a-bcc3-d3d2e816b20f.png)
+
+6. Reboot the device, and you can get your own boot logo.  
+
+&nbsp;
+
+### 2.5.2 Changing the boot animation
+
+1. Requirements
+   a. Type-C USB cable
+
+   b. bootanimation.zip file
+
+You can create a bootanimation.zip by yourself or download it from the Internet.
+
+2. Connect Tinker Board 3N to PC with Type-C USB cable.
+
+3. Push bootanimation.zip to Tinker Board 3N
+
+```
+$ adb root
+$ adb remount
+$ adb push bootanimation.zip /system/media/bootanimation.zip
+$ adb reboot
+```
+
+4. After reboot, you can get your own Android boot animation.
+
+&nbsp;
