@@ -261,7 +261,9 @@ The steps below show how to add swap space on Debian 10.
 
 1. First create a file which will be used for swap:
 
-`$ sudo fallocate -l 1G /swapfile`
+   ````
+   $ sudo fallocate -l 1G /swapfile
+   ````
 
 &nbsp;
 
