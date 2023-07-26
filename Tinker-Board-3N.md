@@ -824,23 +824,23 @@ https://developer.android.com/studio/command-line/logcat
 
 ### 2.5.2 Changing the boot animation
 
-1. Requirements
+1. Requirements   
    a. Type-C USB cable
 
    b. bootanimation.zip file
 
-You can create a bootanimation.zip by yourself or download it from the Internet.
+   * You can create a bootanimation.zip by yourself or download it from the Internet.
 
 2. Connect Tinker Board 3N to PC with Type-C USB cable.
 
 3. Push bootanimation.zip to Tinker Board 3N
 
-```
-$ adb root
-$ adb remount
-$ adb push bootanimation.zip /system/media/bootanimation.zip
-$ adb reboot
-```
+   ```
+   $ adb root
+   $ adb remount
+   $ adb push bootanimation.zip /system/media/bootanimation.zip
+   $ adb reboot
+   ```
 
 4. After reboot, you can get your own Android boot animation.
 
