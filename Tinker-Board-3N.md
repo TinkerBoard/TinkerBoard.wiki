@@ -700,7 +700,14 @@ https://developer.android.com/studio/command-line/logcat
 
    <img width="539" alt="1" src="https://github.com/TinkerBoard/TinkerBoard/assets/97945168/f43f2b87-6bb3-4186-95a9-67d8d1958f5a">
 
+   3. Click “Android Version” preference.
 
+   <img width="556" alt="2" src="https://github.com/TinkerBoard/TinkerBoard/assets/97945168/803a5edb-4cc9-4de0-8839-6bf96fb6e200">
 
+   4. Continuously click “Build number“ preference 10 times and will start open the AsusDebugger. 
+
+   <img width="494" alt="3" src="https://github.com/TinkerBoard/TinkerBoard/assets/97945168/1494e854-e9ae-4e7c-bf9b-bb8a3b9109f1">
+
+   **NOTE:** There is a quick way. Please see Section 6
 
 &nbsp;
