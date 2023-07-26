@@ -264,6 +264,19 @@ The steps below show how to add swap space on Debian 10.
    ````
    $ sudo fallocate -l 1G /swapfile
    ````
+2. Only the root user should be able to read and write to the swap file. Issue the command below to set the correct permissions :
+
+   ````
+   $ sudo chmod 600 /swapfile
+   ````
+3. Use the mkswap tool to set up a Linux swap area on the file:
+   
+   ````
+   $ sudo mkswap /swapfile
+   ````
+4. 
+
+
 
 &nbsp;
 
