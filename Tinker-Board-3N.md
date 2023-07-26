@@ -430,6 +430,18 @@ The steps below show how to add swap space on Debian 10.
 
 &nbsp;
 
+## 1.10 How to control the reserved LED
+
+**Use the terminal to enter commands**
+
+* Bright on the reserved led   
+   echo 1 > /sys/devices/platform/gpio-leds/leds/rsv-led/brightness
+
+* Bright off the reserved led   
+   echo 0 > /sys/devices/platform/gpio-leds/leds/rsv-led/brightness
+
+&nbsp;
+
 # 2. Android Development
 
 ## 2.1 Build image
