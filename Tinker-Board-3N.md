@@ -254,6 +254,17 @@ $ sudo bash tinker_3N_read_sn.sh
 
 &nbsp;
 
+## 1.6 How to create Swapfile
+
+In this example, we will create and activate 1G of swap. To create a bigger swap, replace 1G with the size of the desired swap space.
+The steps below show how to add swap space on Debian 10.
+
+1. First create a file which will be used for swap:
+
+`$ sudo fallocate -l 1G /swapfile`
+
+&nbsp;
+
 # 2. Android Development
 
 ## 2.1 Build image
