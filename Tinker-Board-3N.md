@@ -244,7 +244,7 @@ $ sudo bash tinker_3N_read_sn.sh
 
 6. Powering on device, and open terminal. 
 
-    Enter “reboot-bootloader” in terminal to enter fastboot mode
+    Enter `reboot-bootloader` in terminal to enter fastboot mode
 
 7. Execute command to flash logo.bmp into splash partition
 
