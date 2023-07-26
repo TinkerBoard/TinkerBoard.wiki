@@ -205,6 +205,55 @@ $ sudo bash tinker_3N_read_sn.sh
 
 &nbsp;
 
+## 1.5 How to change LOGO
+
+* **For Debian OS**
+
+* **Method 1:**
+
+1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion.
+
+    **Note:** After converting to 24 bit BMP file, the BMP file MUST less than 700K bytes.
+
+2. Rename the BMP file to logo.bmp
+
+3. Copy logo.bmp and rename it to logo_kernel.bmp
+
+4. Replace logo.bmp and logo_kernel.bmp with logo.bmp and logo_kernel.bmp under sourcecode/kernel.
+
+5. Build kernel image and flash kernel image.
+
+
+* **Method 2:**
+
+1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion
+
+    **Note:** After converting to 24 bit BMP file, the BMP file MUST less than 700K bytes.
+
+2. Rename the BMP file to logo.bmp
+
+3. Copy logo.bmp to sourcecode/kernel/scripts/
+
+4. Execute the following command on the ubuntu server:
+
+    `./bmpconvert logo.bmp`
+
+5. You will see the following message after the command is successful
+  
+   <img width="415" alt="圖片1" src="https://github.com/TinkerBoard/TinkerBoard/assets/97945168/36878f13-714a-42e1-be39-7ace0e9c43cd">
+
+6. Powering on device, and open terminal. 
+
+    Enter “reboot-bootloader” in terminal to enter fastboot mode
+
+7. Execute command to flash logo.bmp into splash partition
+
+    `fastboot flash splash logo.bmp`
+
+8. Reboot device
+
+&nbsp;
+
 # 2. Android Development
 
 ## 2.1 Build image
