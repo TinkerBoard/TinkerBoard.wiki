@@ -274,9 +274,45 @@ The steps below show how to add swap space on Debian 10.
    ````
    $ sudo mkswap /swapfile
    ````
-4. 
+4. Activate the swap file:
 
+   ````
+   $ sudo swapon /swapfile
+   ````
 
+to make the change permanent open the /etc/fstab file:
+ 
+   ````
+   $ sudo vim /etc/fstab
+   ````
+and paste the following line:
+
+   ````
+   /swapfile swap swap defaults 0 0
+   ````
+5. Verify whether the swap is active using either the swapon or free command as shown below:
+
+   ````
+   $ sudo swapon --show
+   ````
+
+   ````
+   Output
+   NAME      TYPE  SIZE   USED PRIO
+   /swapfile file 1024M 507.4M   -1
+   ````
+
+   ````
+   $ sudo free -h
+   ````
+
+   ````
+   Output
+                  total        used        free      shared  buff/cache   available
+   Mem:           488M        158M         83M        2.3M        246M        217M
+   Swap:          1.0G        506M        517M
+
+   ````
 
 &nbsp;
 
