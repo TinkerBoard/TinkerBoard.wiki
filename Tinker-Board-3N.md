@@ -533,8 +533,7 @@ Logcat will save as kernel.txt
 
 **Reference:**
 https://developer.android.com/studio/command-line/adb
+
 https://developer.android.com/studio/command-line/logcat
-
-
 
 &nbsp;
