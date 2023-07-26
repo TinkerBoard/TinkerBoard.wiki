@@ -363,19 +363,19 @@ The steps below show how to add swap space on Debian 10.
 
 * **CPU(A55)** Governor setting is in /sys/devices/system/cpu/cpufreq/policy0/scaling_governor, use 'echo' to change.
 
-EX: echo ondemand > /sys/devices/system/cpu/cpufreq/policy0/scaling_governor
+   EX: echo ondemand > /sys/devices/system/cpu/cpufreq/policy0/scaling_governor
 
-CPU(A55) minimum frequency: /sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq
+   CPU(A55) minimum frequency: /sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq
 
-CPU(A55) maximum frequency: /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq
+   CPU(A55) maximum frequency: /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq
 
 **Note: Check available parameter for CPU(A55) in /sys/devices/system/cpu/cpu0/cpufreq before setting.**
 
 * **GPU(G52)** Governor setting: /sys/class/devfreq/fde60000.gpu/governor
 
-GPU minimum frequency: /sys/class/devfreq/fde60000.gpu/min_freq
+   GPU minimum frequency: /sys/class/devfreq/fde60000.gpu/min_freq
 
-GPU maximum frequency: /sys/class/devfreq/fde60000.gpu/max_freq
+   GPU maximum frequency: /sys/class/devfreq/fde60000.gpu/max_freq
 
 **Note: Check available parameter for GPU(G52) in /sys/class/devfreq/fde60000.gpu before setting.**
 
