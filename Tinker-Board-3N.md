@@ -340,13 +340,13 @@ The steps below show how to add swap space on Debian 10.
 
    b. Take CPU as example:
 
-   ````
-   When CPU Governor = manual, options for CPU frequency adjustment will be highlighted.
-   There are 2 options: "min.freq for A55" and "max.freq for A55".
-   Use the arrow keys to select. Option selected is shown in bold.
-   Press the space bar to confirm and open the selected CPU frequency menu.
-   # Follow step 2. to adjust CPU or GPU Governor.
-   ````
+      ````
+      When CPU Governor = manual, options for CPU frequency adjustment will be highlighted.
+      There are 2 options: "min.freq for A55" and "max.freq for A55".
+      Use the arrow keys to select. Option selected is shown in bold.
+      Press the space bar to confirm and open the selected CPU frequency menu.
+      # Follow step 2. to adjust CPU or GPU Governor.
+      ````
    c. Once the frequency menu is shown
 
    ````
