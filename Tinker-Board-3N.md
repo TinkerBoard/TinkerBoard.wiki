@@ -845,3 +845,31 @@ https://developer.android.com/studio/command-line/logcat
 4. After reboot, you can get your own Android boot animation.
 
 &nbsp;
+
+# 3. Hardware Guide
+
+## 3.1 Setting up a serial port console
+
+**Hardware:**
+
+* **Tinker Board 3N**
+
+   ![圖片1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/82ac60bb-38fb-4f3b-bc7e-34adcf0a816a)
+
+* **Usb serial cable**
+
+   ![圖片2](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/fbf939a2-aff4-4f0d-8dbd-c4d2091bb0ae)
+
+1. Connect Tinker Board 3N to PC with a USB serial cable
+
+2. On PC, open Putty and select Serial. 
+
+3. The Serial line can be checked from Windows >Device Manager >Ports (COM & LPT). The speed is 1500000 baud.  
+
+   ![圖片3](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/354d70f9-dbec-4144-9386-443961e2aae0)
+
+4. Click the Open button on Putty and power the board, and some boot logs will be printed on Putty from PC:
+
+   ![圖片4](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/059ccea0-29ce-472a-9f91-5b07d80f435f)
+
+&nbsp;
