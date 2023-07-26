@@ -519,17 +519,17 @@ The steps below show how to add swap space on Debian 10.
 
 * For Logcat:
 
-````
-$ adb logcat > logcat.txt
-````
-Logcat will save as logcat.txt
+   ````
+   $ adb logcat > logcat.txt
+   ````
+   Logcat will save as logcat.txt
 
 * For Kernel:
 
-````
-$ adb shell dmesg > kernel.txt
-````
-Logcat will save as kernel.txt
+   ````
+   $ adb shell dmesg > kernel.txt
+   ````
+   Logcat will save as kernel.txt
 
 **Reference:**   
 
