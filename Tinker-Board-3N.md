@@ -692,7 +692,7 @@ https://developer.android.com/studio/command-line/logcat
 
 1. Start AsusDebugger
 
-You **CAN’T** find AsusDebugger icon in Launcher, now. Please get into it from **"Setting"** Application
+   You **CAN’T** find AsusDebugger icon in Launcher, now. Please get into it from **"Setting"** Application
 
    1. In Launcher, You can find Setting APK. Click to start Setting.
    
