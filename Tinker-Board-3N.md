@@ -129,7 +129,7 @@
    
    3. Connect the power adapter to the Tinker Board 3N.
 
-   4. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download. html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
+   4. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
 
    5. After the TinkerOS image is successfully burned, disconnect all cables from the Tinker Board 3N.
 
@@ -147,7 +147,7 @@
 
    3. Connect the power adapter to the Tinker Board 3N.
 
-   4. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download. html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
+   4. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
 
    5. After the TinkerOS image is successfully burned, disconnect all cables from the Tinker Board 3N.
 
@@ -172,7 +172,7 @@
  
    5. Connect the power adapter to the Tinker Board 3N.
 
-   6. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download. html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
+   6. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
 
    7. After the TinkerOS image is successfully burned, disconnect all cables and remove the sd card from the Tinker Board 3N
 
@@ -611,7 +611,7 @@ This is a sample for the RTC clock, to set the applications will automatically r
    
    3. Connect the power adapter to the Tinker Board 3N.
 
-   4. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download. html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
+   4. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
 
    5. After the TinkerOS image is successfully burned, disconnect all cables from the Tinker Board 3N.
 
@@ -629,7 +629,7 @@ This is a sample for the RTC clock, to set the applications will automatically r
 
    3. Connect the power adapter to the Tinker Board 3N.
 
-   4. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download. html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
+   4. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
 
    5. After the TinkerOS image is successfully burned, disconnect all cables from the Tinker Board 3N.
 
@@ -654,7 +654,7 @@ This is a sample for the RTC clock, to set the applications will automatically r
  
    5. Connect the power adapter to the Tinker Board 3N.
 
-   6. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download. html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
+   6. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
 
    7. After the TinkerOS image is successfully burned, disconnect all cables and remove the sd card from the Tinker Board 3N
 
