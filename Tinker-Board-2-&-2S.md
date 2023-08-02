@@ -123,7 +123,7 @@ The UMS function is implemented in u-boot. During the u-boot boot-up stage, it w
 
 If the u-boot in the internal storage (eMMC) is still workable with the UMS function, the follow the below steps.
 1. Make sure there is no SD card installed on the board.
-2. Connect the board with a PC via USB and then power on the board.
+2. Connect the board with a PC via USB Type-C and then power on the board.
 3. Then, the board will boot into the UMS mode automatically.
 
 **2. Boot the device into the UMS from a SD card**
@@ -131,7 +131,7 @@ If the u-boot in the internal storage (eMMC) is still workable with the UMS func
 If there is no workable u-boot in the internal storage (eMMC), in this case the board can not boot into the UMS mode from the internal storage (eMMC), you can boot the board into the UMS mode from a SD card.
 1. Flash the image (with u-boot including UMS function) into a SD card.
 2. Install the SD card to the board.
-3. Connect the board with a PC via USB and then power on the board.
+3. Connect the board with a PC via USB Type-C and then power on the board.
 4. Then, the board will boot into the UMS mode automatically. (You may need to enable the MASKROM jumper to force the device to boot from SD, jump out the eMMC.)
 
 **3. Without UMS mode**
@@ -828,7 +828,7 @@ The UMS function is implemented in u-boot. During the u-boot boot-up stage, it w
 
 If the u-boot in the internal storage (eMMC) is still workable with the UMS function, the follow the below steps.
 1. Make sure there is no SD card installed on the board.
-2. Connect the board with a PC via USB and then power on the board.
+2. Connect the board with a PC via USB Type-C and then power on the board.
 3. Then, the board will boot into the UMS mode automatically.
 
 **2. Boot the device into the UMS from a SD card**
@@ -836,7 +836,7 @@ If the u-boot in the internal storage (eMMC) is still workable with the UMS func
 If there is no workable u-boot in the internal storage (eMMC), in this case the board can not boot into the UMS mode from the internal storage (eMMC), you can boot the board into the UMS mode from a SD card.
 1. Flash the image (with u-boot including UMS function) into a SD card.
 2. Install the SD card to the board.
-3. Connect the board with a PC via USB and then power on the board.
+3. Connect the board with a PC via USB Type-C and then power on the board.
 4. Then, the board will boot into the UMS mode automatically. (You may need to enable the MASKROM jumper to force the device to boot from SD, jump out the eMMC.)
 
 **3. Without UMS mode**
