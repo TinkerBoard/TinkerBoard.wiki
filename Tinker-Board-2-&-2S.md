@@ -201,7 +201,7 @@ Setting Up:
 
 2. Connect the power adapter to the Tinker Board.
 
-3. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download. html) and burn it into the Tinker Board using a third-party ISO software, such as [balenaEtcher](https://www.balena.io/etcher/).
+3. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the Tinker Board using a third-party ISO software, such as [balenaEtcher](https://www.balena.io/etcher/).
 
 4. After the TinkerOS image is successfully burned, disconnect all cables from the Tinker Board.
 
@@ -906,7 +906,7 @@ Setting Up:
 
 2. Connect the power adapter to the Tinker Board.
 
-3. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download. html) and burn it into the Tinker Board using a third-party ISO software, such as [balenaEtcher](https://www.balena.io/etcher/).
+3. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the Tinker Board using a third-party ISO software, such as [balenaEtcher](https://www.balena.io/etcher/).
 
 4. After the TinkerOS image is successfully burned, disconnect all cables from the Tinker Board.
 
