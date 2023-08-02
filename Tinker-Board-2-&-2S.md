@@ -215,9 +215,9 @@ Setting Up:
 
    **• T-Flash spec: SDHC/SDXC**
 
-2. Ensure the DC power is disconnected from the Tinker System 2.
+2. Ensure the DC power is disconnected from the Tinker Board 2 & 2S.
 
-3. Open up the Tinker System 2, and insert this T-Flash into the SD card port on your Tinker System 2
+3. Open up the Tinker Board 2 & 2S, and insert this T-Flash into the SD card port on your Tinker Board 2 & 2S
 
 ![圖片3](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/8d8a5bc5-ae19-430e-b548-6b529d01c6e7)
 
@@ -225,8 +225,8 @@ Setting Up:
 
 ![圖片4](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/00888340-5c29-4440-bf77-6b9d88c43532)
 
-5. Connect the Tinker System 2 to PC via USB Type-c
-6. Plug in the DC adaptor and wait a few seconds for Tinkerboard 2S or Tinker System 2 to boot. Your system will detect an USB mass storage on your computer.
+5. Connect the Tinker Board 2 & 2S to PC via USB Type-c
+6. Plug in the DC adaptor and wait a few seconds for Tinkerboard 2S or Tinker Board 2 & 2S to boot. Your system will detect an USB mass storage on your computer.
 7. Then you can flash the eMMC with Balena Etcher ([balenaEtcher - Flash OS images to SD cards & USB drives](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.balena.io%2Fetcher%23download-etcher&data=05%7C01%7CSumantR%40datacom.co.nz%7C060b4b437a4b4d4c641708db301d3d90%7C866c7a4c8a594bd3ad9f8512a581efc0%7C0%7C0%7C638156674395057128%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=Jj7pL5RV0G1xzEU8Oz9f2ZrhnTSMIQ7AqXsXoinK8gc%3D&reserved=0)) using the desirable build downloaded earlier.
 
    **Note: Win32DiskImager is not recommended.**
@@ -237,7 +237,7 @@ Setting Up:
 
 ![圖片5](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/cfc859c1-ee55-450e-ac14-4131b1e91597)
 
-10. Remove the T-Flash from the Tinker System 2 and reassemble the system.
+10. Remove the T-Flash from the Tinker Board 2 & 2S and reassemble the system.
 
 11. Plug in the DC adaptor to boot the device.
 
@@ -920,9 +920,9 @@ Setting Up:
 
    **• T-Flash spec: SDHC/SDXC**
 
-2. Ensure the DC power is disconnected from the Tinker System 2.
+2. Ensure the DC power is disconnected from the Tinker Board 2 & 2S.
 
-3. Open up the Tinker System 2, and insert this T-Flash into the SD card port on your Tinker System 2
+3. Open up the Tinker Board 2 & 2S, and insert this T-Flash into the SD card port on your Tinker Board 2 & 2S
 
 ![圖片3](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/8d8a5bc5-ae19-430e-b548-6b529d01c6e7)
 
@@ -930,8 +930,8 @@ Setting Up:
 
 ![圖片4](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/00888340-5c29-4440-bf77-6b9d88c43532)
 
-5. Connect the Tinker System 2 to PC via USB Type-c
-6. Plug in the DC adaptor and wait a few seconds for Tinkerboard 2S or Tinker System 2 to boot. Your system will detect an USB mass storage on your computer.
+5. Connect the Tinker Board 2 & 2S to PC via USB Type-c
+6. Plug in the DC adaptor and wait a few seconds for Tinkerboard 2S or Tinker Board 2 & 2S to boot. Your system will detect an USB mass storage on your computer.
 7. Then you can flash the eMMC with Balena Etcher ([balenaEtcher - Flash OS images to SD cards & USB drives](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.balena.io%2Fetcher%23download-etcher&data=05%7C01%7CSumantR%40datacom.co.nz%7C060b4b437a4b4d4c641708db301d3d90%7C866c7a4c8a594bd3ad9f8512a581efc0%7C0%7C0%7C638156674395057128%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=Jj7pL5RV0G1xzEU8Oz9f2ZrhnTSMIQ7AqXsXoinK8gc%3D&reserved=0)) using the desirable build downloaded earlier.
 
    **Note: Win32DiskImager is not recommended.**
@@ -942,7 +942,7 @@ Setting Up:
 
 ![圖片5](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/cfc859c1-ee55-450e-ac14-4131b1e91597)
 
-10. Remove the T-Flash from the Tinker System 2 and reassemble the system.
+10. Remove the T-Flash from the Tinker Board 2 & 2S and reassemble the system.
 
 11. Plug in the DC adaptor to boot the device.
 
