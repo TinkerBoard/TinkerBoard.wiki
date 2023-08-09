@@ -109,7 +109,9 @@ You can execute the following command to get the version of the image:
 
 &nbsp;
 
-## 1.3 How to get the SN
+## 1.3 How to get the PPID
+
+**Note:** PPID (unique ID for Tinker board)
 
 * **For Debian**
 
