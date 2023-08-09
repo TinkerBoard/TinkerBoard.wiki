@@ -365,7 +365,7 @@ https://manpages.debian.org/buster/dphys-swapfile/dphys-swapfile.8.en.html
 
 &nbsp;
 
-## 1.9 how to install OpenCV
+## 1.9 How to install OpenCV
 
 ### 1.9.1 Install library from Debian repo
 
