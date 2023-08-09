@@ -189,7 +189,9 @@ $ cat /etc/version
 ````
 &nbsp;
 
-## 1.4 How to Get the SN
+## 1.4 How to Get the PPID
+
+**Note:** PPID (unique ID for Tinker board)
 
 1. Copy the tinker_3N_read_sn.zip file to device.
 
