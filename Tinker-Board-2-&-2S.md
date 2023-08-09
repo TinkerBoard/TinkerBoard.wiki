@@ -251,7 +251,7 @@ You can execute the following command to get the version of the image:
 
 &nbsp;
 
-## 1.4 How to get the SN
+## 1.4 How to get the PPID
 
 1. Copy [tinker_2_read_sn.zip](https://github.com/TinkerBoard/TinkerBoard/files/8109960/tinker_2_read_sn.zip) file to the device.
 
