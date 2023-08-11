@@ -121,7 +121,7 @@ The UMS function is implemented in u-boot. During the u-boot boot-up stage, it w
 
 **1. Boot the board into the UMS mode from the internal storage (eMMC)**
 
-If the u-boot in the internal storage (eMMC) is still workable with the UMS function, the follow the below steps.
+If the u-boot in the internal storage (eMMC) is still workable with the UMS function, then follow the below steps.
 1. Make sure there is no SD card installed on the board.
 2. Connect the board with a PC via USB Type-C and then power on the board.
 3. Then, the board will boot into the UMS mode automatically.
