@@ -1045,12 +1045,13 @@ https://en.wikipedia.org/wiki/SocketCAN
    chmod 777 com_port_test
 ​   chmod 777 switch_com3_protocol.sh
    ```
-      
+   
    ```
    com_port_test.sh [COM1] [COM2] [PROTOCOL] [FLOW_CONTROL]
    com_port_test.sh [COM1] [FLOW_CONTROL]
-   
+
    example: #COM1<=>COM2 without flow control
+
             sudo ./com_port_test_tinker3.sh /dev/ttyS0 /dev/ttyS8 0 0
             #COM1<=>COM2 with flow control
             sudo ./com_port_test_tinker3.sh /dev/ttyS0 /dev/ttyS8 0 1
@@ -1058,7 +1059,7 @@ https://en.wikipedia.org/wiki/SocketCAN
             sudo ./com_port_test_tinker3.sh /dev/ttyS0 /dev/ttyS3 232 1
             #COM1 self test with flow control
             sudo ./com_port_test_tinker3.sh /dev/ttyS0 1
-   ```
+   ```      
 
 * COM3 RS232 to usb converter
 
