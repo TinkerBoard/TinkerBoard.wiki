@@ -468,12 +468,15 @@ The steps below show how to add swap space on Debian 10.
    ./Enable_SoftAP.sh 
    default SSID = TinkerSoftAP 
    default Password = 87654321 
-
-   Disable SoftAP mode：
-   ./Disable_SoftAP.sh 
    ````
 
-5. You can modify /etc/hostapd/hostapd.conf for your own softap settings. 
+5. Disable SoftAP mode：
+
+   ````
+    ./Disable_SoftAP.sh 
+   ````
+
+6. You can modify /etc/hostapd/hostapd.conf for your own softap settings. 
 
    Ex.    
    ssid=TinkerSoftAP    
