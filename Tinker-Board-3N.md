@@ -1040,11 +1040,13 @@ https://en.wikipedia.org/wiki/SocketCAN
 4. Test with com_port_test.sh
 
    ```
-   1. chmod 777 com_port_test_tinker3.sh
+   chmod 777 com_port_test_tinker3.sh
    chmod 777 com_port_test
 ​   chmod 777 switch_com3_protocol.sh
-   2. com_port_test.sh [COM1] [COM2] [PROTOCOL] [FLOW_CONTROL]
+   
+   com_port_test.sh [COM1] [COM2] [PROTOCOL] [FLOW_CONTROL]
    com_port_test.sh [COM1] [FLOW_CONTROL]
+   
    example: #COM1<=>COM2 without flow control
             sudo ./com_port_test_tinker3.sh /dev/ttyS0 /dev/ttyS8 0 0
             #COM1<=>COM2 with flow control
