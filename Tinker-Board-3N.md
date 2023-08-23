@@ -273,7 +273,7 @@ as shown below:
 
     d. After setting resize, it would be like below shown, then click “Resize/Move” to confirm the size. After setting the size, click “Resize/Move” (This step just confirms the size, resizing's not been executed yet).  
 
-    ![Tinker_eMMCtogparted_c+d](https://user-images.githubusercontent.com/89904531/154903712-9d3b8f58-a5af-4381-943f-25092f263508.png)
+    ![image](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/2b743d2d-8b5f-43c0-88e1-964023c54b2e)
 
     e. Click the green arrow again
 
