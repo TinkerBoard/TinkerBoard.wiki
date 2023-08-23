@@ -1055,18 +1055,17 @@ https://en.wikipedia.org/wiki/SocketCAN
             sudo ./com_port_test_tinker3.sh /dev/ttyS0 /dev/ttyS3 232 1
             #COM1 self test with flow control
             sudo ./com_port_test_tinker3.sh /dev/ttyS0 1
-
    ```
 
-* **COM3 RS232 to usb converter**
+* COM3 RS232 to usb converter
 
    ![com3_232](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/fb32fde8-15e9-4471-81ec-0684f5749634)
 
-* **COM3 RS422 to RS232 converter**
+* COM3 RS422 to RS232 converter
 
    ![com3_422](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/a3f21e83-f6d2-438b-bfc9-57ac4c92b48f)
 
-* **COM3 RS485 to RS232 converter**
+* COM3 RS485 to RS232 converter
 
    ![com3_485](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/fd3795b9-f49c-4e0a-b5b4-c9494ffaf48d)
 
