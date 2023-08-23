@@ -942,7 +942,25 @@ https://en.wikipedia.org/wiki/SocketCAN
 
 [test.zip](https://github.com/TinkerBoard/TinkerBoard/files/12416508/test.zip)
 
+1. Test for COM1
 
-1. 
+   Set baudrate to 115200
+
+   ```
+   stty -F /dev/ttyS0 115200
+   ```
+
+   Transfer data to pc putty (String which input from device will display on putty.)
+
+   ```
+   echo "test" > /dev/ttyS0
+   ```
+
+   Receive pc putty data (String which input from putty will display on device.)
+
+   ```
+   cat /dev/ttyS0
+   ```
+
 
 &nbsp;
