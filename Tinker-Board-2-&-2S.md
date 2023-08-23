@@ -1411,7 +1411,7 @@ to default settings.*
 
 # 3. Hardware Guide
 
-## 3.1 How to use serial console? Debug?
+## 3.1 How to use serial console Debug?
 
 1.  Prepare an USB to TTL(UART) cable
 
