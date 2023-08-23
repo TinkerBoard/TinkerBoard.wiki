@@ -875,3 +875,12 @@ https://developer.android.com/studio/command-line/logcat
    ![圖片4](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/059ccea0-29ce-472a-9f91-5b07d80f435f)
 
 &nbsp;
+
+## 3.2 How to use CAN bus
+
+**The Linux CAN is depending on the SocketCAN:** 
+
+https://en.wikipedia.org/wiki/SocketCAN
+
+
+&nbsp;
