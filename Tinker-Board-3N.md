@@ -265,9 +265,11 @@ as shown below:
 
     b. Click the green arrow  
     
-    ![image](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/7b04a2cb-5d8d-496d-a66e-2a812d2bf34c)
+    ![image](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/6a097722-76d3-43d4-ae9b-81099c216866)
 
     c. Pop-up a resize window. You can set the size from either one of the ovals. If you set the new size as the minimum size, it might not work. It needs some space to process resizing.  
+
+    ![image](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/7510bf80-ebd5-4581-bf6e-c09403c4c4b9)
 
     d. After setting resize, it would be like below shown, then click “Resize/Move” to confirm the size. After setting the size, click “Resize/Move” (This step just confirms the size, resizing's not been executed yet).  
 
