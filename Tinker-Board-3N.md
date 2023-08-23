@@ -227,7 +227,7 @@ The image can be restored back to the storage (either eMMC or SD card) of the ne
 
 **Instruction:**
 
- 1. Hardware setting: (this hardware step is for Tinker Board S only)  
+ 1. Hardware setting:
 Insert microSD card to the Tinker Board S and setting the jumper as Maskrom Mode (It will disable eMMC booting priority and force boot from the microSD card)  
 as shown below:
 
