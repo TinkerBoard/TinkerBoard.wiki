@@ -903,7 +903,6 @@ https://en.wikipedia.org/wiki/SocketCAN
    20:21:51.975: can0 receive can packet
    ….
    ~/code/CAN/CAN_test$ sudo reboot  
-
    ```
 
 2. Use two devices A (Sender) and B (Receiver)
