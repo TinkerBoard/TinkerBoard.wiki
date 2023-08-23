@@ -645,16 +645,16 @@ https://linuxize.com/post/how-to-install-opencv-on-debian-10/
 
      channel=6 
 
-        For MAC address access-list 
-        0 = accept unless in deny list, deny_mac_file is used to specify deny list. 
-        1 = deny unless in accept list, accept_mac_file is used to specify accept list. 
-        macaddr_acl=1 
+     For MAC address access-list 
+     0 = accept unless in deny list, deny_mac_file is used to specify deny list. 
+     1 = deny unless in accept list, accept_mac_file is used to specify accept list. 
+     macaddr_acl=1 
  
-       Accept/deny lists are read from separate files (containing list of # MAC addresses, one per line). 
-       `accept_mac_file=/etc/hostapd/hostapd.accept` 
-       `deny_mac_file=/etc/hostapd/hostapd.deny` 
+     Accept/deny lists are read from separate files (containing list of # MAC addresses, one per line). 
+     `accept_mac_file=/etc/hostapd/hostapd.accept` 
+     `deny_mac_file=/etc/hostapd/hostapd.deny` 
 
-       After modify hostapd.conf, you need to disable / re-enable softap again.
+     After modify hostapd.conf, you need to disable / re-enable softap again.
 
 
 
