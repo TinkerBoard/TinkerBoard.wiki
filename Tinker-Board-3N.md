@@ -1042,7 +1042,8 @@ https://en.wikipedia.org/wiki/SocketCAN
    
    ```
    chmod 777 com_port_test_tinker3.sh
-   chmod 777 com_port_test   chmod 777 switch_com3_protocol.sh
+   chmod 777 com_port_test   
+   chmod 777 switch_com3_protocol.sh
 
    ```
    
@@ -1051,7 +1052,6 @@ https://en.wikipedia.org/wiki/SocketCAN
    com_port_test.sh [COM1] [FLOW_CONTROL]
 
    example: #COM1<=>COM2 without flow control
-
             sudo ./com_port_test_tinker3.sh /dev/ttyS0 /dev/ttyS8 0 0
             #COM1<=>COM2 with flow control
             sudo ./com_port_test_tinker3.sh /dev/ttyS0 /dev/ttyS8 0 1
