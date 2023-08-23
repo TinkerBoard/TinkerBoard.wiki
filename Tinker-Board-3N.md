@@ -931,3 +931,9 @@ https://en.wikipedia.org/wiki/SocketCAN
    ```
 
 &nbsp;
+
+## 3.3 How to use COM
+
+**stty loopback: https://gist.github.com/midnight-wonderer/781facfe2fb6ee108a0e**
+
+&nbsp;
