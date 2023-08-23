@@ -962,5 +962,112 @@ https://en.wikipedia.org/wiki/SocketCAN
    cat /dev/ttyS0
    ```
 
+2. Test for COM2
+
+   Set baudrate to 115200
+
+   ```
+   stty -F /dev/ttyS8 115200
+   ```
+
+   Transfer data to pc putty (String which input from device will display on putty.)
+
+   ```
+   echo "test" > /dev/ttyS8
+   ```
+
+   Receive pc putty data (String which input from putty will display on device.)
+
+   ```
+   cat /dev/ttyS8
+   ```
+
+3. Test for COM3
+
+   Push switch_uart3_protocol.sh into device by adb tool or copy the switch_uart3_protocol.sh to Desktop by usb flash
+
+   ```
+   #Debian
+   adb push switch_com3_protocol.sh /home/linaro/Desktop
+
+   #Android
+   adb push switch_com3_protocol.sh sdcard
+   ```
+
+   Change mode of switch_uart3_protocol.sh before using it
+
+   ```
+   #Debian
+   chmod a+x /home/linaro/Desktop/switch_com3_protocol.sh
+
+   #Android
+   chmod a+x sdcard/switch_com3_protocol.sh
+   ```
+
+   Switch protocol to rs232/rs422/rs485
+
+   ```
+   #Debian
+   ./home/linaro/Desktop/switch_com3_protocol.sh 232
+   ./home/linaro/Desktop/switch_com3_protocol.sh 422
+   ./home/linaro/Desktop/switch_com3_protocol.sh 485
+
+   #Android
+   su
+   sh sdcard/switch_com3_protocol.sh 232
+   sh sdcard/switch_com3_protocol.sh 422
+   sh sdcard/switch_com3_protocol.sh 485
+   ```
+
+   Set baudrate to 115200
+
+   ```
+   stty -F /dev/ttyS3 115200
+   ```
+
+   Transfer data to pc putty (String which input from device will display on putty.)
+
+   ```
+   echo "test" > /dev/ttyS3
+   ```
+
+   Receive pc putty data (String which input from putty will display on device.)
+
+   ```
+   cat /dev/ttyS3
+   ```
+
+4. Test with com_port_test.sh
+
+   ```
+   1. chmod 777 com_port_test_tinker3.sh
+   chmod 777 com_port_test
+​   chmod 777 switch_com3_protocol.sh
+   
+   2. com_port_test.sh [COM1] [COM2] [PROTOCOL] [FLOW_CONTROL]
+   com_port_test.sh [COM1] [FLOW_CONTROL]
+
+   example: #COM1<=>COM2 without flow control
+            sudo ./com_port_test_tinker3.sh /dev/ttyS0 /dev/ttyS8 0 0
+            #COM1<=>COM2 with flow control
+            sudo ./com_port_test_tinker3.sh /dev/ttyS0 /dev/ttyS8 0 1
+            #COM1<=>COM3(232) with flow control
+            sudo ./com_port_test_tinker3.sh /dev/ttyS0 /dev/ttyS3 232 1
+            #COM1 self test with flow control
+            sudo ./com_port_test_tinker3.sh /dev/ttyS0 1
+   ```
+
+* **COM3 RS232 to usb converter**
+
+   ![com3_232](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/fb32fde8-15e9-4471-81ec-0684f5749634)
+
+* **COM3 RS422 to RS232 converter**
+
+   ![com3_422](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/a3f21e83-f6d2-438b-bfc9-57ac4c92b48f)
+
+* **COM3 RS485 to RS232 converter**
+
+   ![com3_485](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/fd3795b9-f49c-4e0a-b5b4-c9494ffaf48d)
+
 
 &nbsp;
