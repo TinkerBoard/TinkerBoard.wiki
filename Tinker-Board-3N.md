@@ -1043,7 +1043,9 @@ https://en.wikipedia.org/wiki/SocketCAN
    chmod 777 com_port_test_tinker3.sh
    chmod 777 com_port_test
 ​   chmod 777 switch_com3_protocol.sh
+   ```
    
+   ```
    com_port_test.sh [COM1] [COM2] [PROTOCOL] [FLOW_CONTROL]
    com_port_test.sh [COM1] [FLOW_CONTROL]
    
