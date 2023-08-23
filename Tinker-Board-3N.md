@@ -1044,7 +1044,6 @@ https://en.wikipedia.org/wiki/SocketCAN
    chmod 777 com_port_test_tinker3.sh
    chmod 777 com_port_test   
    chmod 777 switch_com3_protocol.sh
-
    ```
    
    ```
