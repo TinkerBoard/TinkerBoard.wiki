@@ -882,5 +882,8 @@ https://developer.android.com/studio/command-line/logcat
 
 https://en.wikipedia.org/wiki/SocketCAN
 
+1. Run the CAN testing script (CAN loopback mode) and reboot device after running script: 
+
+   Please use the bellowing command with **root privilege by “sudo su” command in Debian and “adb root” in Android**
 
 &nbsp;
