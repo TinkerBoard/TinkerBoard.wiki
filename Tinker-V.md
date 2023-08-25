@@ -6,7 +6,36 @@
    |--- | --- | 
    | **OS** | **Ubuntu 18.04 LTS or 20.04 LTS, 64 bit OS must be used** |
 
-2. Before starting the build, run the commands below on the Linux Host PC to install packages used for building the BSP.
+2. Download the source code:
+
+   ````
+   $ repo init -u https://github.com/TinkerBoard/renesas-manifest.git -b linux5.10-rzfive
+   $ repo sync
+   ````
+
+3. Install and set up Docker enviornment   
+   ````
+   $ sudo apt-get update
+   $ sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent softwareproperties--common
+   $ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+   $ sudo apt-key fingerprint 0EBFCD88
+   $ sudo add-apt-repository "deb [arch=amd64] 
+   https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+   $ sudo apt-get update
+   $ sudo apt-get install docker-ce docker-ce-cli containerd.io
+   $ sudo docker run hello-world
+   ````
+Reference: https://docs.docker.com/engine/install/ubuntu/
+
+4. Manage Docker as a non-root user
+   ````
+   $ sudo groupadd docker
+   $ sudo usermod -aG docker $USER
+   $ newgrp docker
+   $ docker run hello-world
+   ````
+
+5. Before starting the build, run the commands below on the Linux Host PC to install packages used for building the BSP.
 
    ````
    $ sudo apt-get update
@@ -15,14 +44,18 @@
    xz-utils debianutils iputils-ping libsdl1.2-dev xterm p7zip-full sudo \
    libyaml-dev libssl-dev
    ````
+6. Go to the directory where you have downloaded the code base and execute the script.
+This will take a while to install the necessary packages on the host and build the Docker image.
+   
+   `$ ./docker_builder/docker-builder-run.sh`
 
-3. Run the commands below to start a build.   
+7. Run the commands below to start a build.   
 `$ ./build.sh`
 
-4. After the build is successfully completed, it will show a similar output, and the command prompt will return.
+8. After the build is successfully completed, it will show a similar output, and the command prompt will return.
 ![圖片1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/37dbe793-a7ee-41d3-8d4a-78098e846e1f)
 
-5. The image generated will be located in the _build/tmp/deploy/images_ directory.   
+9. The image generated will be located in the _build/tmp/deploy/images_ directory.   
 **Image files for Tinker V**
 
    | Item | File Name |
