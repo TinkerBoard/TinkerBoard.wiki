@@ -1234,9 +1234,11 @@ https://en.wikipedia.org/wiki/SocketCAN
 
 ![14pin_mapping](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/48f72bff-ecbb-494b-bfb2-d54e760fc324)
 
-Functions mapping
+* Functions mapping
    
-| PIN# | ALT Fun1 | ALT Fun0 | PIN |
+| Chip,line | Device Path | Function2 | Function1 | GPIO| Pin# | Pin# | GPIO | Function1 | Function2 | Device Path |  Chip,line | 
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| --- | --- | --- | VCC3.3V_IO | --- | 1 | 2 | --- | VCC5V_SYS | --- | --- | --- |
 
 
 &nbsp;
