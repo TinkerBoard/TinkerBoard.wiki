@@ -1242,6 +1242,9 @@ https://en.wikipedia.org/wiki/SocketCAN
 | --- | --- | GND | 3 | 4 | GPIO4_C2_d /sys/class/gpio/gpio146 | I2S3_MCLK_M1 | SPI3_CLK_M1 /dev/spidev3 | PWM14_M1 /sys/class/pwm/pwmchip5 | --- | 146 |
 | 105 | UART4_RX_M1 /dev/ttyS4 | GPIO3_B1_d /sys/class/gpio/gpio105 | 5 | 6 | GPIO4_C3_d /sys/class/gpio/gpio147 | I2S3_SCLK_M1 | SPI3_MOSI_M1 /dev/spidev3 | PWM15_IR_M1 /sys/class/pwm/pwmchip6 | --- | 147 |
 | 106 | UART4_TX_M1 /dev/ttyS4 | GPIO3_B2_d /sys/class/gpio/gpio106 | 7 | 8 | GPIO4_C4_d /sys/class/gpio/gpio148 | I2S3_LRCK_M1 | SPDIF_TX_M2 | SPI3_CS1 (NOT rk official) /dev/spidev3.1 | --- | 148 |
+| 107 | I2C5_SCL_M0 /dev/i2c-5 | GPIO3_B3_d /sys/class/gpio/gpio107 | 9 | 10 | GPIO4_C5_d /sys/class/gpio/gpio149 | I2S3_SDO_M1 | SPI3_MISO_M1 /dev/spidev3 | PWM12_M1 /sys/class/pwm/pwmchip3 | UART9_TX_M1 /dev/ttyS9 | 149 |
+| 108 | I2C5_SDA_M0 /dev/i2c-5 | GPIO3_B4_d /sys/class/gpio/gpio108 | 11 | 12 | GPIO4_C6_d /sys/class/gpio/gpio150 | I2S3_SDI_M1 | SPI3_CS0_M1 /dev/spidev3.0 | PWM13_M1 /sys/class/pwm/pwmchip4 | UART9_RX_M1 /dev/ttyS9 | 150 |
+| --- | --- | SARADC_VIN6 | 13 | 14 | SARADC_VIN7 | --- | --- | --- | --- | --- |
 
 
 &nbsp;
