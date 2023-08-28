@@ -1228,7 +1228,7 @@ https://en.wikipedia.org/wiki/SocketCAN
 
 ## 3.4 How to use GPIO
 
-### 3.4.1 Pin mapping
+### 3.4.1 GPIO config table
 
 * Hardware mapping
 
@@ -1246,7 +1246,7 @@ https://en.wikipedia.org/wiki/SocketCAN
 | 108 | I2C5_SDA_M0 /dev/i2c-5 | GPIO3_B4_d /sys/class/gpio/gpio108 | 11 | 12 | GPIO4_C6_d /sys/class/gpio/gpio150 | I2S3_SDI_M1 | SPI3_CS0_M1 /dev/spidev3.0 | PWM13_M1 /sys/class/pwm/pwmchip4 | UART9_RX_M1 /dev/ttyS9 | 150 |
 | --- | --- | SARADC_VIN6 | 13 | 14 | SARADC_VIN7 | --- | --- | --- | --- | --- |
 
-* Program with python-periphery
+### 3.4.2 Program with python-periphery
 
    ```
    python3 -m pip install python-periphery
@@ -1376,6 +1376,6 @@ https://en.wikipedia.org/wiki/SocketCAN
 
 &nbsp;
 
-### 3.4.2 MRAA library for android
+### 3.4.3 MRAA library for android
 
 &nbsp;
