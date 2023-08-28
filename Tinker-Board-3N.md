@@ -1523,14 +1523,35 @@ https://en.wikipedia.org/wiki/SocketCAN
 
 -- GPIO
 
-```
-import mraa.*;
+   ```
+   import mraa.*;
    
-// Test GPIO 5 hardware interface
-Gpio gpio5 = new Gpio(TinkerBoard.TINKERBOARD_PIN5.swigValue());
-gpio5.dir(Dir.DIR_OUT);
-gpio5.write(1);
-```
+   // Test GPIO 5 hardware interface
+   Gpio gpio5 = new Gpio(TinkerBoard.TINKERBOARD_PIN5.swigValue());
+   gpio5.dir(Dir.DIR_OUT);
+   gpio5.write(1);
+   ```
+
+-- I2C
+Enable I2C function by modify /dtoverlay/config.txt. Then, reboot the device.   
+   - “#intf:i2c5=off” → “intf:i2c5=on”
+
+   ```
+   import mraa.*;
+   
+   // Test I2c5 interface
+   I2c i2c = new I2c(TinkerBoard3NI2C.TINKERBOARD_3N_I2C5.swigValue());
+   // Test by ADXL345 accelerometer I2c device
+   i2c.address((short) 0x53);
+   i2c.writeReg((short)0x01, (short) 0x57);
+   try {
+       Thread.sleep(1000);
+   } catch (InterruptedException e) {
+       e.printStackTrace();
+   }
+   i2c.address((short) 0x50);
+   Log.d(TAG, "i2c5 read: 0x" + Integer.toHexString(i2c.readReg((short)0x01)));
+   ```
 
 
 &nbsp;
