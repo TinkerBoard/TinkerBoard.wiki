@@ -1519,4 +1519,18 @@ https://en.wikipedia.org/wiki/SocketCAN
 | readFloat() | void | Read a value from the AIO pin and return it as a normalized float | float |
 | setBit(int bits) | int | Set the bit value which mraa will shift the raw reading from the ADC to | Result |
 
+* **Example for 14 pin hardware interface**
+
+-- GPIO
+
+```
+import mraa.*;
+   
+// Test GPIO 5 hardware interface
+Gpio gpio5 = new Gpio(TinkerBoard.TINKERBOARD_PIN5.swigValue());
+gpio5.dir(Dir.DIR_OUT);
+gpio5.write(1);
+```
+
+
 &nbsp;
