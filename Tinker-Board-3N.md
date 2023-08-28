@@ -1462,7 +1462,20 @@ https://en.wikipedia.org/wiki/SocketCAN
 | writeWordReg(short a, int d) | 0x00-0xFF, 0x0000-0xFFFF | Write a byte[2] data to i2c addr | Result |
 | readBytesReg(short a, byte[] b) | 0x00-0xFF, byte[] | Read a byte[] data form i2c addr | int |
 
+-- PWM
 
-
+| Methods | Parameter| Description | Return |
+|--- | --- | --- | --- |
+| period(float s) | 0.0001 - 2.147483 | Set pwm period | Result |
+| period_ms(int m) | 1 - 2147 | Set pwm period | Result |
+| period_us(int u) | 1 - 2147483 | Set pwm period | Result |
+| pulsewidth(float s) | 0.0001 - 2.147483 | Set pwm duty | Result |
+| pulsewidth_ms(int m) | 1 - 2147 | Set pwm duty | Result |
+| pulsewidth_us(int u) | 1 - 2147483 | Set pwm duty | Result |
+| max_period() | void | Get pwm max period | int(us) |
+| min_period() | void | Get pwm min period | int(us) |
+| read() | void | Get pwm period/duty | 0.0 - 1.0 |
+| write(float p) | 0.0 - 1.0 | Set pwm period/duty percentage | Result |
+| enable(boolean e) | true/false | dis/enable pwm | Result |
 
 &nbsp;
