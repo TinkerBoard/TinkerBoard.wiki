@@ -1394,4 +1394,58 @@ https://en.wikipedia.org/wiki/SocketCAN
 | Spi | Spi (int spi_index) | Aio | Aio(int adc_index) | 
 
 
+* Index Class
+
+   - GPIO
+
+| Tinker Board | Field | Index Value |
+|--- | --- | --- |
+| Tinker Board | TINKERBOARD_PIN4	 | 4 |
+| Tinker Board | TINKERBOARD_PIN5	 | 5 |
+| Tinker Board | TINKERBOARD_PIN6	 | 6 |
+| Tinker Board | TINKERBOARD_PIN7	 | 7 |
+| Tinker Board | TINKERBOARD_PIN8	 | 8 |
+| Tinker Board | TINKERBOARD_PIN9	 | 9 |
+| Tinker Board | TINKERBOARD_PIN10	 | 10 |
+| Tinker Board | TINKERBOARD_PIN11	 | 11 |
+| Tinker Board | TINKERBOARD_PIN12	 | 12 |
+
+   - I2C
+
+| TinkerBoard3NI2C | Field | Index Value | The Uart Interface |
+|--- | --- | --- | --- |
+| TinkerBoard3NI2C | TINKERBOARD_3N_I2C5 | 0 | I2c5 |
+
+   - SPI
+
+| TinkerBoard3NSPI | Field | Index Value | The Uart Interface |
+|--- | --- | --- | --- |
+| TinkerBoard3NSPI | TINKERBOARD_3N_SPI3 | 0 | Spi3 |
+
+   - Uart
+
+| TinkerBoard3NUART | Field | Index Value | The Uart Interface |
+|--- | --- | --- | --- |
+| TinkerBoard3NUART | TINKERBOARD_3N_UART4 | 0 | Uart4 |
+| TinkerBoard3NUART | TINKERBOARD_3N_UART9 | 1 | Uart9 |
+
+   - ADC
+
+| TinkerBoard3NADC | Field | Index Value | The Uart Interface |
+|--- | --- | --- | --- |
+| TinkerBoard3NADC | TINKERBOARD_3N_ADC6 | 0 | Adc6 |
+| TinkerBoard3NADC | TINKERBOARD_3N_ADC7 | 1 | Adc7 |
+
+* The mraa API Class for Android
+
+   - GPIO
+
+| Methods | Parameter| Description | Return |
+|--- | --- | --- | --- |
+| dir(Dir dir) | Dir | Set input/output | Result |
+| readDir() | void | Read input/output dir | Dir |
+| read() | void | Set input and read gpio value | 0/1 |
+| write(int v) | 0/1 | Set output value | Result |
+
+
 &nbsp;
