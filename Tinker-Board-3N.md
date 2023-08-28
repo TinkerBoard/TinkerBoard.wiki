@@ -1239,6 +1239,7 @@ https://en.wikipedia.org/wiki/SocketCAN
 | PIN# | ALT Fun 1 | ALT Fun 0 | PIN | PIN| ALT Fun 0 | ALT Fun 1 | ALT Fun 2 | ALT Fun 3 | ALT Fun 4 | PIN# | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | --- | --- | VCC_5V0 | 1 | 2 | VCC_3V3 | --- | --- | --- | --- | --- |
+| --- | --- | GND | 3 | 4 | GPIO4_C2_d /sys/class/gpio/gpio146 | I2S3_MCLK_M1 | SPI3_CLK_M1 /dev/spidev3 | PWM14_M1 /sys/class/pwm/pwmchip5 | --- | 146 |
 
 
 &nbsp;
