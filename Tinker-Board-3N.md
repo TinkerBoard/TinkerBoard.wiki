@@ -1234,6 +1234,7 @@ https://en.wikipedia.org/wiki/SocketCAN
 
 ![14pin_mapping](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/48f72bff-ecbb-494b-bfb2-d54e760fc324)
 
+* Functions mapping
 
 &nbsp;
 
