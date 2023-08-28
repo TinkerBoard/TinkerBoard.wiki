@@ -1394,9 +1394,9 @@ https://en.wikipedia.org/wiki/SocketCAN
 | Spi | Spi (int spi_index) | Aio | Aio(int adc_index) | 
 
 
-* Index Class
+* **Index Class**
 
-   - 1. GPIO
+- GPIO
 
 | Tinker Board | Field | Index Value |
 |--- | --- | --- |
@@ -1410,35 +1410,35 @@ https://en.wikipedia.org/wiki/SocketCAN
 | Tinker Board | TINKERBOARD_PIN11	 | 11 |
 | Tinker Board | TINKERBOARD_PIN12	 | 12 |
 
-   - 2. I2C
+- I2C
 
 | TinkerBoard3NI2C | Field | Index Value | The Uart Interface |
 |--- | --- | --- | --- |
 | TinkerBoard3NI2C | TINKERBOARD_3N_I2C5 | 0 | I2c5 |
 
-   - SPI
+- SPI
 
 | TinkerBoard3NSPI | Field | Index Value | The Uart Interface |
 |--- | --- | --- | --- |
 | TinkerBoard3NSPI | TINKERBOARD_3N_SPI3 | 0 | Spi3 |
 
-   - Uart
+- Uart
 
 | TinkerBoard3NUART | Field | Index Value | The Uart Interface |
 |--- | --- | --- | --- |
 | TinkerBoard3NUART | TINKERBOARD_3N_UART4 | 0 | Uart4 |
 | TinkerBoard3NUART | TINKERBOARD_3N_UART9 | 1 | Uart9 |
 
-   - ADC
+- ADC
 
 | TinkerBoard3NADC | Field | Index Value | The Uart Interface |
 |--- | --- | --- | --- |
 | TinkerBoard3NADC | TINKERBOARD_3N_ADC6 | 0 | Adc6 |
 | TinkerBoard3NADC | TINKERBOARD_3N_ADC7 | 1 | Adc7 |
 
-* The mraa API Class for Android
+* **The mraa API Class for Android**
 
-   - GPIO
+- GPIO
 
 | Methods | Parameter| Description | Return |
 |--- | --- | --- | --- |
