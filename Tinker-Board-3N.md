@@ -1236,7 +1236,7 @@ https://en.wikipedia.org/wiki/SocketCAN
 
 * Functions mapping
    
-| PIN# | ALT Fun 1 | Function2 | Function1 | GPIO| Pin# | Pin# | GPIO | Function1 | Function2 | Device Path | 
+| PIN# | ALT Fun 1 | ALT Fun 0 | PIN | PIN| ALT Fun 0 | ALT Fun 1 | ALT Fun 2 | ALT Fun 3 | ALT Fun 4 | PIN# | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | --- | --- | --- | VCC3.3V_IO | --- | 1 | 2 | --- | VCC5V_SYS | --- | --- |
 
