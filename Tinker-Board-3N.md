@@ -1309,17 +1309,18 @@ https://en.wikipedia.org/wiki/SocketCAN
    - Example
 
    ```
-   from periphery import I2C
+   from periphery import Serial
 
-   # Open i2c-0 controller
-   i2c = I2C("/dev/i2c-0")
+   # Open /dev/ttyUSB0 with baudrate 115200, and defaults of 8N1, no flow control
+   serial = Serial("/dev/ttyUSB0", 115200)
 
-   # Read byte at address 0x100 of EEPROM at 0x50
-   msgs = [I2C.Message([0x01, 0x00]), I2C.Message([0x00], read=True)]
-   i2c.transfer(0x50, msgs)
-   print("0x100: 0x{:02x}".format(msgs[1].data[0]))
+   serial.write(b"Hello World!")
 
-   i2c.close()
+   # Read up to 128 bytes with 500ms timeout
+   buf = serial.read(128, 0.5)
+   print("read {:d} bytes: _{:s}_".format(len(buf), buf))
+
+   serial.close()
    ```
 
 * I2C
@@ -1378,11 +1379,11 @@ https://en.wikipedia.org/wiki/SocketCAN
 
 * Android Archive file for the IO interface of 14 pins on ASUS Tinker Board 3N
 
-[mraa-2.2.0.zip](https://github.com/TinkerBoard/TinkerBoard/files/12451412/mraa-2.2.0.zip)
+   [mraa-2.2.0.zip](https://github.com/TinkerBoard/TinkerBoard/files/12451412/mraa-2.2.0.zip)
 
 * The apk of Mraa API for Tinker Board 3N
 
-[Tinker3N_MRAA_Sample.zip](https://github.com/TinkerBoard/TinkerBoard/files/12451420/Tinker3N_MRAA_Sample.zip)
+   [Tinker3N_MRAA_Sample.zip](https://github.com/TinkerBoard/TinkerBoard/files/12451420/Tinker3N_MRAA_Sample.zip)
 
 
 
