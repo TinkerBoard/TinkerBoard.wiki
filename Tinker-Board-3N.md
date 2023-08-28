@@ -1241,6 +1241,7 @@ https://en.wikipedia.org/wiki/SocketCAN
 | --- | --- | VCC_5V0 | 1 | 2 | VCC_3V3 | --- | --- | --- | --- | --- |
 | --- | --- | GND | 3 | 4 | GPIO4_C2_d /sys/class/gpio/gpio146 | I2S3_MCLK_M1 | SPI3_CLK_M1 /dev/spidev3 | PWM14_M1 /sys/class/pwm/pwmchip5 | --- | 146 |
 | 105 | UART4_RX_M1 /dev/ttyS4 | GPIO3_B1_d /sys/class/gpio/gpio105 | 5 | 6 | GPIO4_C3_d /sys/class/gpio/gpio147 | I2S3_SCLK_M1 | SPI3_MOSI_M1 /dev/spidev3 | PWM15_IR_M1 /sys/class/pwm/pwmchip6 | --- | 147 |
+| 106 | UART4_TX_M1 /dev/ttyS4 | GPIO3_B2_d /sys/class/gpio/gpio106 | 7 | 8 | GPIO4_C4_d /sys/class/gpio/gpio148 | I2S3_LRCK_M1 | SPDIF_TX_M2 | SPI3_CS1 (NOT rk official) /dev/spidev3.1 | --- | 148 |
 
 
 &nbsp;
