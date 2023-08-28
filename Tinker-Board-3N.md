@@ -1239,8 +1239,8 @@ https://en.wikipedia.org/wiki/SocketCAN
 | PIN# | ALT Fun 1 | ALT Fun 0 | PIN | PIN | ALT Fun 0 | ALT Fun 1 | ALT Fun 2 | ALT Fun 3 | ALT Fun 4 | PIN# |
 
 	      
-| Methods | Parameter | Description | Return |
-| --- | --- | --- | --- |
+| PIN# | ALT Fun 1 | ALT Fun 0 | PIN |
+
 
 &nbsp;
 
