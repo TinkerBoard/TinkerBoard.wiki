@@ -1372,10 +1372,18 @@ https://en.wikipedia.org/wiki/SocketCAN
    - Read RAW: cat /sys/bus/iio/devices/iio\:device0/in_voltage[NUMBER]_raw   
      Ex. cat /sys/bus/iio/devices/iio\:device0/in_voltage6_raw 
 
-
-
 &nbsp;
 
 ### 3.4.3 MRAA library for android
+
+* Android Archive file for the IO interface of 14 pins on ASUS Tinker Board 3N
+
+[mraa-2.2.0.zip](https://github.com/TinkerBoard/TinkerBoard/files/12451412/mraa-2.2.0.zip)
+
+* The apk of Mraa API for Tinker Board 3N
+
+[Tinker3N_MRAA_Sample.zip](https://github.com/TinkerBoard/TinkerBoard/files/12451420/Tinker3N_MRAA_Sample.zip)
+
+
 
 &nbsp;
