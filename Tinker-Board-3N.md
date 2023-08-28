@@ -1478,4 +1478,18 @@ https://en.wikipedia.org/wiki/SocketCAN
 | write(float p) | 0.0 - 1.0 | Set pwm period/duty percentage | Result |
 | enable(boolean e) | true/false | dis/enable pwm | Result |
 
+-- SPI
+
+| Methods | Parameter| Description | Return |
+|--- | --- | --- | --- |
+| defaultConfig() | void | Set mraa default config (mode0,lsb=0,bits=8) | Result |
+| mode(Spi_Mode m) | void  | Set spi mode | Result |
+| frequency(int f) | int | Set spi frequency max=48000000 | Result |
+| lsbmode(boolean l) | true/false | Set spi lsmode | Result |
+| bitPerWord(long b) | 8/16 | Set spi bit_pre_word | Result |
+| writeByte(short a) | 0x00-0xFF | Write a byte data to spi | int(recv data) |
+| writeWord(int a) | 0x0000-0xFFFF | Write a byte[2] data to spi | int(recv data) |
+| write(byte[] b) | byte[] | Write a byte[] data to spi | byte[](recv data) |
+
+
 &nbsp;
