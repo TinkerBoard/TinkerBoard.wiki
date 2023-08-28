@@ -1396,7 +1396,7 @@ https://en.wikipedia.org/wiki/SocketCAN
 
 * **Index Class**
 
-*- GPIO
+-- GPIO
 
 | Tinker Board | Field | Index Value |
 |--- | --- | --- |
@@ -1410,26 +1410,26 @@ https://en.wikipedia.org/wiki/SocketCAN
 | Tinker Board | TINKERBOARD_PIN11	 | 11 |
 | Tinker Board | TINKERBOARD_PIN12	 | 12 |
 
-*- I2C
+-- I2C
 
 | TinkerBoard3NI2C | Field | Index Value | The Uart Interface |
 |--- | --- | --- | --- |
 | TinkerBoard3NI2C | TINKERBOARD_3N_I2C5 | 0 | I2c5 |
 
-- SPI
+-- SPI
 
 | TinkerBoard3NSPI | Field | Index Value | The Uart Interface |
 |--- | --- | --- | --- |
 | TinkerBoard3NSPI | TINKERBOARD_3N_SPI3 | 0 | Spi3 |
 
-- Uart
+-- Uart
 
 | TinkerBoard3NUART | Field | Index Value | The Uart Interface |
 |--- | --- | --- | --- |
 | TinkerBoard3NUART | TINKERBOARD_3N_UART4 | 0 | Uart4 |
 | TinkerBoard3NUART | TINKERBOARD_3N_UART9 | 1 | Uart9 |
 
-- ADC
+-- ADC
 
 | TinkerBoard3NADC | Field | Index Value | The Uart Interface |
 |--- | --- | --- | --- |
@@ -1438,7 +1438,7 @@ https://en.wikipedia.org/wiki/SocketCAN
 
 * **The mraa API Class for Android**
 
-- GPIO
+-- GPIO
 
 | Methods | Parameter| Description | Return |
 |--- | --- | --- | --- |
@@ -1446,6 +1446,23 @@ https://en.wikipedia.org/wiki/SocketCAN
 | readDir() | void | Read input/output dir | Dir |
 | read() | void | Set input and read gpio value | 0/1 |
 | write(int v) | 0/1 | Set output value | Result |
+
+-- I2C
+
+| Methods | Parameter| Description | Return |
+|--- | --- | --- | --- |
+| address(short a) | 0x00-0xFF | Set i2c address | Result |
+| readByte() | void | Read a byte data form i2c | short |
+| writeByte(short b) | Mode | Write a byte data to i2c | Result |
+| read(byte[] buf) | byte[] | Read a byte[] data form i2c | read size |
+| write(byte[] buf)) | byte[] | Write a byte[] data to i2c | Result |
+| readReg(short a) | 0x00-0xFF | Read a byte data form i2c addr | short |
+| writeReg(short a, short d) | 0x00-0xFF, 0x00-0xFF | Write a byte data to i2c addr | Result |
+| readWordReg(short a) | 0x00-0xFF | Read a byte[2] data form i2c addr | int |
+| writeWordReg(short a, int d) | 0x00-0xFF, 0x0000-0xFFFF | Write a byte[2] data to i2c addr | Result |
+| readBytesReg(short a, byte[] b) | 0x00-0xFF, byte[] | Read a byte[] data form i2c addr | int |
+
+
 
 
 &nbsp;
