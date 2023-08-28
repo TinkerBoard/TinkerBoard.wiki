@@ -1396,7 +1396,7 @@ https://en.wikipedia.org/wiki/SocketCAN
 
 * Index Class
 
-   - GPIO
+   * GPIO
 
 | Tinker Board | Field | Index Value |
 |--- | --- | --- |
@@ -1410,7 +1410,7 @@ https://en.wikipedia.org/wiki/SocketCAN
 | Tinker Board | TINKERBOARD_PIN11	 | 11 |
 | Tinker Board | TINKERBOARD_PIN12	 | 12 |
 
-   - I2C
+   * I2C
 
 | TinkerBoard3NI2C | Field | Index Value | The Uart Interface |
 |--- | --- | --- | --- |
