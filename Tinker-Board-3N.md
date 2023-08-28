@@ -1455,7 +1455,7 @@ https://en.wikipedia.org/wiki/SocketCAN
 | readByte() | void | Read a byte data form i2c | short |
 | writeByte(short b) | Mode | Write a byte data to i2c | Result |
 | read(byte[] buf) | byte[] | Read a byte[] data form i2c | read size |
-| write(byte[] buf)) | byte[] | Write a byte[] data to i2c | Result |
+| write(byte[] buf) | byte[] | Write a byte[] data to i2c | Result |
 | readReg(short a) | 0x00-0xFF | Read a byte data form i2c addr | short |
 | writeReg(short a, short d) | 0x00-0xFF, 0x00-0xFF | Write a byte data to i2c addr | Result |
 | readWordReg(short a) | 0x00-0xFF | Read a byte[2] data form i2c addr | int |
@@ -1491,5 +1491,32 @@ https://en.wikipedia.org/wiki/SocketCAN
 | writeWord(int a) | 0x0000-0xFFFF | Write a byte[2] data to spi | int(recv data) |
 | write(byte[] b) | byte[] | Write a byte[] data to spi | byte[](recv data) |
 
+-- UART
+
+| Methods | Parameter| Description | Return |
+|--- | --- | --- | --- |
+| defaultConfig() | void | Set mraa default config (9600 8N1, no echo or special character) | Result |
+| setBaudRate(long b) | long  | Set uart baudrate max=150000000 | Result |
+| setMode(int bytesize, UartParity parity, int stopbits) | int | Set the transfer mode | Result |
+| setFlowcontrol(boolean xonxoff, boolean rtscts) | true/false | Set the flowcontrol | Result |
+| setTimeout(int read, int write, int interchar) | -1 - int_max | Set the timeout for read and write operations | Result |
+| setNonBlocking(boolean b) | true/false | Set the blocking state for write operations | Result |
+| sendBreak(int b) | 0 - max_int | Send a break to the device | Result |
+| flush() | void | Flush the outbound data | Result |
+| dataAvailable() | void | Check to see if data is available on the device for reading, return immediately | boolean |
+| dataAvailable(long timeout) | 1 - int_max  | Check to see if data is available on the device for reading and time out | boolean |
+| readStr(int length) | 1 - int_max | Read bytes from the device into a String object | String |
+| writeStr(String s) | String | rite bytes in String object to a device | int |
+| read(byte[] data) | byte[] | Check to see if data is available on the device for reading and time out | int(read size) |
+| wrtie(byte[] data) | byte[] | Check to see if data is available on the device for reading and time out | int(write size) |
+
+-- AIO
+
+| Methods | Parameter| Description | Return |
+|--- | --- | --- | --- |
+| getBit() | int | Gets the bit value mraa is shifting the analog read to | int |
+| read() | void  | Read a value from the AIO pin | long |
+| readFloat() | void | Read a value from the AIO pin and return it as a normalized float | float |
+| setBit(int bits) | int | Set the bit value which mraa will shift the raw reading from the ADC to | Result |
 
 &nbsp;
