@@ -1385,6 +1385,13 @@ https://en.wikipedia.org/wiki/SocketCAN
 
    [Tinker3N_MRAA_Sample.zip](https://github.com/TinkerBoard/TinkerBoard/files/12451420/Tinker3N_MRAA_Sample.zip)
 
+* Class
+
+| class | constructor | class | constructor |
+| --- | --- | --- | --- |
+| Gpio | Gpio(int pin_index) | Pwm | Pwm (int pin_index) |
+| I2c | I2c (int i2c_index) | Uart | Uart(int uart_index) | 
+| Spi | Spi (int spi_index) | Aio | Aio(int adc_index) | 
 
 
 &nbsp;
