@@ -1271,6 +1271,35 @@ https://en.wikipedia.org/wiki/SocketCAN
    gpio_out.close()
    ```
 
+* PWM
+
+   - Enable PWMs function by modify /boot/config.txt. Then, reboot the device.
+      - “#intf:pwm12=off” → “intf:pwm12=on”      
+      - “#intf:pwm13=off” → “intf:pwm13=on”   
+      - “#intf:pwm14=off” → “intf:pwm14=on”   
+      - “#intf:pwm15=off” → “intf:pwm15=on”   
+
+   - Example
+
+   ```
+   from periphery import PWM
+
+   # Open PWM chip 0, channel 10
+   pwm = PWM(0, 10)
+
+   # Set frequency to 1 kHz
+   pwm.frequency = 1e3
+   # Set duty cycle to 75%
+   pwm.duty_cycle = 0.75
+
+   pwm.enable()
+
+   # Change duty cycle to 50%
+   pwm.duty_cycle = 0.50
+
+   pwm.close()
+   ```
+
 &nbsp;
 
 ### 3.4.2 MRAA library for android
