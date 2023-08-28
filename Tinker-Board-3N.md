@@ -1324,7 +1324,7 @@ https://en.wikipedia.org/wiki/SocketCAN
 
 * I2C
 
-   - Enable I2C function by modify /boot/config.txt. Then, reboot the device.
+   - Enable I2C function by modify /boot/config.txt. Then, reboot the device.   
       - “#intf:i2c5=off” → “intf:i2c5=on”
 
    - Example
@@ -1342,6 +1342,36 @@ https://en.wikipedia.org/wiki/SocketCAN
 
    i2c.close()
    ```
+
+* SPI
+
+   - Enable SPI function by modify /boot/config.txt. Then, reboot the device.   
+      - “#intf:spi3=off” → “intf:spi3=on”
+   
+   - Example
+
+   ```
+   from periphery import SPI
+
+   # Open spidev1.0 with mode 0 and max speed 1MHz
+   spi = SPI("/dev/spidev1.0", 0, 1000000)
+
+   data_out = [0xaa, 0xbb, 0xcc, 0xdd]
+   data_in = spi.transfer(data_out)
+
+   print("shifted out [0x{:02x}, 0x{:02x}, 0x{:02x}, 0x{:02x}]".format(*data_out))
+   print("shifted in  [0x{:02x}, 0x{:02x}, 0x{:02x}, 0x{:02x}]".format(*data_in))
+
+   spi.close()
+   ```
+
+* ADC
+
+   - Formula: Vin = Vraw * 1800 / 1023
+
+   - Read RAW: cat /sys/bus/iio/devices/iio\:device0/in_voltage[NUMBER]_raw   
+     Ex. cat /sys/bus/iio/devices/iio\:device0/in_voltage6_raw 
+
 
 
 &nbsp;
