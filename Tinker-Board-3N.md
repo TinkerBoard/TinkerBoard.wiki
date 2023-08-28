@@ -1533,6 +1533,7 @@ https://en.wikipedia.org/wiki/SocketCAN
    ```
 
 -- I2C
+
 Enable I2C function by modify /dtoverlay/config.txt. Then, reboot the device.   
    - “#intf:i2c5=off” → “intf:i2c5=on”
 
@@ -1553,5 +1554,69 @@ Enable I2C function by modify /dtoverlay/config.txt. Then, reboot the device.
    Log.d(TAG, "i2c5 read: 0x" + Integer.toHexString(i2c.readReg((short)0x01)));
    ```
 
+-- PWM
+
+Enable PWMs function by modify /dtoverlay/config.txt. Then, reboot the device.
+
+   - “#intf:pwm12=off” → “intf:pwm12=on”
+   - “#intf:pwm13=off” → “intf:pwm13=on”
+   - “#intf:pwm14=off” → “intf:pwm14=on”
+   - “#intf:pwm15=off” → “intf:pwm15=on”
+
+   ```
+   import mraa.*;
+
+   //enable the pwm15 signal
+   Pwm pwm = new Pwm(TinkerBoard.TINKERBOARD_PIN6.swigValue());
+   pwm.period_us(20000);
+   pwm.write((float) 0.5);
+   pwm.enable(true);
+
+   // release the pwm signal
+   pwm.enable(false);
+   pwm.unexport();
+   ```
+
+-- SPI
+
+Enable SPI function by modify /dtoverlay/config.txt. Then, reboot the device.
+   - “#intf:spi3=off” → “intf:spi3=on”
+
+   ```
+   import mraa.*;
+   
+   // Test Spi3 interface
+   Spi spi = new Spi(TinkerBoard3NSPI.TINKERBOARD_3N_SPI3.swigValue());
+   byte[] recv = spi.write(new byte[]{0x41, 0x61});
+   Log.d(TAG, String.format("onCreate: recv[0]=0x%x, recv[1]=0x%x", recv[0], recv[1]));
+   ```
+
+-- UART
+
+Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
+   - “#intf:uart4=off” → “intf:uart4=on”
+   - “#intf:uart9=off” → “intf:uart9=on”
+
+   ```
+   import mraa.*;
+   
+   // Test Uart4 interface
+   Uart uart = new Uart(TinkerBoard3NUART.TINKERBOARD_3N_UART4.swigValue());
+   uart.defaultConfig();
+   uart.setBaudRate(115200);
+   uart.writeStr("ASUS Tinker Board 3N");
+   String read = uart.readStr(6);
+   Log.d(TAG, "uart4 read: " + read);
+   ```
+
+-- ADC
+
+   ```
+   import mraa.*;
+
+   Aio aio6 = new Aio(TinkerBoard3NADC.TINKERBOARD_3N_ADC6.swigValue());
+   float vin_6 = aio6.readFloat();
+   Log.d(TAG, "adc6 read: " + String.valueOf(vin_6));
+   ```
 
 &nbsp;
