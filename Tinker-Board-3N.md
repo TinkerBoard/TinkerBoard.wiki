@@ -1230,6 +1230,11 @@ https://en.wikipedia.org/wiki/SocketCAN
 
 ### 3.4.1 Pin mapping
 
+* Hardware mapping
+
+![14pin_mapping](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/48f72bff-ecbb-494b-bfb2-d54e760fc324)
+
+
 &nbsp;
 
 ### 3.4.2 MRAA library for android
