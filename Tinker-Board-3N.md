@@ -1375,7 +1375,7 @@ https://en.wikipedia.org/wiki/SocketCAN
 
 &nbsp;
 
-### 3.4.3 MRAA library for android
+### 3.4.3 MRAA library for Android
 
 * Android Archive file for the IO interface of 14 pins on ASUS Tinker Board 3N
 
