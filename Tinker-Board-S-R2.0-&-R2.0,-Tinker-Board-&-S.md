@@ -571,6 +571,32 @@ This is a sample for the RTC clock, to set the applications will automatically r
 
 &nbsp;
 
+## 1.14 How to collect log
+
+* **For Debian OS**
+
+1. Open Terminal and text the following command:
+
+   ````
+   $ sudo tar -cvf /home/linaro/Desktop/$(date +'%Y%m%d_%H%M')_log.tar /var/log
+   ````
+
+2. Generate the file name like the following example
+
+   ````
+   $ ls ~/Desktop/
+
+   20230908_0313_log.tar
+   ````
+
+3. Uncompress the tar
+
+   ````
+   tar -xvf 20230908_0313_log.tar
+   ````
+
+&nbsp;
+
 # 2. Android Development
 
 ## 2.1 Build image
