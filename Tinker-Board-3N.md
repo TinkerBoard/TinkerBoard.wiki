@@ -3,7 +3,7 @@
 ## 1.1 Build image
 
 * Source code:    
-   https://github.com/TinkerBoard3N/kernel (Debian)
+   https://github.com/TinkerBoard/rockchip-linux-kernel/tree/linux5.10-rk356x (Debian)
 
 ### 1.1.1 Kernel 5.10  
   
