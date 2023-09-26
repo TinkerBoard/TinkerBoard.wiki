@@ -1038,7 +1038,7 @@ https://developer.android.com/studio/command-line/logcat
 
    ![圖片2](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/fbf939a2-aff4-4f0d-8dbd-c4d2091bb0ae)
 
-1. Connect Tinker Board 3N to PC with a USB serial cable
+1. Using a cable (pitch 2.0mm (female) to pitch 2.54mm (male)) and a USB console cable to connect Tinker Board 3N and PC.
 
 2. On PC, open Putty and select Serial. 
 
