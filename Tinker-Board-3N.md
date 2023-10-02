@@ -162,9 +162,9 @@
 
    2. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the micro SD card using a third-party ISO software, such as Etcher.
 
-   3. Insert the SD card to Tinker Board 3 -> Keep SPINOR flash jumper and EMMC pin **(Right)**.
+   3. Insert the SD card to Tinker Board 3 -> Keep MASK2 jumper and MASK1 **(Left)**.
 
-   ![圖片4](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/0c8f6c69-e104-41a8-aac7-d66d0c14f8d0)
+    ![3Nflash](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/276d532c-5f99-4381-9b1c-c5820a976754)
 
    4. Connect the Tinker Board 3N to a PC using a USB Type-C® cable.
  
