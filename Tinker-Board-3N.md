@@ -139,7 +139,7 @@
 
    **2. Flash emmc by SPINOR flash UMS mode**
 
-   1. Remove MASK2 jumper and MASK1 **(Left)** -> connect type c usb to pc -> Power on the device
+   1. **Remove** MASK2 jumper and MASK1 **(Left)** -> connect type c usb to pc -> Power on the device
 
    2. Connect the Tinker Board 3N to a PC using a USB Type-C® cable.
 
