@@ -28,6 +28,16 @@ Recommended circuits:
 
 &nbsp; 
 
+## 1.2 FAN control
+
+**Control GPIO4_D6 the high speed or low speed by software**
+
+1. High speed setting on FAN_SPD_CTRL
+
+
+
+&nbsp; 
+
 # 2. Others
 
 ## 2.1 ASUS IoT API
