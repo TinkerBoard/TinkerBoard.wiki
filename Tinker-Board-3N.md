@@ -139,9 +139,7 @@
 
    **2. Flash emmc by SPINOR flash UMS mode**
 
-   1. Remove SPINOR flash jumper and EMMC pin **(Right)** -> connect type c usb to pc -> Power on the device
-
-   ![圖片2](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/2e98af3c-81cb-477a-a7f1-0c18e7190bf2)
+   1. Remove MASK2 jumper and MASK1 **(Left)** -> connect type c usb to pc -> Power on the device
 
    2. Connect the Tinker Board 3N to a PC using a USB Type-C® cable.
 
@@ -151,9 +149,9 @@
 
    5. After the TinkerOS image is successfully burned, disconnect all cables from the Tinker Board 3N.
 
-   6. Insert the SPINOR flash jumper and EMMC pin **(Right)**
-
-   ![圖片3](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/8ae005be-ad17-4614-87f5-4cc9801b57c2)
+   6. Insert the MASK2 jumper and MASK1 **(Left)**
+   
+   ![3Nflash](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/c837b8f3-d2a3-40e0-ba3d-99c274cb40d3)
 
    7. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board 3N to boot up.
 
