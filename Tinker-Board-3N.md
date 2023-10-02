@@ -806,9 +806,9 @@ This is a sample for the RTC clock, to set the applications will automatically r
 
    5. After the TinkerOS image is successfully burned, disconnect all cables from the Tinker Board 3N.
 
-   6. Insert the SPINOR flash jumper and EMMC pin **(Right)**
-
-   ![圖片3](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/8ae005be-ad17-4614-87f5-4cc9801b57c2)
+   6. Insert the MASK2 jumper and MASK1 **(Left)**
+   
+   ![3Nflash](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/40637eac-54a2-439c-a3c7-12d5096703ff)
 
    7. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board 3N to boot up.
 
@@ -819,9 +819,9 @@ This is a sample for the RTC clock, to set the applications will automatically r
 
    2. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the micro SD card using a third-party ISO software, such as Etcher.
 
-   3. Insert the SD card to Tinker Board 3 -> Keep SPINOR flash jumper and EMMC pin **(Right)**.
+   3. Insert the SD card to Tinker Board 3 -> Keep MASK2 jumper and MASK1 **(Left)**.
 
-   ![圖片4](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/0c8f6c69-e104-41a8-aac7-d66d0c14f8d0)
+   ![3Nflash](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/1e5e2420-e795-454b-88ec-820ee04e6797)
 
    4. Connect the Tinker Board 3N to a PC using a USB Type-C® cable.
  
