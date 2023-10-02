@@ -779,10 +779,10 @@ This is a sample for the RTC clock, to set the applications will automatically r
 
    **1. Flash emmc by emmc UMS mode**
    
-   1. Keep SPINOR flash jumper and EMMC pin **(Right)** -> connect type c usb to pc -> Power on the device
+   1. Keep MASK2 jumper and MASK1 **(Left)** -> connect type c usb to pc -> Power on the device
 
-   ![圖片1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/d6967861-2ed7-4814-93ff-40e83fe0d0fa)
-
+   ![3Nflash](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/6694089d-26c7-4c3f-8179-4a0fc4848df2)
+   
    2. Connect the Tinker Board 3N to a PC using a USB Type-C® cable.
    
    3. Connect the power adapter to the Tinker Board 3N.
@@ -794,13 +794,10 @@ This is a sample for the RTC clock, to set the applications will automatically r
    6. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board 3N to boot up.
 
 
-
    **2. Flash emmc by SPINOR flash UMS mode**
 
-   1. Remove SPINOR flash jumper and EMMC pin **(Right)** -> connect type c usb to pc -> Power on the device
-
-   ![圖片2](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/2e98af3c-81cb-477a-a7f1-0c18e7190bf2)
-
+   1. **Remove** MASK2 jumper and MASK1 **(Left)** -> connect type c usb to pc -> Power on the device
+   
    2. Connect the Tinker Board 3N to a PC using a USB Type-C® cable.
 
    3. Connect the power adapter to the Tinker Board 3N.
