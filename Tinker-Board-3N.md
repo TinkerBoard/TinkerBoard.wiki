@@ -1078,12 +1078,19 @@ mipi2lvds2_AM1280800P2TZQW, mipi2lvds2_G185XW01, mipi2lvds2_G240HVT01
 * ***Power Management:** users can scale the CPU and GPU frequency in order to either save power or enhance improvement. Below are the supported options of power policies:*
 
    CPU: 
+
 	Governor: conservative, ondemand, userspace, powersave, interactive, performance, schedutil
 	Core Frequency: 408000, 600000, 816000, 1104000, 1416000, 1608000, 1800000,1992000
    
    GPU:
+
 	Governor: rknpu_ondemand, dmc_ondemand, vdec2_ondemand, venc_ondemand, userspace,  powersave, performance, simple_ondemand
 
+   ![圖片7](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/a409acec-2de2-4188-bb82-d08aa0ed7c64)
+
+   ![圖片8](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/2573bd03-4f14-4aad-b826-29c55d34493f)
+
+   *Note: Changes will not take effect immediately, please reboot the board each time after changes are made.*
 
 
 &nbsp;
