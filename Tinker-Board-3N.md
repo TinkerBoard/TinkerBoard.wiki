@@ -1075,6 +1075,16 @@ mipi2lvds2_AM1280800P2TZQW, mipi2lvds2_G185XW01, mipi2lvds2_G240HVT01
 
    *Note: Changes will not take effect immediately, please reboot the board each time after changes are made.*
 
+* ***Power Management:** users can scale the CPU and GPU frequency in order to either save power or enhance improvement. Below are the supported options of power policies:*
+
+   CPU: 
+	Governor: conservative, ondemand, userspace, powersave, interactive, performance, schedutil
+	Core Frequency: 408000, 600000, 816000, 1104000, 1416000, 1608000, 1800000,1992000
+   
+   GPU:
+	Governor: rknpu_ondemand, dmc_ondemand, vdec2_ondemand, venc_ondemand, userspace,  powersave, performance, simple_ondemand
+
+
 
 &nbsp;
 
