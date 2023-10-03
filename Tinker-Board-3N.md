@@ -1039,7 +1039,7 @@ Tinker Config is built-in and can be found in the app list.
 
 **Features**
 
-*Interfaces: allows users to configure functions for 14 pin GPIO header. The complete GPIO config table can be found on [Github wiki](https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2-series). Below are the supported functions:*
+***Interfaces:** allows users to configure functions for 14 pin GPIO header. The complete GPIO config table can be found on [Github wiki](https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2-series). Below are the supported functions:*
 
 >UART Settings: UART4, UART9
 
@@ -1058,6 +1058,18 @@ Reset the all functions to default setting icon:
 ![15](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/6b7ca21c-782e-41ef-85b5-4cffdb2f454c)
 
 *Note: Changes will not take effect immediately, please reboot the board each time after changes are made.*
+
+
+***Linux Kernel Devicetree Overlays:** For LVDS and EDP panel support to change configuration.*
+
+Device tree blob (DTB) supported include: edp_G156HAB02, mipi2lvds2_G156BGE-L01, mipi2lvds2_G215HAN01, mipi2lvds2_LM215WF3-SLN1, 
+mipi2lvds2_AM1280800P2TZQW, mipi2lvds2_G185XW01, mipi2lvds2_G240HVT01
+
+![16](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/bf5a931c-0132-4d80-91f5-feea7e870fe7)
+
+*Note: Changes will not take effect immediately, please reboot the board each time after changes are made.*
+
+***Application Whitelisting:** allows users to prevent running applications being terminated when out of memory (OOM) occurred. Applications ticked in the Whitelist will be allowed running when OOM.*
 
 &nbsp;
 
