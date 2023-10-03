@@ -1042,9 +1042,13 @@ Tinker Config is built-in and can be found in the app list.
 *Interfaces: allows users to configure functions for 14 pin GPIO header. The complete GPIO config table can be found on [Github wiki](https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2-series). Below are the supported functions:*
 
 >UART Settings: UART4, UART9
+
 >I2C Settings: I2C5
+
 >AUDIO Settings: I2S3_2CH, SPDIF_8CH
+
 >SPI Settings: SPI3
+
 >PWM Settings: PWM12, PWM13, PWM14, PWM15
 
 
