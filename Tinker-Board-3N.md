@@ -1019,6 +1019,17 @@ https://developer.android.com/studio/command-line/logcat
 
 &nbsp;
 
+## 2.6 Tinker config application
+
+**Introduction**
+
+Tinker Config is an Android-based application that offers flexibility and an easy way to configure I/O interfaces on 14pin header, LVDS/EDP connectors as well as Linux kernel Devicetree overlays while using Tinker Board 3N. 
+
+![12](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/7835d49e-0810-4c3b-8729-4ae00f3512ef)
+
+
+&nbsp;
+
 # 3. Hardware Guide
 
 ## 3.1 How to set a serial port console log
