@@ -1060,16 +1060,21 @@ Tinker Config is built-in and can be found in the app list.
    *Note: Changes will not take effect immediately, please reboot the board each time after changes are made.*
 
 
-***Linux Kernel Devicetree Overlays:** For LVDS and EDP panel support to change configuration.*
+* ***Linux Kernel Devicetree Overlays:** For LVDS and EDP panel support to change configuration.*
 
-Device tree blob (DTB) supported include: edp_G156HAB02, mipi2lvds2_G156BGE-L01, mipi2lvds2_G215HAN01, mipi2lvds2_LM215WF3-SLN1, 
+   Device tree blob (DTB) supported include: edp_G156HAB02, mipi2lvds2_G156BGE-L01, mipi2lvds2_G215HAN01, mipi2lvds2_LM215WF3-SLN1, 
 mipi2lvds2_AM1280800P2TZQW, mipi2lvds2_G185XW01, mipi2lvds2_G240HVT01
 
-![16](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/bf5a931c-0132-4d80-91f5-feea7e870fe7)
+   ![16](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/bf5a931c-0132-4d80-91f5-feea7e870fe7)
 
-*Note: Changes will not take effect immediately, please reboot the board each time after changes are made.*
+   *Note: Changes will not take effect immediately, please reboot the board each time after changes are made.*
 
-***Application Whitelisting:** allows users to prevent running applications being terminated when out of memory (OOM) occurred. Applications ticked in the Whitelist will be allowed running when OOM.*
+* ***Application Whitelisting:** allows users to prevent running applications being terminated when out of memory (OOM) occurred. Applications ticked in the Whitelist will be allowed running when OOM.*
+
+   ![圖片6](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/c7217541-5c1c-4ad1-bfb2-99b540dd0524)
+
+   *Note: Changes will not take effect immediately, please reboot the board each time after changes are made.*
+
 
 &nbsp;
 
