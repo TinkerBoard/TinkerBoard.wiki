@@ -1093,6 +1093,20 @@ mipi2lvds2_AM1280800P2TZQW, mipi2lvds2_G185XW01, mipi2lvds2_G240HVT01
    *Note: Changes will not take effect immediately, please reboot the board each time after changes are made.*
 
 
+* ***Boot Logo:** This feature allows user to change the image shown when the board is booting.*
+
+   Select an image (size limit: 233k pixels / 700KB), click “Change image“, and click “Apply”.
+
+   ![22](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/27722fc3-5000-4693-9533-986b7f27eb46)
+
+   ![33](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/c0d313aa-ce50-4f95-8d96-30101dc881ae)
+
+   Reboot to make the change take effect.
+
+   ![34](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/cf16eb2a-8b3b-492b-99ae-100d693b8628)
+
+   The boot image change stays even when the board is reset to factory settings. Please wipe and re-flash the OS image to change boot logo back to default settings.
+
 &nbsp;
 
 # 3. Hardware Guide
