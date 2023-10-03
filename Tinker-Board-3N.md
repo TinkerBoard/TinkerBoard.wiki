@@ -1041,23 +1041,23 @@ Tinker Config is built-in and can be found in the app list.
 
 * ***Interfaces:** allows users to configure functions for 14 pin GPIO header. The complete GPIO config table can be found on [Github wiki](https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2-series). Below are the supported functions:*
 
->UART Settings: UART4, UART9
+   >UART Settings: UART4, UART9
 
->I2C Settings: I2C5
+   >I2C Settings: I2C5
 
->AUDIO Settings: I2S3_2CH, SPDIF_8CH
+   >AUDIO Settings: I2S3_2CH, SPDIF_8CH
 
->SPI Settings: SPI3
+   >SPI Settings: SPI3
 
->PWM Settings: PWM12, PWM13, PWM14, PWM15
+   >PWM Settings: PWM12, PWM13, PWM14, PWM15
 
-![14](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/a86a3cfe-e882-4da1-89c2-84da9d81a08f)
+   ![14](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/a86a3cfe-e882-4da1-89c2-84da9d81a08f)
 
-Reset the all functions to default setting icon:
+   Reset the all functions to default setting icon:
 
-![15](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/6b7ca21c-782e-41ef-85b5-4cffdb2f454c)
+   ![15](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/6b7ca21c-782e-41ef-85b5-4cffdb2f454c)
 
-*Note: Changes will not take effect immediately, please reboot the board each time after changes are made.*
+   *Note: Changes will not take effect immediately, please reboot the board each time after changes are made.*
 
 
 ***Linux Kernel Devicetree Overlays:** For LVDS and EDP panel support to change configuration.*
