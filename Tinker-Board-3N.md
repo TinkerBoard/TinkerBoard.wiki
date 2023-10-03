@@ -1039,7 +1039,7 @@ Tinker Config is built-in and can be found in the app list.
 
 **Features**
 
-Interfaces: allows users to configure functions for 14 pin GPIO header. The complete GPIO config table can be found on [Github wiki](https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2-series). Below are the supported functions:
+*Interfaces: allows users to configure functions for 14 pin GPIO header. The complete GPIO config table can be found on [Github wiki](https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#gpio-config-table-for-tinker-board-2-series). Below are the supported functions:*
 
 
 &nbsp;
