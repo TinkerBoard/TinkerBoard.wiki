@@ -4,14 +4,17 @@
 
 **Flash the image released before 2021/8/1**
 
-Please refer to the following web page https://tinker-board.asus.com/doc_er.html#started
+Please refer to the following web page. 
+
+https://tinker-board.asus.com/doc_er.html#started
 
 
 ## 1.2
 
-**Flash the image from versions before 2021/8/1 to versions after 2021/8/1 **
+**Flash the image from versions before 2021/8/1 to versions after 2021/8/1**
 
 Pleaase refer to the following file.
+
 [TinkerEdgeR-Flash Image-UMS mode.pdf](https://github.com/TinkerBoard/TinkerBoard/files/12801859/TinkerEdgeR-Flash.Image-UMS.mode.pdf)
 
 
