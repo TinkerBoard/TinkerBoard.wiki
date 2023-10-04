@@ -2,7 +2,7 @@
 
 ## 1.1 Flash old version image
 
-**Flash image before 2021/8/1**
+**Flash image released before 2021/8/1**
 
 Please refer to the following web page https://tinker-board.asus.com/doc_er.html#started
 
