@@ -1,5 +1,21 @@
 # 1. Flash Image
 
+## 1.1 Flash old version image
+
+**Flash image before 2021/8/1**
+
+Please refer to the following web page https://tinker-board.asus.com/doc_er.html#started
+
+&nbsp;
+
+## 1.2
+
+&nbsp;
+
+## 1.3
+
+&nbsp;
+
 # 2. Hardware Guide
 
 ## 2.1 GPIO Application note
