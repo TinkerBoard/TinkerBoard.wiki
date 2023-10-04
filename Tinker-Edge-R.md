@@ -1,6 +1,8 @@
-# 1. Hardware Guide
+# 1. Flash Image
 
-## 1.1 GPIO Application note
+# 2. Hardware Guide
+
+## 2.1 GPIO Application note
 
 Due to hardware design limitations of certain pins, some designs incorporate level shifters, so there are a few things to keep in mind when using them.
 
@@ -28,7 +30,7 @@ Recommended circuits:
 
 &nbsp; 
 
-## 1.2 FAN control
+## 2.2 FAN control
 
 **Control GPIO4_D6 the high speed or low speed by software**
 
@@ -50,8 +52,8 @@ sudo echo "0" > /sys/class/gpio/gpio158/value
 
 &nbsp; 
 
-# 2. Others
+# 3. Others
 
-## 2.1 ASUS IoT API
+## 3.1 ASUS IoT API
 
 * [ASUS Connectivity Manager Command Line Interface User Manual V1.0](https://tinker-board.asus.com/images/doc/download/Asus_Connectivity_Manager_v1.0_20220208.pdf)
