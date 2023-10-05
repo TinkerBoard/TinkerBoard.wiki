@@ -24,7 +24,7 @@
 
    **Flash the image released after 2021/8/1**
 
-   **Booting  from  onboard  eMMC**
+   ***Booting  from  onboard  eMMC**
 
    > NOTE: Booting from the onboard eMMC is only available for models with eMMC.
 
