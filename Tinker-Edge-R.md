@@ -18,7 +18,39 @@
 
    [TinkerEdgeR-Flash Image-UMS mode.pdf](https://github.com/TinkerBoard/TinkerBoard/files/12801859/TinkerEdgeR-Flash.Image-UMS.mode.pdf)
 
+&nbsp;
 
+3. Flash new version image
+
+   **Flash the image released after 2021/8/1**
+
+   **Booting  from  onboard  eMMC**
+
+   > NOTE: Booting from the onboard eMMC is only available for models with eMMC.
+
+   Requirement:
+
+   • 1 x Type-C® cable with data transfer function
+
+   • 1 x Power supply
+
+   • 1 x Monitor
+
+   • 1 x Keyboard and Mouse set
+
+   Setting Up:
+
+   1. Make sure there is no jumper on the Recovery header. 
+
+   2. Connect the Tinker Edge R to a PC using a Type-C® cable.
+
+   3. Connect the power adapter to the Tinker Edge R.
+
+   4. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download-list.html?product=tinker-edge-r) and burn it into the Tinker Board using a third-party ISO software, such as [balenaEtcher](https://www.balena.io/etcher/).
+
+   5. After the TinkerOS image is successfully burned, disconnect all cables from the Tinker Board.
+
+   6. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board to boot up.
 
 &nbsp;
 
