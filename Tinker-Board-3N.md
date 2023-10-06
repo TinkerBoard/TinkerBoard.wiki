@@ -38,8 +38,13 @@
        
        **Reference: https://docs.docker.com/engine/install/linux-postinstall/**
 
+   2. **Download the source code:**
 
-   2. **Code compiling**  
+   ````
+   $ repo init -u https://github.com/TinkerBoard/rockchip-linux-manifest.git -b linux5.10-rk356x
+   ````
+
+   3. **Code compiling**  
 
       * Go to the directory where you have downloaded the code base and execute the script. This will take a while to install the necessary packages on the host and build the Docker image.
       ````
