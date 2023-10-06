@@ -58,7 +58,7 @@
       your_usernmae@292c696527f6:/source$
       ````
 
-      * You can issue the following command to build all the images for Debian. All the images will be saved in the directory rockdev.
+      * You can issue the following command to build all the images for **Debian**. All the images will be saved in the directory rockdev.
       
       ````
       $ ./build.sh rockchip_rk3568_tinker_board_3n_debain_defconfig
@@ -66,9 +66,15 @@
       ````    
       It will generate a file which named sdcard_full.img and located at [source tree]/rockdev/sdcard_full.img
 
+      * You can issue the following command to build all the images for **Yocto**. All the images will be saved in the directory rockdev.
 
+      ````
+      $ ./build.sh rockchip_rk3568_tinker_board_3n_yocto_defconfig
+      $ ./build.sh
+      ```` 
+      It will generate a file which named sdcard_full.img and located at [source tree]/rockdev/sdcard_full.img
    
-   3. **Compiling u-boot/Kernel/Debian separately**  
+   4. **Compiling u-boot/Kernel/Debian separately**  
 
       * u-boot
       ````
