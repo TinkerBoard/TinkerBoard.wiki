@@ -66,6 +66,7 @@
       ````    
       It will generate a file which named sdcard_full.img and located at [source tree]/rockdev/sdcard_full.img
 
+
       * You can issue the following command to build all the images for **Yocto**. All the images will be saved in the directory rockdev.
 
       ````
@@ -93,6 +94,15 @@
       $ ./build.sh debian
       ````
       It will generate a file which named linaro-rootfs.img and located at [source tree]/debian/linaro-rootfs.img
+
+
+     * Yocto
+
+     ````
+     $ ./build.sh yocto
+     ````
+
+     It will generate a file which named linaro-rootfs.img and located at [source tree]/ yocto/build/latest/rootfs.img
 
 &nbsp;
 
