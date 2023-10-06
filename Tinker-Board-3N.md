@@ -38,11 +38,15 @@
        
        **Reference: https://docs.docker.com/engine/install/linux-postinstall/**
 
+&nbsp;
+
    2. **Download the source code:**
 
    ````
    $ repo init -u https://github.com/TinkerBoard/rockchip-linux-manifest.git -b linux5.10-rk356x
    ````
+
+&nbsp;
 
    3. **Code compiling**  
 
@@ -75,6 +79,8 @@
       $ ./build.sh
       ```` 
       It will generate a file which named sdcard_full.img and located at [source tree]/rockdev/sdcard_full.img
+
+&nbsp;
    
    4. **Compiling u-boot/Kernel/Debian separately**  
 
@@ -96,6 +102,7 @@
       ````
       It will generate a file which named linaro-rootfs.img and located at [source tree]/debian/linaro-rootfs.img
 
+&nbsp;
 
       * Yocto
 
