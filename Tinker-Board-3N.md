@@ -101,14 +101,12 @@
       ````
       It will generate a file which named linaro-rootfs.img and located at [source tree]/debian/linaro-rootfs.img
 
-   &nbsp;
+      &nbsp;
 
       * Yocto
-
       ````
       $ ./build.sh yocto
       ````
-
       It will generate a file which named linaro-rootfs.img and located at [source tree]/ yocto/build/latest/rootfs.img
 
 &nbsp;
