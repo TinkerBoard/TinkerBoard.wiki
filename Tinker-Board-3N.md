@@ -108,6 +108,7 @@
       ````
       $ ./build.sh yocto
       ````
+
       It will generate a file which named linaro-rootfs.img and located at [source tree]/ yocto/build/latest/rootfs.img
 
 &nbsp;
