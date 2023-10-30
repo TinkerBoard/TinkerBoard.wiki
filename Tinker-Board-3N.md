@@ -722,17 +722,17 @@ This is a sample for the RTC clock, to set the applications will automatically r
    Run repo init to get the latest version of Repo with its most recent bug fixes. You must specify a URL for the manifest, which specifies where the various repositories included in the Android source are placed within your working directory. For different projects, you must also specify the manifest branch or revision with option "-b REVISION".
 
    ````
-   repo init -u https://github.com/TinkerBoard3N-Android/manifest.git -b REVISION
+  repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b REVISION
    ````
 
    Optionally, you can also specify the initial manifest file with the option "-m NAME.xml" for the specific release for that project.
    ````
-   repo init -u https://github.com/TinkerBoard3N-Android/manifest.git -b REVISION -m NAME.xml
+   repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b REVISION -m NAME.xml
    ````
 
    * **Android 12**
    ````
-   repo init -u https://github.com/TinkerBoard3N-Android/manifest.git -b android12-rockchip
+   repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android12-rockchip
    ````
 
 **4. Download the Android source tree**
