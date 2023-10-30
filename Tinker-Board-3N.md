@@ -711,9 +711,6 @@ This is a sample for the RTC clock, to set the applications will automatically r
 
 ## 2.1 Build image
 
-* Source code:    
-   https://github.com/TinkerBoard3N-Android/kernel (Debian)
-
 **1. Establish a build environment**   
    Please refer to [Install Docker Engine](https://docs.docker.com/engine/install/) to install Docker engine.
 
