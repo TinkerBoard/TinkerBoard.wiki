@@ -1821,7 +1821,10 @@ Tinker Board 3N have emmc and SPINOR flash versions
 
 * **Tools and driver Requirement:** 
 
-Unzip the [RKDevTool_Release_v2.96.zip](http://redmine.corpnet.asus/attachments/download/3934/RKDevTool_Release_v2.96.zip) and install windows usb driver [DriverAssitant_v5.12.zip](http://redmine.corpnet.asus/attachments/download/4023/DriverAssitant_v5.12.zip)
+Unzip the
+[RKDevTool_Release_v2.96.zip](https://github.com/TinkerBoard/TinkerBoard/files/13791810/RKDevTool_Release_v2.96.zip)
+  and install windows usb driver 
+[DriverAssitant_v5.12.zip](https://github.com/TinkerBoard/TinkerBoard/files/13791817/DriverAssitant_v5.12.zip)
 
 
 &nbsp;
