@@ -1883,7 +1883,7 @@ b. Erase the SPINOR flash by uboot command and reboot to Maskrom mode
 &nbsp;
 
 
-### 3.4.1 Flash the Recovry image to EMMC by RKDevTool
+### 3.4.3 Flash the Recovry image to EMMC by RKDevTool
 
 * **OS Requirement:** 
 
