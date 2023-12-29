@@ -1769,13 +1769,43 @@ Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
 
 4. Boot Debian system. Use the following command to flash SPINOR flash
 
-   a. Install the mtd-utils tool for SPINOR flash and copy recovery_spi.sh to Desktop.
+   a. Install the mtd-utils tool for SPINOR flash and **copy recovery_spi.sh to Desktop**.
    [recovery_spi.zip](https://github.com/TinkerBoard/TinkerBoard/files/13791745/recovery_spi.zip)
-
 
    ```
    $ sudo apt-get update;sudo apt-get install mtd-utils
    ```
+
+   b. Copy the SPINOR-Tinker_Board_3N-Debian-Bullseye-v1.0.14-20231129-release-Recovery.zip and unzip img to Desktop
+
+   ```
+   $ unzip SPINOR-Tinker_Board_3N-Debian-Bullseye-v1.0.14-20231129-release-Recovery.zip
+   ```
+
+   c. Run the **recovery_spi.sh** to SPINOR flash
+
+   ```
+   $ chmod a+x [recovery_spi.sh](http://redmine.corpnet.asus/attachments/download/5184/recovery_spi.sh);sh recovery_spi.sh
+
+   root@linaro-alip:/home/linaro/Desktop# ./recovery_spi.sh
+   mtdblock0    31:0    0   16M  0 disk
+   Erase SPI Flash
+   Erased 16777216 bytes from address 0x00000000 in flash
+   Flash SPINOR-Tinker_Board_3N-Debian-Bullseye-v1.0.14-20231129-release-Recovery.img to SPI Flash
+   24576+0 records in
+   24576+0 records out
+   12582912 bytes (13 MB, 12 MiB) copied, 268.857 s, 46.8 kB/s
+   24576+0 records in
+   24576+0 records out
+   12582912 bytes (13 MB, 12 MiB) copied, 1.07753 s, 11.7 MB/s
+   Recovery PASS
+   ```
+
+   d. Power off the device
+
+5. Remove the SDcard -> Insert the USB type C -> Insert the DC adaptor
+
+6. Enter the UMS mode by SPINOR flash uboot.
 
 &nbsp;
 
