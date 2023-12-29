@@ -1757,3 +1757,11 @@ Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
 ### 3.4.1 Flash the Recovry image to spinor flash by sdcard
 
 &nbsp;
+
+### 3.4.2 Flash the Recovry image to spinor flash by RKDevTool
+
+&nbsp;
+
+### 3.4.1 Flash the Recovry image to EMMC by RKDevTool
+
+&nbsp;
