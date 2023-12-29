@@ -1761,7 +1761,19 @@ Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
 
 2. Get the SDcard to boot Debian system.
 
-Debian image liink: https://tinker-board.asus.com/download-list.html?product=tinker-board-3n
+   Debian image liink: https://tinker-board.asus.com/download-list.html?product=tinker-board-3n
+
+3. Remove the SPINOR flash jumper
+   
+   ![sku2-onspinor-onemmc_3](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/d31e90e2-8b15-4dd3-98c1-89a0ef78446a)
+
+4. Boot Debian system. Use the following command to flash SPINOR flash
+
+   a. Install the mtd-utils tool for SPINOR flash and copy [recovery_spi.sh](http://redmine.corpnet.asus/attachments/download/5184/recovery_spi.sh) to Desktop
+
+   ```
+   $ sudo apt-get update;sudo apt-get install mtd-utils
+   ```
 
 &nbsp;
 
