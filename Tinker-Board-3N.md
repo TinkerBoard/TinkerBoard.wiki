@@ -1751,3 +1751,9 @@ Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
    ```
 
 &nbsp;
+
+## 3.4 How to flash a recovery image
+
+### 3.4.1 Flash the Recovry image to spinor flash by sdcard
+
+&nbsp;
