@@ -1811,6 +1811,19 @@ Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
 
 ### 3.4.2 Flash the Recovry image to spinor flash by RKDevTool
 
+* **OS Requirement:** 
+
+Windows 10 or later
+
+* **Hardwares Requirement:** 
+
+Tinker Board 3N have emmc and SPINOR flash versions
+
+* **Tools and driver Requirement:** 
+
+Unzip the [RKDevTool_Release_v2.96.zip](http://redmine.corpnet.asus/attachments/download/3934/RKDevTool_Release_v2.96.zip) and install windows usb driver [DriverAssitant_v5.12.zip](http://redmine.corpnet.asus/attachments/download/4023/DriverAssitant_v5.12.zip)
+
+
 &nbsp;
 
 ### 3.4.1 Flash the Recovry image to EMMC by RKDevTool
