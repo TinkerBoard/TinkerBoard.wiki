@@ -1769,8 +1769,8 @@ Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
 
 4. Boot Debian system. Use the following command to flash SPINOR flash
 
-   a. Install the mtd-utils tool for SPINOR flash and copy recovery_spi.sh to Desktop
-[recovery_spi.zip](https://github.com/TinkerBoard/TinkerBoard/files/13791745/recovery_spi.zip)
+   a. Install the mtd-utils tool for SPINOR flash and copy recovery_spi.sh to Desktop.
+   [recovery_spi.zip](https://github.com/TinkerBoard/TinkerBoard/files/13791745/recovery_spi.zip)
 
 
    ```
