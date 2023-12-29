@@ -901,7 +901,7 @@ https://developer.android.com/studio/command-line/logcat
 
    <img width="494" alt="3" src="https://github.com/TinkerBoard/TinkerBoard/assets/97945168/1494e854-e9ae-4e7c-bf9b-bb8a3b9109f1">
 
-   **NOTE:** There is a quick way. Please see Section 6
+   **Note:** There is a quick way. Please see Section 6
 
 2. Set the configuration of logs
 
@@ -1169,7 +1169,7 @@ https://en.wikipedia.org/wiki/SocketCAN
 
    Please use the bellowing command with **root privilege by “sudo su” command in Debian and “adb root” in Android**
 
-   **NOTE:** The testing files: can_loopback.sh, can_tx.sh, can_rx.sh
+   **Note:** The testing files: can_loopback.sh, can_tx.sh, can_rx.sh
 
    [CAN_test_scripts.zip](https://github.com/TinkerBoard/TinkerBoard/files/12416188/CAN_test_scripts.zip)
 
@@ -1217,7 +1217,7 @@ https://en.wikipedia.org/wiki/SocketCAN
 
 **stty loopback: https://gist.github.com/midnight-wonderer/781facfe2fb6ee108a0e**
 
-**NOTE:**
+**Note:**
 
 [switch_com3_protocol.zip](https://github.com/TinkerBoard/TinkerBoard/files/12416368/switch_com3_protocol.zip)
 
@@ -1845,6 +1845,40 @@ Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
 
    ![升級固件1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/e795fd94-03e3-4cbd-b0ed-32307527ea85)
 
+6. Flash the the **Tinker_Board_3N-Debian-Bullseye-v1.0.14-20231129-release-Recovery-rktools.img** to SPINOR by "升級"
+
+**Note**
+
+If can't update the **Tinker_Board_3N-Debian-Bullseye-v1.0.14-20231129-release-Recovery-rktools.img** to SPINOR flash, need to erase the SPINOR flash by the following command
+
+a. Enter the uboot console by uart console port
+
+   ```
+   Bootdev(atags): mtd 2
+   GUID Partition Table Header signature is wrong: 0xA9425BF5A94153F3 != 0x5452415020494645
+   *** ERROR: Can't write GPT header ***
+   Backup GPT repair fail!
+   PartType: EFI
+   ...
+   Device 0: unknown device
+   No ethernet found.
+   missing environment variable: pxeuuid
+   ...
+   Retrieving file: pxelinux.cfg/default
+   No ethernet found.
+   Config file not found
+   No ethernet found.
+   No ethernet found.
+   =>
+   ```
+
+b. Erase the SPINOR flash by uboot command and reboot to Maskrom mode
+
+   ```
+   => mtd erase nor0
+   Erasing 0x00000000 ... 0x01ffffff (8192 eraseblock(s))
+   => rbrom
+   ```
 
 &nbsp;
 
