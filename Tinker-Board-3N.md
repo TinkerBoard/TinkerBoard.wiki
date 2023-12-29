@@ -1826,7 +1826,7 @@ Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
   and install windows usb driver 
 [DriverAssitant_v5.12.zip](https://github.com/TinkerBoard/TinkerBoard/files/13791817/DriverAssitant_v5.12.zip)
 
-1.  Find the recovery image
+1.  Get the recovery image
    [Tinker_Board_3N-Debian-Bullseye-v1.0.14-20231129-release-Recovery-rktools.zip](https://github.com/TinkerBoard/TinkerBoard/files/13791823/Tinker_Board_3N-Debian-Bullseye-v1.0.14-20231129-release-Recovery-rktools.zip)
 
 2. Short the SPINOR flash pin and EMMC pin **(left)** -> connect type c usb to pc -> Power on the device
@@ -1884,5 +1884,39 @@ b. Erase the SPINOR flash by uboot command and reboot to Maskrom mode
 
 
 ### 3.4.1 Flash the Recovry image to EMMC by RKDevTool
+
+* **OS Requirement:** 
+
+   Windows 10 or later
+
+* **Hardwares Requirement:** 
+
+   Tinker Board 3N have emmc and SPINOR flash versions
+
+* **Tools and driver Requirement:** 
+
+   Unzip the
+[RKDevTool_Release_v2.96.zip](https://github.com/TinkerBoard/TinkerBoard/files/13791810/RKDevTool_Release_v2.96.zip)
+  and install windows usb driver 
+[DriverAssitant_v5.12.zip](https://github.com/TinkerBoard/TinkerBoard/files/13791817/DriverAssitant_v5.12.zip)
+
+1. Get the recovery image
+   [Tinker_Board_3N-Debian-Bullseye-v1.0.14-20231129-release-Recovery-rktools.zip](https://github.com/TinkerBoard/TinkerBoard/files/13791823/Tinker_Board_3N-Debian-Bullseye-v1.0.14-20231129-release-Recovery-rktools.zip)
+
+2. Short the SPINOR flash pin and EMMC pin **(left)** -> connect type c usb to pc -> Power on the device
+
+   ![sku2-offspinor-offemmc1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/5e1a0348-e507-44be-a48d-1972c31d373a)
+
+3. Open the RKDevTool.exe and then you can see the **maskrom** mode
+
+   ![flashimage9](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/d753f56e-fcbe-4f7b-9f56-55caa1c52487)
+
+4. Change the EMMC switch to **right**.
+
+5.  Flash the **Tinker_Board_3N-Debian-Bullseye-v1.0.14-20231129-release-Recovery-rktools.img** to EMMC device by "升及固件" --> Select "固件" --> show the **Tinker_Board_3N-Debian-Bullseye-v1.0.14-20231129-release-Recovery-rktools.img** path
+
+   ![升級固件1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/e795fd94-03e3-4cbd-b0ed-32307527ea85)
+
+6. Flash the the **Tinker_Board_3N-Debian-Bullseye-v1.0.14-20231129-release-Recovery-rktools.img** to EMMC by "升級"
 
 &nbsp;
