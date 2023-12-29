@@ -1756,6 +1756,13 @@ Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
 
 ### 3.4.1 Flash the Recovry image to spinor flash by sdcard
 
+1. Get the SPINOR flash image.
+[SPINOR-Tinker_Board_3N-Debian-Bullseye-v1.0.14-20231129-release-Recovery.zip](https://github.com/TinkerBoard/TinkerBoard/files/13791675/SPINOR-Tinker_Board_3N-Debian-Bullseye-v1.0.14-20231129-release-Recovery.zip)
+
+2. Get the SDcard to boot Debian system.
+
+Debian image liink: https://tinker-board.asus.com/download-list.html?product=tinker-board-3n
+
 &nbsp;
 
 ### 3.4.2 Flash the Recovry image to spinor flash by RKDevTool
