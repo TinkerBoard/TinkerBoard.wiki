@@ -2250,8 +2250,11 @@ The IO mapping can be found at: https://github.com/TinkerBoard/TinkerBoard/wiki/
 Android Archive file for the IO interface of 40 pin on ASUS Tinker Board 2: 
 [mraa-2.2.0.zip](https://github.com/TinkerBoard/TinkerBoard/files/8113275/mraa-2.2.0.zip)
 
-The Sample codes of Mraa API for Tinker Board 2:
+Sample codes of Mraa API for Tinker Board 2:
 [Android-MraaDemo_tinkerboard2.zip](https://github.com/TinkerBoard/TinkerBoard/files/8113283/Android-MraaDemo_tinkerboard2.zip)
+
+****If the error` [java.lang.UnsatisfiedLinkError: dlopen failed: library "libmraajava.so" not found]` presents, please download and have a look at the sample code for reference****
+
 
 The apk of Mraa API for Tinker Board 2:
 [Android-MraaDemo_tinkerboard2_APK.zip](https://github.com/TinkerBoard/TinkerBoard/files/8113319/Android-MraaDemo_tinkerboard2_APK.zip)
