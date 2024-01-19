@@ -389,7 +389,9 @@ as shown below:
 
 4. Execute the following command on the ubuntu server:
 
-    `./bmpconvert logo.bmp`
+   ````
+   ./bmpconvert logo.bmp
+   ````
 
 5. You will see the following message after the command is successful
 
@@ -401,7 +403,9 @@ as shown below:
 
 7. Execute command to flash logo.bmp into splash partition
 
-    `fastboot flash splash logo.bmp`
+   ````
+   fastboot flash splash logo.bmp
+   ````
 
 &nbsp;
 
