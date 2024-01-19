@@ -1026,13 +1026,17 @@ Please visit Android's official website for more information: https://developer.
 
 For Logcat:
 
-`$ adb logcat > logcat.txt`
+```
+adb logcat > logcat.txt
+```
 
 Logcat will save as logcat.txt
 
 For Kernel:
 
-`$ adb shell dmesg > kernel.txt`
+```
+adb shell dmesg > kernel.txt
+```
 
 Logcat will save as kernel.txt
 
@@ -1050,7 +1054,9 @@ https://developer.android.com/studio/command-line/logcat
 
 3. Push tinker_2_read_sn.sh to Tinker Board 2/S
 
-    `$ adb push tinker_2_read_sn.sh sdcard/`
+   ```
+   $ adb push tinker_2_read_sn.sh sdcard/
+   ```
 
 4. Read ssn
 
