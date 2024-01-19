@@ -445,7 +445,9 @@ https://manpages.debian.org/buster/dphys-swapfile/dphys-swapfile.8.en.html
 
 1. Open a terminal in full screen mode and run the following command:
 
-    `$ tinker-power-management`
+   ```
+   tinker-power-management
+   ```
 
 2. Adjust CPU or GPU Governor:
 
