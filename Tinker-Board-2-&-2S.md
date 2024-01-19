@@ -247,7 +247,9 @@ Setting Up:
 
 You can execute the following command to get the version of the image:
 
-`$ cat /etc/version`
+````
+$ cat /etc/version
+````
 
 &nbsp;
 
@@ -258,8 +260,10 @@ You can execute the following command to get the version of the image:
 1. Copy [tinker_2_read_sn.zip](https://github.com/TinkerBoard/TinkerBoard/files/8109960/tinker_2_read_sn.zip) file to the device.
 
 2. Unzip tinker_2_read_sn.zip and execute the following command to get the serial number:
-
-    `$ sudo bash tinker_2_read_sn.sh`
+    
+   ````
+   $ sudo bash tinker_2_read_sn.sh
+   ````
 
 &nbsp;
 
