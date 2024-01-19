@@ -631,7 +631,10 @@ https://linuxize.com/post/how-to-install-opencv-on-debian-10/
 
 
    3. Open terminal and go to SoftAP folder, then execute the command line: 
-    ` chmod 755 Enable_SoftAP.sh Disable_SoftAP.sh `
+
+   ````
+   chmod 755 Enable_SoftAP.sh Disable_SoftAP.sh
+   ```` 
 
    4. Enable SoftAP mode：
  
