@@ -705,7 +705,9 @@ Applications can be automatically started in a couple of ways:
 
     a. Edit autostart file
 
-    `$ vim ~/.config/lxsession/LXDE/autostart`
+   ````
+   $ vim ~/.config/lxsession/LXDE/autostart
+   ````
 
     b. Add application name starts with @.
 
