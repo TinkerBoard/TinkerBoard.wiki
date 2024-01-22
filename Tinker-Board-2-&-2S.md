@@ -2793,6 +2793,6 @@ Log.d(TAG, "uart4 read: " + read);
 
 * [ASUS API Programming Guide](https://tinker-board.asus.com/download/Asus_API_Programming_Guide_v1.02_20220223.pdf)
 
-* [ASUS API (Library, Header files, Sample code)](https://tinker-board.asus.com/images/doc/download/asusapi_1.0.0-1_aarch64-linux-gnu.tgz.zip)
+* [ASUS API (Library, Header files, Sample code)](https://tinker-board.asus.com/download/asusapi_1.0.0-1_aarch64-linux-gnu.tgz.zip)
 
 &nbsp;
