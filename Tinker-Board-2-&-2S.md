@@ -117,7 +117,7 @@
       ````
       $ ./docker_builder/docker-builder-run.sh
       ````
-   Once the above is done, you are in the shell of the newly started Docker container as the following. You can start to issue commands as usual.
+      Once the above is done, you are in the shell of the newly started Docker container as the following. You can start to issue commands as usual.
      
    * You can issue the following command to build all the images for **Debian**. All the images will be saved in the directory rockdev.
       
