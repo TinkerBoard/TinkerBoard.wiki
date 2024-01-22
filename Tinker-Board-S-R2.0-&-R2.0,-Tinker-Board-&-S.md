@@ -589,7 +589,7 @@ This is a sample for the RTC clock, to set the applications will automatically r
    20230908_0313_log.tar
    ````
 
-3. Uncompress the tar
+3. Decompress the tar
 
    ````
    tar -xvf 20230908_0313_log.tar
