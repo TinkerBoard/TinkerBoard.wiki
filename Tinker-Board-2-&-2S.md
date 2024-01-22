@@ -113,7 +113,7 @@
 
    1. **Code compiling** 
 
-   * Go to the directory where you have downloaded the code base and execute the script. This will take a while to install the necessary packages on the host and build the Docker image.
+      * Go to the directory where you have downloaded the code base and execute the script. This will take a while to install the necessary packages on the host and build the Docker image.
       ````
       $ ./docker_builder/docker-builder-run.sh
       ````
