@@ -109,6 +109,32 @@
 
 &nbsp;
 
+### 1.1.3 Kernel 5.10  
+
+   1. **Code compiling** 
+
+   * Go to the directory where you have downloaded the code base and execute the script. This will take a while to install the necessary packages on the host and build the Docker image.
+   ````
+   $ ./docker_builder/docker-builder-run.sh
+   ````
+   Once the above is done, you are in the shell of the newly started Docker container as the following. You can start to issue commands as usual.
+     
+   * You can issue the following command to build all the images for **Debian**. All the images will be saved in the directory rockdev.
+      
+   ````
+   $ ./build.sh rockchip_rk3399_tinker_board_2_debian_defconfig
+   $ ./build.sh
+   ````    
+   
+   * You can issue the following command to build all the images for **Yocto**. All the images will be saved in the directory rockdev.
+
+   ````
+   $ ./build.sh rockchip_rk3399_tinker_board_2_yocto_defconfig
+   $ ./build.sh
+   ```` 
+
+   &nbsp;
+
 ## 1.2 Flash image
 
 ### 1.2.1 Boot mode
