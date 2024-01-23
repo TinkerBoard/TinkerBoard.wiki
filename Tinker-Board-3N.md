@@ -353,7 +353,9 @@ Insert microSD card to the Tinker Board S and setting the jumper as Maskrom Mode
 
 4. Execute the following command on the ubuntu server:
 
-    `./bmpconvert logo.bmp`
+    ````
+    ./bmpconvert logo.bmp
+    ````
 
 5. You will see the following message after the command is successful
   
@@ -365,7 +367,9 @@ Insert microSD card to the Tinker Board S and setting the jumper as Maskrom Mode
 
 7. Execute command to flash logo.bmp into splash partition
 
-    `fastboot flash splash logo.bmp`
+   ````
+   fastboot flash splash logo.bmp
+   ````
 
 8. Reboot device
 
