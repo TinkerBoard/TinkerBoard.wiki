@@ -105,7 +105,9 @@ Alternatively, you can also use the command dd. Run the following command, repla
 
 You can execute the following command to get the version of the image:
 
-`$ cat /etc/version`
+````
+$ cat /etc/version
+````
 
 &nbsp;
 
@@ -119,7 +121,9 @@ You can execute the following command to get the version of the image:
     
 2. Unzip tinker_board_read_sn.zip and execute the following command to get the serial number:
 
-    `$ sudo bash tinker_board_read_sn.sh`
+   ````
+   $ sudo bash tinker_board_read_sn.sh
+   ````
 
 &nbsp;
 
