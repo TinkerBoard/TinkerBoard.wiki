@@ -263,7 +263,9 @@ as shown below:
 * **For Debian OS**
 
 Follow along the steps to use eMMC as swap: 
-1. ```sudo mkdir /media/linaro/emmc ```
+1. ```
+   sudo mkdir /media/linaro/emmc 
+   ```
 2. add command line below in  ```sudo vi /etc/fstab```
    ```
    /dev/mmcblk1p1  /media/linaro/emmc           ext4        defaults      1      1 
