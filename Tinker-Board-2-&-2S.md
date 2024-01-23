@@ -1621,7 +1621,9 @@ for (;;)
 
 To run the script run the command:
 
-`sudo gcc -o blink blink.c -lwiringPi`
+```
+sudo gcc -o blink blink.c -lwiringPi
+```
 
 To run the newly compiled led run the command ‘`sudo ./blink`’ 
 
@@ -1637,7 +1639,9 @@ Ps: The ASUS.GPIO for Python library has been installed in Tinker Board 2 series
 
 2. Navigate to folder
 
-`cd /usr/local/share/gpio_lib_python_rk3399`
+```
+cd /usr/local/share/gpio_lib_python_rk3399
+```
 
 3. Install Python GPIO library for Tinker Board 2 series for python and python3
 
@@ -1652,7 +1656,9 @@ sudo python3 setup.py install
 
 There’re few sample codes under this folder
 
-`cd /usr/local/share/gpio_lib_python_rk3399/test`
+```
+cd /usr/local/share/gpio_lib_python_rk3399/test
+```
 
 To check the sample code by ‘`nano forloop.py`’ and you can see the following codes.
 
@@ -1709,7 +1715,9 @@ for counter in range (1, n+1):
 
 To run the python sample code by the following commands:
 
-`sudo python forloop.py`
+```
+sudo python forloop.py
+```
 
 Ps: Please reference the pin value by ‘gpio readall’.
 
