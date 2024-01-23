@@ -1562,15 +1562,21 @@ Ps: The GPIO WiringPi for C library has been installed in Tinker Board 2 series 
 
 1. Navigate to folder
 
-`cd /usr/local/share/gpio_lib_c_rk3399`
+```
+cd /usr/local/share/gpio_lib_c_rk3399
+```
 
 2. Install C GPIO library for Tinker Board 2 series
 
-`sudo ./build`
+```
+sudo ./build
+```
 
 3. Check install success or not
 
-`gpio readall`
+```
+gpio readall
+```
 
 ![Tinker 2S_GPIO](https://user-images.githubusercontent.com/89904531/154948131-d2750741-b174-4a2a-add4-d81e8bfe6945.png)
 
