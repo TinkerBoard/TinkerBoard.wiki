@@ -854,13 +854,17 @@ Please visit Android's official website for more information: https://developer.
 
 For Logcat:
 
-`$ adb logcat > logcat.txt`
+````
+$ adb logcat > logcat.txt
+````
 
 Logcat will save as logcat.txt
 
 For Kernel:
 
-`$ adb shell dmesg > kernel.txt`
+````
+$ adb shell dmesg > kernel.txt
+````
 
 Logcat will save as kernel.txt
 
