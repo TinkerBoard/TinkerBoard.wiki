@@ -1584,7 +1584,9 @@ gpio readall
 
 There’re few sample codes under this folder
 
-`/usr/local/share/gpio_lib_c_rk3399/examples`
+```
+/usr/local/share/gpio_lib_c_rk3399/examples
+```
 
 To make a simple script create a file with ‘nano blink.c’ and input the following code.
 
