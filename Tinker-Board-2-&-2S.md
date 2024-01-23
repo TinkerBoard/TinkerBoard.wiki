@@ -1843,11 +1843,15 @@ int main(int argc, char **argv)
 ```
 1. Compiler sample code by wiringPi library and then get the ds3231 binary file
   
-` $ gcc -o ds3231 ds3231.c -lwiringPi`
+```
+$ gcc -o ds3231 ds3231.c -lwiringPi
+```
 
 2. Execute the ds3231 file to get the RTC time
 
-` $ ./ds3231`
+```
+ $ ./ds3231
+```
 
 .C file of ds3231: https://github.com/TinkerBoard/TinkerBoard/files/8108998/ds3231.zip
 
