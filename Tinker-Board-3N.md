@@ -1151,7 +1151,7 @@ mipi2lvds2_AM1280800P2TZQW, mipi2lvds2_G185XW01, mipi2lvds2_G240HVT01
 
 2. On PC, open Putty and select Serial. 
 
-3. The Serial line can be checked from Windows >Device Manager >Ports (COM & LPT). The speed is 1500000 baud.  
+3. The Serial line can be checked from Windows >Device Manager >Ports (COM & LPT). The speed is **1500000** baud.  
 
    ![圖片3](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/354d70f9-dbec-4144-9386-443961e2aae0)
 
