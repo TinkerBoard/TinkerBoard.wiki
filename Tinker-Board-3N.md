@@ -1149,6 +1149,12 @@ mipi2lvds2_AM1280800P2TZQW, mipi2lvds2_G185XW01, mipi2lvds2_G240HVT01
 
 1. Using a cable (pitch 2.0mm (female) to pitch 2.54mm (male)) and a USB serial cable to connect Tinker Board 3N and PC.
 
+   a. Connect TXD pin on the converter to RX pin on the Debug UART.
+
+   b. Connect RXD pin on the converter to TX pin on the Debug UART.
+
+   c. Connect GND pin on the converter to GND pin on the Debug UART.
+
 2. On PC, open Putty and select Serial. 
 
 3. The Serial line can be checked from Windows >Device Manager >Ports (COM & LPT). The speed is **1500000** baud.  
