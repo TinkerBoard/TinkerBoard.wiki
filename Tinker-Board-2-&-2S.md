@@ -1515,7 +1515,7 @@ Hardware:
 
 2.	On PC, open Putty and select Serial. 
 
-3.	The Serial line can be checked from Windows >Device Manager >Ports (COM & LPT). The speed is 115200 baud.
+3.	The Serial line can be checked from Windows >Device Manager >Ports (COM & LPT). The speed is **115200** baud.
 
 ![TinkerBoard2S_serialportconsole_2](https://user-images.githubusercontent.com/89904531/154972496-06c7b06d-6c68-4793-9126-cfc155e5fdf8.png)
 
