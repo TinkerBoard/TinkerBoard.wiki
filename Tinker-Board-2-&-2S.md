@@ -325,7 +325,7 @@ as shown below:
 Download [tinker_resize.sh](https://www.asuswebstorage.com/navigate/a/#/s/FD7CBE3F82D64941875D2173C7C4CDF14) 
  and dump image from eMMC with dd command:     
    ````
- sudo dd BS=4M if=/dev/mmcblk0p1 of=/path/to/the/tinker_resize.sh    
+ sudo dd bs=4M if=/dev/sdX of=/path/xxx.img    
    ````
  4. Use tinker_resize.sh to reduce image size    
    ````
