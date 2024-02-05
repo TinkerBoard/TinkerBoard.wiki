@@ -333,7 +333,7 @@ as shown below:
  chmod +x tinker_resize.sh
  sudo ./tinker_resize.sh xxx.img
  ```
- The source code of tinker_resize.sh is orgiginated from PiShrink: https://github.com/Drewsif/PiShrink
+ The source code of tinker_resize.sh is originated from PiShrink: https://github.com/Drewsif/PiShrink
 
 &nbsp;
 
