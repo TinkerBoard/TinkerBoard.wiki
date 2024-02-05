@@ -313,13 +313,11 @@ The image can be restored back to the storage (either eMMC or SD card) of the ne
 
 **Instruction:**
 
- 1. Hardware setting: (this hardware step is for Tinker Board S only)  
-Insert microSD card to the Tinker Board S and setting the jumper as Maskrom Mode (It will disable eMMC booting priority and force boot from the microSD card)  
-as shown below:
+ 1. Hardware setting: 
+Connect Tinker Board S to PC via micro-USB 
 
-    ![Tinker_maskrom_mode](https://user-images.githubusercontent.com/89904531/154900689-e52d2583-cae5-400e-9286-42562eff6274.png)
 
- 2. Power on the Tinker Board S and it would boot from microSD card
+ 2. Power on Tinker Board S -- it should be recognized as 'UMS USB device' (in UMS mode)
 
  3. To resize the partitions using tinker_resize shell script:  
 Download [tinker_resize.sh](https://www.asuswebstorage.com/navigate/a/#/s/FD7CBE3F82D64941875D2173C7C4CDF14) 
