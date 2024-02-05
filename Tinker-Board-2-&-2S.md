@@ -321,18 +321,17 @@ as shown below:
 
  2. Power on the Tinker Board S and it would boot from microSD card
 
- 3. To resize the partitions using tinker_resize shell script:
- Download [tinker_resize.sh](https://www.asuswebstorage.com/navigate/a/#/s/FD7CBE3F82D64941875D2173C7C4CDF14) 
- and dump image from eMMC with dd command:
- ```
- sudo dd BS=4M if=/dev/mmcblk0p1 of=/path/to/the/tinker_resize.sh
- ```
- 4. Use tinker_resize.sh to reduce image size
-
- ```
+ 3. To resize the partitions using tinker_resize shell script:  
+Download [tinker_resize.sh](https://www.asuswebstorage.com/navigate/a/#/s/FD7CBE3F82D64941875D2173C7C4CDF14) 
+ and dump image from eMMC with dd command:     
+   ````
+ sudo dd BS=4M if=/dev/mmcblk0p1 of=/path/to/the/tinker_resize.sh    
+   ````
+ 4. Use tinker_resize.sh to reduce image size    
+   ````
  chmod +x tinker_resize.sh
- sudo ./tinker_resize.sh xxx.img
- ```
+ sudo ./tinker_resize.sh xxx.img    
+   ````
  The source code of tinker_resize.sh is originated from PiShrink: https://github.com/Drewsif/PiShrink
 
 &nbsp;
