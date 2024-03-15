@@ -713,19 +713,18 @@ This is a sample for the RTC clock, to set the applications will automatically r
 
 ## 1.16 How to update the Debian packages for the kernel and u-boot
 
-On the Tinker Board 3N Debian system, edit the source.list file to add the PPA URLs for Tinker Board 3N as the following.
+On the Tinker Board 3N Debian system, edit the source.list file to add the PPA URL for Tinker Board 3N as the following.
 ````
 $ sudo vim /etc/apt/sources.list
 
-deb http://ppa.launchpad.net/asus-iot/linux-tb3n/ubuntu focal main
-deb http://ppa.launchpad.net/asus-iot/uboot-tb3n/ubuntu focal main
+deb http://ppa.launchpad.net/asus-iot/tb3n/ubuntu focal main
 ````
 
 Then use the following commands to update and install the packages.
 ````
 $ sudo apt-get update
-$ sudo apt-get install linux-headers-5.10.198-tinkerboard3n
-$ sudo apt-get install linux-image-5.10.198-tinkerboard3n
+$ sudo apt-get install linux-headers-5.10.160-tinkerboard3n
+$ sudo apt-get install linux-image-5.10.160-tinkerboard3n
 $ sudo apt-get install uboot-tinkerboard3n
 ````
 
