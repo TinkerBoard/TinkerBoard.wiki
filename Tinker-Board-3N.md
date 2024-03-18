@@ -728,6 +728,8 @@ $ sudo apt-get install linux-image-5.10.160-tinkerboard3n
 $ sudo apt-get install uboot-tinkerboard3n
 ````
 
+Once the installations are completed, please reboot the device to make the installations take effect.
+
 &nbsp;
 
 # 2. Android Development
