@@ -1045,6 +1045,7 @@ https://developer.android.com/studio/command-line/logcat
 
 **Get SN from property**
 
+
     ```
     $ adb shell getprop vendor.serialno
     ```
