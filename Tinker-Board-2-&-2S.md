@@ -1022,7 +1022,9 @@ https://developer.android.com/studio/command-line/logcat
 
 &nbsp;
 
-## 2.5 How to get the SN
+## 2.5 How to get the SN (PPID)
+
+**Get SN from EEPROM**
 
 1. Copy [tinker_2_read_sn.zip](https://github.com/TinkerBoard/TinkerBoard/files/8109960/tinker_2_read_sn.zip) file to the PC
 
@@ -1040,6 +1042,13 @@ https://developer.android.com/studio/command-line/logcat
     $ adb root
     $ adb shell sh sdcard/tinker_2_read_sn.sh
     ```
+
+**Get SN from property**
+
+    ```
+    $ adb shell getprop vendor.serialno
+    ```
+
 &nbsp;
 
 ## 2.6 How to use ASUS debugger
