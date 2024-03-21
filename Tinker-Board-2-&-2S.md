@@ -2557,7 +2557,7 @@ Log.d(TAG, "uart4 read: " + read);
 
 ## 3.5 I2C
 
-### 3.5.1 How to adjust frequency
+### 3.5.1 How to adjust frequency (Android)
 
 * Default I2C frequency is **100k**.
 * The following example adjusts the frequency from 100K to 400K.
@@ -2573,7 +2573,7 @@ Log.d(TAG, "uart4 read: " + read);
    adb reboot
    ```
 
-### 3.5.2 How to check frequency
+### 3.5.2 How to check frequency (Android)
 
    ```
    adb root
