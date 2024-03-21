@@ -2559,7 +2559,7 @@ Log.d(TAG, "uart4 read: " + read);
 
 ### 3.5.1 How to adjust frequency
 
-* Default i2c frequency is **100k**.
+* Default I2C frequency is **100k**.
 * The following example adjusts the frequency from 100K to 400K.
 * Please download related files [i2c_frequency.zip](https://github.com/TinkerBoard/TinkerBoard/files/14687173/i2c_frequency.zip)
 
@@ -2573,7 +2573,7 @@ Log.d(TAG, "uart4 read: " + read);
    adb reboot
    ```
 
-### 3.5.1 How to check the frequency
+### 3.5.2 How to check frequency
 
    ```
    adb root
