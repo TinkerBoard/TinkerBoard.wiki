@@ -111,7 +111,7 @@ $ cat /etc/version
 
 &nbsp;
 
-## 1.3 How to get the PPID
+## 1.3 How to get the SN (PPID)
 
 **Note:** PPID (unique ID for Tinker board)
 
