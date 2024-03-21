@@ -2555,6 +2555,12 @@ Log.d(TAG, "uart4 read: " + read);
         ```
 &nbsp;
 
+## 3.5 I2C
+
+### 3.5.1 How to adjust frequency
+
+&nbsp;
+
 # 4. Peripherals Guide
 
 ## 4.1 Pi Supply
