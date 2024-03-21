@@ -363,7 +363,7 @@ Insert microSD card to the Tinker Board S and setting the jumper as Maskrom Mode
 
 6. Powering on device, and open terminal. 
 
-    Enter `reboot-bootloader` in terminal to enter fastboot mode
+    Enter `sudo reboot fastboot` in terminal to enter fastboot mode
 
 7. Execute command to flash logo.bmp into splash partition
 
