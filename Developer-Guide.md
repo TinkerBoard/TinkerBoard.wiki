@@ -305,7 +305,7 @@ You can execute the following command to get the version of the image:
 
 ## Resize image/partitions for Debian OS
 
-**Please note that this method only works for the 1st gen of Tinker Board, with OS version earlier than Debian 9 v.2.0.11; for Tinker Board S R2.0/ Tinker Board 2S/ Tinker Board 3N, please visit:** [1.5 Resize image/partition](https://github.com/TinkerBoard/TinkerBoard/wiki/Tinker-Board-2-&-2S#15-resize-imagepartition) 
+**Please note that this method only works for the 1st gen of Tinker Board, with OS version earlier than Debian 9 v.2.1.11; for Tinker Board S R2.0/ Tinker Board 2S/ Tinker Board 3N, please visit:** [1.5 Resize image/partition](https://github.com/TinkerBoard/TinkerBoard/wiki/Tinker-Board-2-&-2S#15-resize-imagepartition) 
 
 **Purpose:**
 
