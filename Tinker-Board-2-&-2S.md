@@ -375,7 +375,7 @@ Download [tinker_resize.sh](https://www.asuswebstorage.com/navigate/a/#/s/FD7CBE
 
 6. Powering on device, and open terminal. 
 
-    Enter “sudo reboot fastboot” in terminal to enter fastboot mode
+    Enter `sudo reboot fastboot` in terminal to enter fastboot mode
 
 7. Execute command to flash logo.bmp into splash partition
 
