@@ -739,7 +739,6 @@ $ sudo date -s "2024-03-19 09:00:00"   => setting time
 $ sudo hwclock -w    => write time into the RTC
 =>Reboot the system
 $ sudo hwclock -r     => read time from the RTC
-
 ````
 
 &nbsp;
