@@ -746,6 +746,17 @@ This is a sample for the RTC clock, to set the applications will automatically r
 
 &nbsp;
 
+## 1.16 How to set RTC
+
+````
+$ sudo date -s "2024-03-19 09:00:00" => setting time
+$ sudo hwclock -w    => write time into the RTC
+=>Reboot the system
+$ sudo hwclock -r     => read time from the RTC
+
+````
+
+&nbsp;
 
 # 2. Android development
 
