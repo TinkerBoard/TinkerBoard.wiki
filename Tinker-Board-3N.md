@@ -743,6 +743,16 @@ $ sudo hwclock -r     => read time from the RTC
 
 &nbsp;
 
+## 1.18 ASUS API Documentation
+
+* ASUS API Programming Guide
+   [Asus_API_Programming_Guide_v1.05_20240223.pdf](https://github.com/TinkerBoard/TinkerBoard/files/14976239/Asus_API_Programming_Guide_v1.05_20240223.pdf)
+
+* ASUS API (Library, Header files, Sample code)
+   [asusapi_1.0.5-2_aarch64-linux-gnu.zip](https://github.com/TinkerBoard/TinkerBoard/files/14976262/asusapi_1.0.5-2_aarch64-linux-gnu.zip)
+
+&nbsp;
+
 # 2. Android Development
 
 ## 2.1 Build image
