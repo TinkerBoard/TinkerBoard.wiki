@@ -759,12 +759,9 @@ $ sudo hwclock -r     => read time from the RTC
 
 ## 1.17 ASUS API
 
-* [ASUS API Programming Guide](
-[Asus_API_Programming_Guide_v1.05_20240223.pdf](https://github.com/TinkerBoard/TinkerBoard/files/14976239/Asus_API_Programming_Guide_v1.05_20240223.pdf)
-)
+* [Asus_API_Programming_Guide_v1.05_20240223.pdf](https://github.com/TinkerBoard/TinkerBoard/files/14976239/Asus_API_Programming_Guide_v1.05_20240223.pdf)
 
-* [ASUS API (Library, Header files, Sample code)](https://tinker-board.asus.com/download/asusapi_1.0.0-1_aarch64-linux-gnu.tgz.zip)
-
+* [asusapi_1.0.5-2_aarch64-linux-gnu.zip](https://github.com/TinkerBoard/TinkerBoard/files/14976262/asusapi_1.0.5-2_aarch64-linux-gnu.zip)
 
 &nbsp;
 
