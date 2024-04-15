@@ -757,11 +757,14 @@ $ sudo hwclock -r     => read time from the RTC
 
 &nbsp;
 
-## 1.17 ASUS API
+## 1.17 ASUS API Documentation
 
-* [Asus_API_Programming_Guide_v1.05_20240223.pdf](https://github.com/TinkerBoard/TinkerBoard/files/14976239/Asus_API_Programming_Guide_v1.05_20240223.pdf)
+* ASUS API Programming Guide
+   [Asus_API_Programming_Guide_v1.05_20240223.pdf](https://github.com/TinkerBoard/TinkerBoard/files/14976239/Asus_API_Programming_Guide_v1.05_20240223.pdf)
 
-* [asusapi_1.0.5-2_aarch64-linux-gnu.zip](https://github.com/TinkerBoard/TinkerBoard/files/14976262/asusapi_1.0.5-2_aarch64-linux-gnu.zip)
+* ASUS API (Library, Header files, Sample code)
+   [asusapi_1.0.5-2_aarch64-linux-gnu.zip](https://github.com/TinkerBoard/TinkerBoard/files/14976262/asusapi_1.0.5-2_aarch64-linux-gnu.zip)
+
 
 &nbsp;
 
@@ -2807,15 +2810,5 @@ Log.d(TAG, "uart4 read: " + read);
       ````
   4. All modification based on following links, and just for research https://github.com/galalmounir/lorthon https://github.com/PiSupply/lora_gateway
 
-
-&nbsp;
-
-# 5. Others
-
-## 5.1 ASUS IoT API
-
-* [ASUS API Programming Guide](https://tinker-board.asus.com/download/Asus_API_Programming_Guide_v1.02_20220223.pdf)
-
-* [ASUS API (Library, Header files, Sample code)](https://tinker-board.asus.com/download/asusapi_1.0.0-1_aarch64-linux-gnu.tgz.zip)
 
 &nbsp;
