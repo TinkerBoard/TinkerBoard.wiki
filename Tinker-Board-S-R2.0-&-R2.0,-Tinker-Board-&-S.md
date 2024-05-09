@@ -2,6 +2,9 @@
 
 ## 1.1 Flash image
 
+* Source code:    
+   https://github.com/TinkerBoard (Debian)
+
 ### 1.1.1 Boot mode
 
  **UMS mode**
@@ -608,6 +611,9 @@ This is a sample for the RTC clock, to set the applications will automatically r
 # 2. Android Development
 
 ## 2.1 Build image
+
+* Source code:    
+   https://github.com/TinkerBoard-Android (Debian)
 
 **Build OS, Kernel & Uboot instruction**
 
