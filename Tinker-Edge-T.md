@@ -1,3 +1,3 @@
-# 1. Mendel Source code:
+# 1. Mendel Source code
 
    https://github.com/TinkerEdgeT
