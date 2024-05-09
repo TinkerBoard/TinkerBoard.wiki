@@ -2,6 +2,9 @@
 
 ## 1.1 Build image
 
+* Source code:    
+   https://github.com/TinkerBoard/rockchip-linux-manifest (Debian)
+
 ### 1.1.1 Kernel 5.10  
   
    1. **Install Docker environment**   
