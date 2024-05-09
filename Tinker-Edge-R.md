@@ -6,7 +6,7 @@
 
    Please refer to the following web page. 
 
-   https://tinker-board.asus.com/doc_er.html#started
+   https://tinker-board.asus.com/documentation/ter.html#started
 
 &nbsp;
 
