@@ -1,5 +1,11 @@
 # 1. Flash Image
 
+* Debian Source code:    
+   https://github.com/TinkerEdgeR
+
+* Android Source code:    
+   https://github.com/TinkerEdgeR-Android
+
 1. Flash old version image
 
    **Flash the image released before 2021/8/1**
