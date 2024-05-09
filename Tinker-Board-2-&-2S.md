@@ -2,10 +2,6 @@
 
 ## 1.1 Build image
 
-**Build OS, Kernel & Uboot instruction**
-
-* **Debian build instruction**
-
 * Source code:    
    https://github.com/TinkerBoard2/kernel (Debian)
 
