@@ -595,20 +595,20 @@ https://linuxize.com/post/how-to-install-opencv-on-debian-10/
      sudo apt-get update
      sudo apt install dnsmasq hostapd 
 
-   2. Unzip SoftAP.zip:
+   1. Unzip SoftAP.zip:
 
       For Tinker Board 2/S
 
       [SoftAP_tinker2_debian10_20220223.zip](https://github.com/TinkerBoard/TinkerBoard/files/8121127/SoftAP_tinker2_debian10_20220223.zip)
 
 
-   3. Open terminal and go to SoftAP folder, then execute the command line: 
+   2. Open terminal and go to SoftAP folder, then execute the command line: 
 
    ````
    chmod 755 Enable_SoftAP.sh Disable_SoftAP.sh
    ```` 
 
-   4. Enable SoftAP mode：
+   3. Enable SoftAP mode：
  
      ./Enable_SoftAP.sh 
 
@@ -620,7 +620,7 @@ https://linuxize.com/post/how-to-install-opencv-on-debian-10/
 
      ./Disable_SoftAP.sh 
 
-   5. You can modify /etc/hostapd/hostapd.conf for your own softap settings. 
+   4. You can modify /etc/hostapd/hostapd.conf for your own softap settings. 
 
      For example: 
 
