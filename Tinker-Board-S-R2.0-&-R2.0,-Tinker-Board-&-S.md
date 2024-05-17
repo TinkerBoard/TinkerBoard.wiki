@@ -613,7 +613,7 @@ This is a sample for the RTC clock, to set the applications will automatically r
 ## 2.1 Build image
 
 * Source code:    
-   https://github.com/TinkerBoard-Android (Debian)
+   https://github.com/TinkerBoard-Android
 
 **Build OS, Kernel & Uboot instruction**
 
