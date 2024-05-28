@@ -3,7 +3,9 @@
 ## 1.1 Build image
 
 * Source code:    
-   https://github.com/TinkerBoard2/kernel (Debian)
+   https://github.com/TinkerBoard2/kernel (Debian 10)
+
+   https://github.com/TinkerBoard-Linux/rockchip-linux-manifest/tree/linux5.10-rk3399-debian11 (Debian 11)
 
 ### 1.1.1 Kernel 4.4  
   1. **Installing the build tools**  
