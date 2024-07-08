@@ -15,7 +15,7 @@
    sudo apt-get remove docker docker-engine docker.io containerd runc
    ````
 
-   * nstall Docker Engine – Community
+   * Install Docker Engine – Community
 
    ````
    $ sudo apt-get update
