@@ -82,6 +82,40 @@
 
    4. **Compiling u-boot/Kernel/Debian separately**
 
+   * u-boot
+
+   ````
+   $ ./build.sh uboot
+   ````
+
+   It will generate a file which named uboot.img and located at [source tree]/u-boot/uboot.img
+
+   * Kernel
+
+   ````
+   $ ./build.sh kernel
+   ````
+
+   It will generate a file which named boot.img and located at [source tree]/kernel/boot.img
+
+   * Debian
+
+   ````
+   $ ./build.sh debian
+   ````
+
+   It will generate a file which named linaro-rootfs.img and located at [source tree]/debian/linaro-rootfs.img
+
+   * Yocto
+
+   ````
+   $ ./build.sh yocto
+   ````
+
+   It will generate a file which named linaro-rootfs.img and located at [source tree]/ yocto/build/latest/rootfs.img
+
+&nbsp; 
+
 
 &nbsp;  
 
