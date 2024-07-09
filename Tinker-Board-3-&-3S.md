@@ -194,4 +194,22 @@ $ cat /etc/version
 ````
 &nbsp;  
 
+## 1.4 How to Get the SN (PPID)
+
+**Note:** PPID (unique ID for Tinker board)
+
+1. Copy the tinker_3_read_sn.zip file to device.
+  
+   [tinker_3_read_sn.zip](https://github.com/user-attachments/files/16136134/tinker_3_read_sn.zip)
+ 
+2. Unzip tinker_3_read_sn.zip.
+
+3. You can issue the following command to get the serial number.
+
+````
+$ sudo bash tinker_3_read_sn.sh
+````
+
+&nbsp;
+
 # 2. Android Development
