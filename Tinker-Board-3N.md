@@ -1810,9 +1810,9 @@ Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
 
 &nbsp;
 
-## 3.4 How to flash a recovery image
+## 3.5 How to flash a recovery image
 
-### 3.4.1 Flash the Recovry image to spinor flash by sdcard
+### 3.5.1 Flash the Recovry image to spinor flash by sdcard
 
 1. Get the SPINOR flash image.
 [SPINOR-Tinker_Board_3N-Debian-Bullseye-v1.0.14-20231129-release-Recovery.zip](https://github.com/TinkerBoard/TinkerBoard/files/13791675/SPINOR-Tinker_Board_3N-Debian-Bullseye-v1.0.14-20231129-release-Recovery.zip)
@@ -1867,7 +1867,7 @@ Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
 
 &nbsp;
 
-### 3.4.2 Flash the Recovry image to spinor flash by RKDevTool
+### 3.5.2 Flash the Recovry image to spinor flash by RKDevTool
 
 * **OS Requirement:** 
 
@@ -1941,7 +1941,7 @@ b. Erase the SPINOR flash by uboot command and reboot to Maskrom mode
 &nbsp;
 
 
-### 3.4.3 Flash the Recovry image to EMMC by RKDevTool
+### 3.5.3 Flash the Recovry image to EMMC by RKDevTool
 
 * **OS Requirement:** 
 
