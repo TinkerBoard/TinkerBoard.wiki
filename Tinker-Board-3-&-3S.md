@@ -213,7 +213,7 @@ $ sudo bash tinker_3_read_sn.sh
 
 &nbsp;
 
-## 1.5 Resize image/partition
+## 1.5 Resize image/partition (In Processing)
 
 &nbsp;
 
@@ -263,13 +263,78 @@ $ sudo bash tinker_3_read_sn.sh
    adb reboot fastboot
    ````
 
-6. 6.	Execute follow command to flash logo.bmp into splash partition
+6. Execute follow command to flash logo.bmp into splash partition
 
    ````
    fastboot flash splash logo.bmp
    ````
 
 7. Reboot device
+
+&nbsp;
+
+## 1.7 How to create Swapfile
+
+In this example, we will create and activate 1G of swap. To create a bigger swap, replace 1G with the size of the desired swap space.
+
+The steps below show how to add swap space on Debian 11.
+
+1. First create a file which will be used for swap:
+
+   ````
+   $ sudo fallocate -l 1G /swapfile
+   ````
+2. Only the root user should be able to read and write to the swap file. Issue the command below to set the correct permissions:
+
+   ````
+   $ sudo chmod 600 /swapfile
+   ````
+3. Use the mkswap tool to set up a Linux swap area on the file:
+   
+   ````
+   $ sudo mkswap /swapfile
+   ````
+4. Activate the swap file:
+
+   ````
+   $ sudo swapon /swapfile
+   ````
+
+5. To make the change permanent open the /etc/fstab file:
+ 
+   ````
+   $ sudo vim /etc/fstab
+   ````
+   and paste the following line:
+
+   ````
+   /swapfile swap swap defaults 0 0
+   ````
+6. Verify whether the swap is active using either the swapon or free command as shown below:
+
+   ````
+   $ sudo swapon --show
+   ````
+
+   ````
+   Output
+   NAME      TYPE  SIZE   USED PRIO
+   /swapfile file 1024M   0B   -2
+   ````
+
+   ````
+   $ sudo free -h
+   ````
+
+   ````
+   Output
+                  total        used        free      shared  buff/cache   available
+   Mem:           3.8Gi        162Mi       3.4Gi      4.0Mi    279Mi        3.6Gi
+   Swap:          1.0Gi                    0B         1.0Gi    
+
+   ````
+
+**Reference link: https://linuxize.com/post/how-to-add-swap-space-on-debian-10/**
 
 &nbsp;
 
