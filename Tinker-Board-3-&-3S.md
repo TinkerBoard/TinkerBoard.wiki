@@ -151,7 +151,7 @@ a third-party ISO software, such as Etcher.
 
 1. Keep the dip1 pin of MASK1 to Right  
    
-![圖片1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/fd22a46f-656b-4db1-ad8e-ac6cef93d61f)
+   ![圖片1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/fd22a46f-656b-4db1-ad8e-ac6cef93d61f)
 
 2. Connect the Tinker Board 3 to a PC using a Micro USB cable.
 
@@ -165,6 +165,23 @@ a third-party ISO software, such as Etcher.
 
 **Way 2: Flash emmc by SD card UMS mode**
 
+1. Insert the micro SD card into a Windows® PC.
+
+2. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the micro SD card using a third-party ISO software, such as Etcher.
+
+3. Insert the SD card to Tinker Board 3 -> Keep the dip1 pin of MASK1 to Right
+
+   ![圖片2](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/cf8a9f7a-7fb8-4967-8df8-8589fa17cb5d)
+
+4. Connect the Tinker Board 3 to a PC using a Micro USB cable.
+
+5. Connect the power adapter to the Tinker Board 3.
+
+6. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download. html) and burn it into the Tinker Board 3 using a third-party ISO software, such as Etcher.
+
+7. After the TinkerOS image is successfully burned, disconnect all cables and remove the sd card from the Tinker Board 3
+
+8. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board 3 to boot up.
 
 &nbsp;  
 
