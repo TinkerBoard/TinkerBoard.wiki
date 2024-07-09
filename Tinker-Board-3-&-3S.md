@@ -338,4 +338,40 @@ The steps below show how to add swap space on Debian 11.
 
 &nbsp;
 
+## 1.8 Power management tool
+
+1. Open a terminal in full screen mode and run the following command:
+   
+   ````
+   $ tinker-power-management
+   ````
+
+2. Adjust CPU or GPU Governor:
+	
+   a. Press 'C' or 'G' to open the menu. 'C' is for CPU Governor and 'G' is for GPU Governor. 
+      There are 4 options to select: "auto", "manual", "powersave", and "performance".
+
+   b. Use the left or right arrow key to select. Option selected is shown in bold.
+   Press the space bar to confirm, or press 'q' to cancel. 
+
+3. Adjust CPU frequency:
+	
+   a. Follow Step 2 above to adjust CPU or GPU Governor to "manual"
+
+   b. Take CPU as example:
+      When CPU Governor = manual, options for CPU frequency adjustment will be highlighted.
+      There are 2 options: "min.freq for A55" and "max.freq for A55".
+      Use the arrow keys to select. Option selected is shown in bold.
+      Press the space bar to confirm and open the selected CPU frequency menu.
+      # Follow step 2. to adjust CPU or GPU Governor.
+
+   c. Once the frequency menu is shown
+      Use the left or right arrow key to select. Option selected is shown in bold.
+      Press the space bar to confirm, or press 'Q' to cancel. 
+      # Frequency menu needs to be confirmed or closed before adjusting CPU or GPU Governor again.
+
+4. Press "Ctrl" + "C" to exit Tinker Power Management anytime. 
+
+&nbsp;
+
 # 2. Android Development
