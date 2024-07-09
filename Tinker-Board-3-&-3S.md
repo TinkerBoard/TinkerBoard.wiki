@@ -412,4 +412,16 @@ Reference: https://vegastack.com/tutorials/how-to-install-opencv-on-debian-11/
 
 &nbsp;
 
+## 1.11 How to control the reserved LED
+
+**Use the terminal to enter commands**
+
+* Bright on the reserved led   
+   echo 1 > /sys/devices/platform/gpio-leds/leds/rsv-led/brightness
+
+* Bright off the reserved led   
+   echo 0 > /sys/devices/platform/gpio-leds/leds/rsv-led/brightness
+
+&nbsp;
+
 # 2. Android Development
