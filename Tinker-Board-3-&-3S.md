@@ -116,6 +116,31 @@
 
 &nbsp; 
 
+## 1.2 Flash image
+
+### 1.2.1 Booting from external Micro SD card
+
+* **Requirement:**   
+• 1 x Micro SD card with at least 8GB capacity
+• 1 x 12~19V, DC 5.5/2.5 power supply
+• 1 x Monitor with HDMI™ cable or Micro USB cable
+• 1 x Keyboard and Mouse set
+
+
+* **Setting Up:**  
+
+1. Insert the micro SD card into a Windows® PC.
+
+2. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the micro SD card using 
+a third-party ISO software, such as Etcher.
+
+3. Insert the bootable micro SD card into your Tinker Board 3, then connect the power supply, keyboard, mouse, and monitor to boot up.
+
+&nbsp;
+
+### 1.2.2 Booting  from  onboard  eMMC
+
+
 
 &nbsp;  
 
