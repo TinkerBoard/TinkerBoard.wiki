@@ -396,4 +396,20 @@ The steps below show how to add swap space on Debian 11.
 
 &nbsp;
 
+## 1.10 How to Install OpenCV
+
+1. The OpenCV Python module is available from the Debian repository, so first, use the following command to update the packages list:
+
+   ````
+   sudo apt update
+   ````
+2. And to obtain the OpenCV Python Module, execute the following line in the terminal:
+
+   ````
+   sudo apt install python3-opencv
+   ````
+Reference: https://vegastack.com/tutorials/how-to-install-opencv-on-debian-11/
+
+&nbsp;
+
 # 2. Android Development
