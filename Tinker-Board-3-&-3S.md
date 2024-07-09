@@ -139,6 +139,31 @@ a third-party ISO software, such as Etcher.
 
 ### 1.2.2 Booting  from  onboard  eMMC
 
+* **Requirement:**   
+• 1 x Micro USB cable with data transfer function   
+• 1 x 12~19V, DC 5.5/2.5 power supply   
+• 1 x Monitor with HDMI™ cable or Micro USB cable   
+• 1 x Keyboard and Mouse set   
+
+* **Setting Up:** 
+
+**Way 1: Flash emmc by emmc UMS mode**
+
+1. Keep the dip1 pin of MASK1 to Right  
+   
+![圖片1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/fd22a46f-656b-4db1-ad8e-ac6cef93d61f)
+
+2. Connect the Tinker Board 3 to a PC using a Micro USB cable.
+
+3. Connect the power adapter to the Tinker Board 3.
+
+4. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download. html) and burn it into the Tinker Board 3 using a third-party ISO software, such as Etcher.
+
+5. After the TinkerOS image is successfully burned, disconnect all cables from the Tinker Board 3.
+
+6. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board 3 to boot up.
+
+**Way 2: Flash emmc by SD card UMS mode**
 
 
 &nbsp;  
