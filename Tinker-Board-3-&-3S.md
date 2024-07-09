@@ -363,12 +363,12 @@ The steps below show how to add swap space on Debian 11.
       There are 2 options: "min.freq for A55" and "max.freq for A55".
       Use the arrow keys to select. Option selected is shown in bold.
       Press the space bar to confirm and open the selected CPU frequency menu.
-      # Follow step 2. to adjust CPU or GPU Governor.
+      *Follow step 2. to adjust CPU or GPU Governor.
 
    c. Once the frequency menu is shown
       Use the left or right arrow key to select. Option selected is shown in bold.
       Press the space bar to confirm, or press 'Q' to cancel. 
-      # Frequency menu needs to be confirmed or closed before adjusting CPU or GPU Governor again.
+      *Frequency menu needs to be confirmed or closed before adjusting CPU or GPU Governor again.
 
 4. Press "Ctrl" + "C" to exit Tinker Power Management anytime. 
 
