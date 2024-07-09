@@ -594,6 +594,3 @@ This is a sample to print logs into dmesg, to set the applications will automati
    ````
 
 &nbsp;
-
-
-# 2. Android Development
