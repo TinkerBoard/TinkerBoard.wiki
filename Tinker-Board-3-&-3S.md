@@ -192,6 +192,7 @@ You can issue the following command to get the version of the image.
 ````
 $ cat /etc/version
 ````
+
 &nbsp;  
 
 ## 1.4 How to Get the SN (PPID)
@@ -209,6 +210,64 @@ $ cat /etc/version
 ````
 $ sudo bash tinker_3_read_sn.sh
 ````
+
+&nbsp;
+
+## 1.5 Resize image/partition
+
+&nbsp;
+
+## 1.6 How to change LOGO
+
+* **For Debian OS**
+
+* **Method 1:**
+
+1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion.
+
+    **Note:** After converting to 24 bit BMP file, the BMP file MUST less than 700K bytes.
+
+2. Rename the BMP file to logo.bmp
+
+3. Copy logo.bmp and rename it to logo_kernel.bmp
+
+4. Replace logo.bmp and logo_kernel.bmp with logo.bmp and logo_kernel.bmp under sourcecode/kernel.
+
+5. Build kernel image and flash kernel image.
+
+* **Method 2:**
+
+1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion
+
+    **Note:** After converting to 24 bit BMP file, the BMP file MUST less than 700K bytes.
+
+2. Rename the BMP file to logo.bmp
+
+3. Copy logo.bmp to sourcecode/kernel/scripts/
+
+4. Execute the following command on the ubuntu server:
+
+    ````
+    ./bmpconvert logo.bmp
+    ````
+
+5. You will see the following message after the command is successful
+  
+   <img width="415" alt="圖片3" src="https://github.com/TinkerBoard/TinkerBoard/assets/97945168/77888ef7-8c66-4a09-b35e-2903fc77ac41">
+
+   Execute follow command to enter fastboot mode
+
+   ````
+   adb reboot fastboot
+   ````
+
+6. 6.	Execute follow command to flash logo.bmp into splash partition
+
+   ````
+   fastboot flash splash logo.bmp
+   ````
+
+7. Reboot device
 
 &nbsp;
 
