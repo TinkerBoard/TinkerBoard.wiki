@@ -235,6 +235,8 @@ $ sudo bash tinker_3_read_sn.sh
 
 5. Build kernel image and flash kernel image.
 
+&nbsp;
+
 * **Method 2:**
 
 1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion
