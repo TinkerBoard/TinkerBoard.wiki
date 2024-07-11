@@ -3,7 +3,7 @@
 ## 1.1 Flash image
 
 * Source code:    
-   https://github.com/TinkerBoard (Debian)
+   https://github.com/TinkerBoard-Linux/rockchip-linux-manifest/tree/linux4.4-rk3288-tinker_board (Debian)
 
 ### 1.1.1 Boot mode
 
