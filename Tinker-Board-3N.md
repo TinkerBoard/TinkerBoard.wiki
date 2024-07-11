@@ -761,7 +761,7 @@ $ sudo hwclock -r     => read time from the RTC
 ## 2.1 Build image
 
 * Source code:    
-   https://github.com/TinkerBoard-Android/rockchip-android-manifest
+   https://github.com/TinkerBoard-Android/rockchip-android-manifest/tree/android12-rockchip
 
 **1. Establish a build environment**   
    Please refer to [Install Docker Engine](https://docs.docker.com/engine/install/) to install Docker engine.
