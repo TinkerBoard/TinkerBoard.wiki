@@ -3,7 +3,7 @@
 ## 1.1 Build image
 
 * Source code:    
-   https://github.com/TinkerBoard/rockchip-linux-manifest (Debian)
+   https://github.com/TinkerBoard-Linux/rockchip-linux-manifest/tree/linux5.10-rk356x (Debian)
 
 ### 1.1.1 Kernel 5.10  
   
@@ -46,7 +46,7 @@
    2. **Download the source code:**
 
    ````
-   $ repo init -u https://github.com/TinkerBoard/rockchip-linux-manifest.git -b linux5.10-rk356x
+   $ repo init -u https://github.com/TinkerBoard-Linux/rockchip-linux-manifest.git -b linux5.10-rk356x
    ````
 
    &nbsp;
