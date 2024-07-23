@@ -112,6 +112,26 @@ sudo echo "0" > /sys/class/gpio/gpio158/value
 
 &nbsp; 
 
+## 2.3 Setting up a serial port console
+
+**Tinker Edge R console log port: Pin8/pin10**
+
+![2](https://github.com/user-attachments/assets/b8de2ed2-9117-4d19-b451-c3c39734a325)
+
+1. Connect Tinker Board 2S to PC with a USB serial cable
+
+2. On PC, open Putty and select Serial. 
+
+3. The Serial line can be checked from Windows >Device Manager >Ports (COM & LPT). The speed is **115200** baud.
+
+   ![TinkerBoard2S_serialportconsole_2](https://user-images.githubusercontent.com/89904531/154972496-06c7b06d-6c68-4793-9126-cfc155e5fdf8.png)
+
+4. Click the Open button on Putty and power the board, and some boot logs will be printed on Putty from PC
+
+   ![圖片2](https://github.com/user-attachments/assets/1440caed-1e35-4abe-bb10-ead24f1812ec)
+
+&nbsp; 
+
 # 3. Others
 
 ## 3.1 ASUS IoT API
