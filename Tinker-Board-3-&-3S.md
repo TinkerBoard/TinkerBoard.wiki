@@ -284,7 +284,7 @@ $ sudo bash tinker_3_read_sn.sh
 
       * After setting the size, click “Resize/Move”.
 
-         (This step just confirms the size, not execute resize yet.
+         (This step just confirms the size, not execute resize yet.)
 
       ![圖片11](https://github.com/user-attachments/assets/f8b2752a-eb26-429d-bf28-282baa60b5c3)
 
