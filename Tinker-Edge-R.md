@@ -128,8 +128,6 @@ sudo echo "0" > /sys/class/gpio/gpio158/value
 
 4. Click the Open button on Putty and power the board, and some boot logs will be printed on Putty from PC
 
-   ![圖片2](https://github.com/user-attachments/assets/1440caed-1e35-4abe-bb10-ead24f1812ec)
-
 &nbsp; 
 
 # 3. Others
