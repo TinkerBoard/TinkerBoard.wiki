@@ -272,7 +272,38 @@ $ sudo bash tinker_3_read_sn.sh
 
       ![圖片9](https://github.com/user-attachments/assets/8f382d25-ad96-41bf-8f35-d81851cbcf18)
 
+      c) Pop-up a resize window
 
+      * You could set the size either one of the ovals.
+
+      (If you set the new size as the minimum size, it might not work. It needs some space to process resizing.)
+
+      d) After setting resize, it would be like below shown, then click “Resize/Move” to confirm the size
+
+      * After setting the size, click “Resize/Move”.
+
+      (This step just confirms the size, not execute resize yet.
+
+      e) It would like below, then click another green arrow
+
+      * Click another green arrow.
+
+      f) Pop-up a warning, and click “Apply” to execute resize
+
+      * Click “Apply” into resize processing.
+
+      g) Resize is processing
+
+
+      h) Click “Close” to finish the procedure
+
+
+      i) Finally, the eMMC capacity was resized from 14.31GB to 4.88GB
+
+
+   7. Now, this eMMC is ready to be created as an image by dd/Win32DiskImager/Etcher.
+
+   8. Then the created image could be restored back to the whole storage of the next board, without resizing the capacity again.
 
 &nbsp;
 
