@@ -235,8 +235,9 @@ $ sudo bash tinker_3_read_sn.sh
 
    3. Install gparted by the following command: (Ensure the Ethernet/WIFI is workable)
 
-   ![圖片1](https://github.com/user-attachments/assets/f4c36021-1740-4681-891c-39a21275ca8c)   
-   ![圖片2](https://github.com/user-attachments/assets/d8b2d60a-ef38-4c47-a970-3c60d132868c)
+      ![圖片1](https://github.com/user-attachments/assets/f4c36021-1740-4681-891c-39a21275ca8c)   
+
+      ![圖片2](https://github.com/user-attachments/assets/d8b2d60a-ef38-4c47-a970-3c60d132868c)
 
    4. There’re 3 methods to run Gparted app:
    
