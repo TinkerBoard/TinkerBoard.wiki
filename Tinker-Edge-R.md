@@ -118,7 +118,7 @@ sudo echo "0" > /sys/class/gpio/gpio158/value
 
 ![2](https://github.com/user-attachments/assets/b8de2ed2-9117-4d19-b451-c3c39734a325)
 
-1. Connect Tinker Board 2S to PC with a USB serial cable
+1. Connect Tinker Board Edge R to PC with a USB serial cable
 
 2. On PC, open Putty and select Serial. 
 
