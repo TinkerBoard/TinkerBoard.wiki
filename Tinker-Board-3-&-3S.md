@@ -229,7 +229,18 @@ $ sudo bash tinker_3_read_sn.sh
 
 **Procedures:**
 
-1. 
+   1. Insert microSD card to the Tinker Board 3
+   
+   2. Power on the Tinker Board 3 and it would boot from microSD card
+
+   3. Install gparted by the following command: (Ensure the Ethernet/WIFI is workable)
+
+   4. There’re 3 methods to run Gparted app:
+   
+      a) Execute it with following command on Terminal:
+
+      b) Execute it from “Run Program…” app and key-in “GParted” on the popped-up window:
+
 
 &nbsp;
 
