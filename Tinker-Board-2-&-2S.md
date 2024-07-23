@@ -1486,7 +1486,7 @@ Hardware:
 
 ![TinkerBoard2S_serialportconsole_1](https://user-images.githubusercontent.com/89904531/154971537-c9ae65e3-025e-47a2-8d4d-7b3cc9ab05c3.png)
 
-![Tinker Board 2S Block diagram](https://tinker-board.asus.com/images/doc/tb2_qsg_05.jpg)
+![圖片1](https://github.com/user-attachments/assets/4d95deb8-8f75-4cd6-b515-83eca34b9fcf)
 
 1.	Connect Tinker Board 2S to PC with a USB serial cable
 
