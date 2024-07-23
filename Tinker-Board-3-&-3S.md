@@ -213,7 +213,23 @@ $ sudo bash tinker_3_read_sn.sh
 
 &nbsp;
 
-## 1.5 Resize image/partition (In Processing)
+## 1.5 Resize image/partition 
+
+**Purpose:**
+
+   Providing a method to create a minimized image from an existing storage and this image is also able to restore back to the storage of the next board.
+
+**The environment:**
+
+ * Board: Tinker Board 3
+
+ * OS: Tinker_Board_3-Debian-Bullseye-v1.0.2-20240612-debug
+
+ * microSD card: With another Debian installed (It could be flashed an image thru Etcher or Win32DiskImager under Windows environment or dd under Linux.)
+
+**Procedures:**
+
+1. 
 
 &nbsp;
 
