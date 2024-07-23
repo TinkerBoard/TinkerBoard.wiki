@@ -235,11 +235,27 @@ $ sudo bash tinker_3_read_sn.sh
 
    3. Install gparted by the following command: (Ensure the Ethernet/WIFI is workable)
 
+   ![圖片1](https://github.com/user-attachments/assets/f4c36021-1740-4681-891c-39a21275ca8c)   
+   ![圖片2](https://github.com/user-attachments/assets/d8b2d60a-ef38-4c47-a970-3c60d132868c)
+
    4. There’re 3 methods to run Gparted app:
    
       a) Execute it with following command on Terminal:
 
+      ![圖片4](https://github.com/user-attachments/assets/186b8df7-8bd5-49dd-9a6d-5a8b1a7c9b14)
+
+
       b) Execute it from “Run Program…” app and key-in “GParted” on the popped-up window:
+
+      ![圖片5](https://github.com/user-attachments/assets/263df170-7ceb-4bc6-9c69-42a83e9845ac)
+
+      c) Execute it from GParted icon as shown below:
+      
+      ![圖片6](https://github.com/user-attachments/assets/39e1fa63-d70b-4d7e-8816-cc1534081973)
+
+   5. It would pop-up a window to request the permission as below: (the password is **linaro**)
+
+   6. Following steps to resize eMMC thru GParted:
 
 
 &nbsp;
