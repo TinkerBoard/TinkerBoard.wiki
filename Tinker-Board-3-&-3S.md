@@ -276,30 +276,41 @@ $ sudo bash tinker_3_read_sn.sh
 
       * You could set the size either one of the ovals.
 
-      (If you set the new size as the minimum size, it might not work. It needs some space to process resizing.)
+         (If you set the new size as the minimum size, it might not work. It needs some space to process resizing.)
+      
+      ![圖片10](https://github.com/user-attachments/assets/87433633-6a24-46d5-a3ee-603e975eeb7e)
 
       d) After setting resize, it would be like below shown, then click “Resize/Move” to confirm the size
 
       * After setting the size, click “Resize/Move”.
 
-      (This step just confirms the size, not execute resize yet.
+         (This step just confirms the size, not execute resize yet.
+
+      ![圖片11](https://github.com/user-attachments/assets/f8b2752a-eb26-429d-bf28-282baa60b5c3)
 
       e) It would like below, then click another green arrow
 
       * Click another green arrow.
 
+      ![圖片12](https://github.com/user-attachments/assets/de3b1682-2766-4c20-ae36-9ef63a9b5c27)
+
       f) Pop-up a warning, and click “Apply” to execute resize
 
       * Click “Apply” into resize processing.
 
+      ![圖片13](https://github.com/user-attachments/assets/863b6597-07b3-42ed-bd07-7ccf5da0cb68)
+
       g) Resize is processing
 
+      ![圖片14](https://github.com/user-attachments/assets/44f88345-60dc-4826-a765-5f716369bd23)
 
       h) Click “Close” to finish the procedure
 
+      ![圖片15](https://github.com/user-attachments/assets/50c2d980-d193-45f2-9647-202c3a7aabc8)
 
       i) Finally, the eMMC capacity was resized from 14.31GB to 4.88GB
 
+      ![圖片16](https://github.com/user-attachments/assets/bf1fac0c-89c1-4d3e-ad24-5c6ac3f887be)
 
    7. Now, this eMMC is ready to be created as an image by dd/Win32DiskImager/Etcher.
 
