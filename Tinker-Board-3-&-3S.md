@@ -256,7 +256,22 @@ $ sudo bash tinker_3_read_sn.sh
 
    5. It would pop-up a window to request the permission as below: (the password is **linaro**)
 
+      ![圖片7](https://github.com/user-attachments/assets/6c072e93-1f33-49b9-a7ea-beac85c43465)
+
    6. Following steps to resize eMMC thru GParted:
+
+      a) Select a partition mmcblk0 (the live partition cannot be resized)
+
+      * Select mmckblk0 which indicates to the eMMC.
+
+      ![圖片8](https://github.com/user-attachments/assets/b17e648b-46b2-4527-a5c5-4b16ed3f8df2)
+
+      b) Click the green arrow
+
+      * Select /dev/mmcblk0p8 and click grey arrow.
+
+      ![圖片9](https://github.com/user-attachments/assets/8f382d25-ad96-41bf-8f35-d81851cbcf18)
+
 
 
 &nbsp;
