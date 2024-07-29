@@ -684,6 +684,62 @@ $ sudo hwclock -r     => read time from the RTC
 * ASUS API (Library, Header files, Sample code)
    [asusapi_1.0.5-2_aarch64-linux-gnu.zip](https://github.com/TinkerBoard/TinkerBoard/files/14976262/asusapi_1.0.5-2_aarch64-linux-gnu.zip)
 
+## 1.19 Tinker Board 3N - Yocto FOTA Command
+1. List the relevant commands for FOTA
+````
+/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -h
+````
+2. Check for Updates
+````
+/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -q
+````
+3. Download FOTA packages
+````
+/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -d
+````
+4. Performing update. The system will restart after the update is complete
+````
+/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -u
+````
+5. Print FOTA log
+````
+/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -l
+````
+6. Set query interval days. The current options are D (Day), W (Week), or M (Month). A restart is required for the new settings to take effect.
+````
+/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -i [D/W/M]
+````
+7. Set query time. The format for TIME is HH:mm. The default is empty. The automated process will only execute after this setting is configured. A restart is required for the new settings to take effect. (If TIME is set to 'print', it will display the configured time.)
+````
+/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -t TIME
+````
+8. Disable FOTA functionality. Query functionality will still be available
+````
+/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -c
+````
+9. Enable FOTA functionality. A restart is required to activate the client's automated process
+````
+/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -o
+````
+10. Check the image version
+````
+cat cat /etc/os-release
+```` 
+
+## 1.20 Tinker Board 3N - PPA update(Kernel & U-boot) Command
+
+1.On the Tinker Board 3N Debian system, edit the source.list file to add the PPA URL for Tinker Board 3N as the following
+````
+$ sudo vim /etc/apt/sources.list
+deb http://ppa.launchpad.net/asus-iot/tb3n/ubuntu focal main
+```` 
+2.Using the following commands to update and install the general version. It will install the latest tinkerboard3n kernel image and headers
+````
+$ sudo apt-get update
+$ sudo apt-get install linux-tinkerboard3n
+```` 
+
+
 &nbsp;
 
 # 2. Android Development
@@ -1908,59 +1964,3 @@ b. Erase the SPINOR flash by uboot command and reboot to Maskrom mode
 6. Flash the the **Tinker_Board_3N-Debian-Bullseye-v1.0.14-20231129-release-Recovery-rktools.img** to EMMC by "升級"
 
 &nbsp;
-
-# 4. Tinker Board 3N - Yocto FOTA Command
-1. List the relevant commands for FOTA
-````
-/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -h
-````
-2. Check for Updates
-````
-/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -q
-````
-3. Download FOTA packages
-````
-/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -d
-````
-4. Performing update. The system will restart after the update is complete
-````
-/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -u
-````
-5. Print FOTA log
-````
-/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -l
-````
-6. Set query interval days. The current options are D (Day), W (Week), or M (Month). A restart is required for the new settings to take effect.
-````
-/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -i [D/W/M]
-````
-7. Set query time. The format for TIME is HH:mm. The default is empty. The automated process will only execute after this setting is configured. A restart is required for the new settings to take effect. (If TIME is set to 'print', it will display the configured time.)
-````
-/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -t TIME
-````
-8. Disable FOTA functionality. Query functionality will still be available
-````
-/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -c
-````
-9. Enable FOTA functionality. A restart is required to activate the client's automated process
-````
-/usr/bin/python3 /usr/share/FotaClient/ota_api.pyc -o
-````
-10. Check the image version
-````
-cat cat /etc/os-release
-```` 
-
-# 5. Tinker Board 3N - PPA update(Kernel & U-boot) Command
-
-1.On the Tinker Board 3N Debian system, edit the source.list file to add the PPA URL for Tinker Board 3N as the following
-````
-$ sudo vim /etc/apt/sources.list
-deb http://ppa.launchpad.net/asus-iot/tb3n/ubuntu focal main
-```` 
-2.Using the following commands to update and install the general version. It will install the latest tinkerboard3n kernel image and headers
-````
-$ sudo apt-get update
-$ sudo apt-get install linux-tinkerboard3n
-```` 
-
