@@ -237,6 +237,9 @@ $ sudo bash tinker_3N_read_sn.sh
 
 2. Power on Tinker Board 3N and enter UMS mode
 
+   **Note:** If want to resize eMMC image, please power on Tinker Board 3N and enter SD card UMS mode.
+             microSD card: With another Debian installed (It could be flashed an image thru Etcher or Win32DiskImager under Windows environment or dd under Linux.)
+
 3. Download tinker_resize.sh and dump image from eMMC with dd command
 
    ````
