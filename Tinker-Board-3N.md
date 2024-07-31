@@ -233,7 +233,7 @@ $ sudo bash tinker_3N_read_sn.sh
 
 ## 1.5 Resize image/partition
 
-1. Connect Tinker Board 3N to PC via micro-USB
+1. Connect Tinker Board 3N to PC via USB-C
 
 2. Power on Tinker Board 3N and enter UMS mode
 
