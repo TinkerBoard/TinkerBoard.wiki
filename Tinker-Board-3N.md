@@ -850,7 +850,7 @@ $ sudo apt-get install linux-tinkerboard3n
 
    4. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
 
-   5. After the TinkerOS image is successfully burned, disconnect all cables from the Tinker Board 3N.
+   5. After the TinkerOS image is successfully burned, disconnect the power adapter first, and then disconnect the USB Type-C® cable.
 
    6. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board 3N to boot up.
 
@@ -865,7 +865,7 @@ $ sudo apt-get install linux-tinkerboard3n
 
    4. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
 
-   5. After the TinkerOS image is successfully burned, disconnect all cables from the Tinker Board 3N.
+   5. After the TinkerOS image is successfully burned, disconnect the power adapter first, and then disconnect the USB Type-C® cable.
 
    6. Insert the MASK2 jumper and MASK1 **(Left)**
    
