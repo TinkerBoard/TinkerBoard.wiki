@@ -810,7 +810,7 @@ cat cat /etc/os-release
 
 ## 1.19 Tinker Board 2S - PPA update(Kernel & U-boot) Command
 
-1.On the Tinker Board 2S Debian system, edit the source.list file to add the PPA URL for Tinker Board 3N as the following
+1.On the Tinker Board 2S Debian system, edit the source.list file to add the PPA URL for Tinker Board 2S as the following
 ````
 sudo vim /etc/apt/sources.list
 deb http://ppa.launchpad.net/asus-iot/test-tb2/ubuntu focal main
