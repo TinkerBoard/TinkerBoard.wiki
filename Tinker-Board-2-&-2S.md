@@ -2611,6 +2611,53 @@ String read = uart.readStr(6);
 Log.d(TAG, "uart4 read: " + read);
 ```
 
+### 3.3.5 GPIO Driving
+
+| Chip, line | Current | PWR | Pull | Name | Physical Pin | Physical Pin | Name | Pull | PWR | Current | Chip, line |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | 1A | 3.3V | | VCC3V3_40PIN | 1 | 2 | VCC5V0_40PIN | | 5V | 4A | |
+| 2,9 | 3mA | 3.0V | Up | 40_I2C6_SDA | 3 | 4 | VCC5V0_40PIN | | 5V | 4A | |
+| 2,10 | 3mA | 3.0V | Up | 40_I2C6_SCL | 5 | 6 | GROUND | | 0V | | |
+| 0,8 | *Note1 | 3.3V | Up | 40_TEST_CLKOUT2_D | 7 | 8 | 40_UART_TX_D | Up | 3.3V | 5mA *Note2 | 2,17 |
+| | | 0V | | GROUND | 9 | 10 | 40_UART_RX_D | Up | 3.3V | 5mA *Note2 | 2,16 |
+| 2,19 | 5mA *Note2 | 3.3V | Up | 40_UART0_RTSN_D | 11 | 12 | 40_I2S0_SCLK | Down | 3.0V | 3mA | 3,24 |
+| 2,21 | *Note1 | 3.3V | Up | 40_SPI5_TX_D | 13 | 14 | GROUND | | 0V | | |
+| 2,20 | *Note1 | 3.3V | Up | 40_SPI5_RX_D | 15 | 16 | 40_SPI5_CLK_D | Up | 3.3V | *Note1 | 2,22 |
+| | 1A | 3.3V | | VCC3V3_40PIN | 17 | 18 | 40_SPI5_CSN_D | Up | 3.3V | *Note1 | 2,23 |
+| 1,8 | 6mA | 3.0V | Up | 40_SPI1_TX | 19 | 20 | GROUND | | 0V | | |
+| 1,7 | 6mA | 3.0V | Up | 40_SPI1_RX | 21 | 22 | 40_I2S0_SDO3 | Down | 3.0V | 3mA | 3,28 |
+| 1,9 | 6mA | 3.0V | Up | 40_SPI1_CLK | 23 | 24 | 40_SPI1_CSN | Up | 3.0V | 6mA | 1,10 |
+| | | 0V | | GROUND | 25 | 26 | 40_PWM3A_IR_D | Down | 3.3V | *Note1 | 0,6 |
+| 2,7 | 3mA | 3.0V | Up | 40_I2C7_SDA | 27 | 28 | 40_I2C7_SCL | Up | 3.0V | 3mA | 2,8 |
+| 3,30 | 3mA | 3.0V | Down | 40_I2S0_SDO1 | 29 | 30 | GROUND | | 0V | | |
+| 3,29 | 3mA | 3.0V | Down | 40_I2S0_SDO2 | 31 | 32 | 40_PWM0 | Down | 3.0V | 3mA | 4,18 |
+| 4,22 | 3mA | 3.0V | Down | 40_PWM1 | 33 | 34 | GROUND | | 0V | | |
+| 3,25 | 3mA | 3.0V | Down | 40_I2S0_FS | 35 | 36 | 40_UART0_CTSN_D | Up | 3.3V | 5mA *Note2 | 2,18 |
+| 4,21 | 3mA | 3.0V | Down | 40_SPDIF_TX | 37 | 38 | 40_I2S0_SDI0 | Down | 3.0V | 3mA | 3,27 |
+| | | 0V | | GROUND | 39 | 40 | 40_I2S0_SDO0 | Down | 3.0V | 3mA | 3,31 |
+
+```
+##### Note1: #####
+Due to hardware design of certain pins (Pin7.13.15.16.18.26) that designed incorporate with level shifters (TXB0104), here are user guidance when using them.
+1. If used as functional pins (CLKOUT, SPI5, PWM)
+    - No necessary for pull up/down externally.
+2. If used as a GPIO
+  2.1. used as GPI
+        - If need a pull up resistor in device side, must be less than 1.65Kohm for pull up.
+        - If need a pull down resistor in device side, recommended to use 100Kohm for pull-down.
+ 2.2. used as GPO 
+        - No necessary for pull up/down externally, if need to add external pull-up/down resistors, a resistance of at least >50Kohm
+3. Output Driving Current
+    The level shifter is a buffered architecture with edge-rate accelerators (one-shots) to improve the overall data rate. 
+    - One-shot driving current: 66mA
+    - Static DC driving current: 61uA
+
+##### Note2: #####
+It's MOS type with one shot drive high level shift (NTS0104) with open drain output, default pull up 10Kohm in level shifter.
+*One shot drive high current: 66mA
+```
+
+
 &nbsp;
 
 ## 3.4 Fan control
