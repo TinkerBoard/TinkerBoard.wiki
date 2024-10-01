@@ -695,3 +695,11 @@ This is a sample to print logs into dmesg, to set the applications will automati
    ````
 
 &nbsp;
+
+# 2. Android Development
+
+# 3. Hardware Guide
+
+## 3.1 GPIO
+
+### 3.1.1 GPIO Driving
