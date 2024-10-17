@@ -697,6 +697,67 @@ This is a sample to print logs into dmesg, to set the applications will automati
 &nbsp;
 
 # 2. Android Development
+## 2.1 Android Build Instructions
+
+* **Establish a build environment** *
+
+Please refer to [Install Docker Engine](https://docs.docker.com/engine/install/) to install Docker engine.
+
+* **Download the Android source** *
+Please refer to [Installing Repo](https://source.android.com/setup/develop#installing-repo) to install the Repo Launcher and [Downloading the Source](https://source.android.com/setup/build/downloading) to understand how to download the Android source.
+ 
+* **Initiale a Repo client**
+Run repo init to get the latest version of Repo with its most recent bug fixes. You must specify a URL for the manifest, which specifies where the various repositories included in the Android source are placed within your working directory. For different projects, you must also specify the manifest branch or revision with option "-b REVISION".
+```
+repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b REVISION
+```
+
+Optionally, you can also specify the initial manifest file with "-m NAME.xml" for the specific release for that project.
+
+```
+repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b REVISION -m NAME.xml
+```
+
+* **Android 14:**
+( For Tinker Borad 3 )
+
+```
+repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android14-rockchip
+```
+
+* **Download the Android source tree**
+To download the Android source tree to your working directory from the repositories as specified in the default manifest, run:
+
+```
+repo sync
+```
+
+* **Build Android** 
+
+Go to to the directory where you have downloaded the Android source and execute the script as the following. This will take a while to install the necessary packages on the host, build the Docker image, and start the container:
+
+```
+./docker_builder/docker-builder-run.sh
+```
+
+Once it is done, you are in the shell of this newly started Docker containerm and you are ready to build Android.
+
+* **Android 14:**
+( For Tinker Board 3 )
+
+```
+source build/envsetup.sh
+lunch Tinker_Board_3-userdebug
+./build.sh -UCKAu
+```
+
+The image which is able to be flashed to the board via UMS mode will be stored as the following in the directory where you have downloaded the source.
+&nbsp; 
+&nbsp;
+./rockdev/Image-Tinker_Board_3/Tinker_Board_3-raw.img
+
+
+
 
 # 3. Hardware Guide
 
