@@ -18,14 +18,14 @@
    * Install Docker Engine – Community
 
    ````
-   $ sudo apt-get update
-   $ sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common
-   $ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-   $ sudo apt-key fingerprint 0EBFCD88
-   $ sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
-   $ sudo apt-get update
-   $ sudo apt-get install docker-ce docker-ce-cli containerd.io
-   $ sudo docker run hello-world
+   sudo apt-get update
+   sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common
+   curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+   sudo apt-key fingerprint 0EBFCD88
+   sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+   sudo apt-get update
+   sudo apt-get install docker-ce docker-ce-cli containerd.io
+   sudo docker run hello-world
    ````
 
    **Reference: https://docs.docker.com/engine/install/ubuntu/**
@@ -33,10 +33,10 @@
    * Manage Docker as a non-root user
    
    ````
-   $ sudo groupadd docker
-   $ sudo usermod -aG docker $USER
-   $ newgrp docker
-   $ docker run hello-world
+   sudo groupadd docker
+   sudo usermod -aG docker $USER
+   newgrp docker
+   docker run hello-world
    ````
 
    **Reference: https://docs.docker.com/engine/install/linux-postinstall/**
@@ -44,7 +44,7 @@
    2. **Download the source code:**
 
    ````
-   $ repo init -u https://github.com/TinkerBoard-Linux/rockchip-linux-manifest.git -b linux5.10-rk356x
+   repo init -u https://github.com/TinkerBoard-Linux/rockchip-linux-manifest.git -b linux5.10-rk356x
    ````
 
    3. **Code compiling**
@@ -52,7 +52,7 @@
    * Go to the directory where you have downloaded the code base and execute the script. This will take a while to install the necessary packages on the host and build the Docker image.
 
    ````
-   $ ./docker_builder/docker-builder-run.sh
+   ./docker_builder/docker-builder-run.sh
    ````
 
    Once the above is done, you are in the shell of the newly started Docker container as the following. You can start to issue commands as usual.
@@ -65,8 +65,8 @@
    * You can issue the following command to build all the images for **Debian**. All the images will be saved in the directory rockdev.
    
    ````
-   $ ./build.sh rockchip_rk3566_tinker_board_3_debain_defconfig
-   $ ./build.sh
+   ./build.sh rockchip_rk3566_tinker_board_3_debain_defconfig
+   ./build.sh
    ````
 
    It will generate a file which named sdcard_full.img and located at [source tree]/rockdev/sdcard_full.img
@@ -74,8 +74,8 @@
    * You can issue the following command to build all the images for **Yocto**. All the images will be saved in the directory rockdev.
 
    ````
-   $ ./build.sh rockchip_rk3566_tinker_board_3_yocto_defconfig
-   $ ./build.sh
+   ./build.sh rockchip_rk3566_tinker_board_3_yocto_defconfig
+   ./build.sh
    ````
 
    It will generate a file which named sdcard_full.img and located at [source tree]/rockdev/sdcard_full.img
@@ -85,7 +85,7 @@
    * u-boot
 
    ````
-   $ ./build.sh uboot
+   ./build.sh uboot
    ````
 
    It will generate a file which named uboot.img and located at [source tree]/u-boot/uboot.img
@@ -93,7 +93,7 @@
    * Kernel
 
    ````
-   $ ./build.sh kernel
+   ./build.sh kernel
    ````
 
    It will generate a file which named boot.img and located at [source tree]/kernel/boot.img
@@ -101,7 +101,7 @@
    * Debian
 
    ````
-   $ ./build.sh debian
+   ./build.sh debian
    ````
 
    It will generate a file which named linaro-rootfs.img and located at [source tree]/debian/linaro-rootfs.img
@@ -109,7 +109,7 @@
    * Yocto
 
    ````
-   $ ./build.sh yocto
+   ./build.sh yocto
    ````
 
    It will generate a file which named linaro-rootfs.img and located at [source tree]/ yocto/build/latest/rootfs.img
@@ -190,7 +190,7 @@ a third-party ISO software, such as Etcher.
 You can issue the following command to get the version of the image.
 
 ````
-$ cat /etc/version
+cat /etc/version
 ````
 
 &nbsp;  
@@ -208,7 +208,7 @@ $ cat /etc/version
 3. You can issue the following command to get the serial number.
 
 ````
-$ sudo bash tinker_3_read_sn.sh
+sudo bash tinker_3_read_sn.sh
 ````
 
 &nbsp;
@@ -383,28 +383,28 @@ The steps below show how to add swap space on Debian 11.
 1. First create a file which will be used for swap:
 
    ````
-   $ sudo fallocate -l 1G /swapfile
+   sudo fallocate -l 1G /swapfile
    ````
 2. Only the root user should be able to read and write to the swap file. Issue the command below to set the correct permissions:
 
    ````
-   $ sudo chmod 600 /swapfile
+   sudo chmod 600 /swapfile
    ````
 3. Use the mkswap tool to set up a Linux swap area on the file:
    
    ````
-   $ sudo mkswap /swapfile
+   sudo mkswap /swapfile
    ````
 4. Activate the swap file:
 
    ````
-   $ sudo swapon /swapfile
+   sudo swapon /swapfile
    ````
 
 5. To make the change permanent open the /etc/fstab file:
  
    ````
-   $ sudo vim /etc/fstab
+   sudo vim /etc/fstab
    ````
    and paste the following line:
 
@@ -414,7 +414,7 @@ The steps below show how to add swap space on Debian 11.
 6. Verify whether the swap is active using either the swapon or free command as shown below:
 
    ````
-   $ sudo swapon --show
+   sudo swapon --show
    ````
 
    ````
@@ -424,7 +424,7 @@ The steps below show how to add swap space on Debian 11.
    ````
 
    ````
-   $ sudo free -h
+   sudo free -h
    ````
 
    ````
@@ -444,7 +444,7 @@ The steps below show how to add swap space on Debian 11.
 1. Open a terminal in full screen mode and run the following command:
    
    ````
-   $ tinker-power-management
+   tinker-power-management
    ````
 
 2. Adjust CPU or GPU Governor:
@@ -608,7 +608,7 @@ Applications can be automatically started in a couple of ways:
    a. Edit autostart file
 
    ````
-   $ vim ~/.config/autostart/termianl-xfce4.desktop
+   vim ~/.config/autostart/termianl-xfce4.desktop
    ````
 
    b. Add application contents
@@ -677,13 +677,13 @@ This is a sample to print logs into dmesg, to set the applications will automati
 1. Open Terminal and text the following command:
 
    ````
-   $ sudo tar -cvf /home/linaro/Desktop/$(date +'%Y%m%d_%H%M')_log.tar /var/log
+   sudo tar -cvf /home/linaro/Desktop/$(date +'%Y%m%d_%H%M')_log.tar /var/log
    ````
 
 2. Generate the file name like the following example
 
    ````
-   $ ls ~/Desktop/
+   ls ~/Desktop/
 
    20230908_0313_log.tar
    ````
