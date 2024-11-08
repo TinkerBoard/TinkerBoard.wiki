@@ -693,6 +693,11 @@ This is a sample to print logs into dmesg, to set the applications will automati
    ````
    tar -xvf 20230908_0313_log.tar
    ````
+## 1.16 ASUS API Documentation
+* ASUS API Programming Guide: 
+[Asus_API_Programming_Guide_v1.06_20240516.pdf](https://github.com/user-attachments/files/17674797/Asus_API_Programming_Guide_v1.06_20240516.pdf)
+* ASUS EAPI (Library, header files, and sample code): 
+[asusapi_1.0.6-1_aarch64-linux-gnu.zip](https://github.com/user-attachments/files/17674818/asusapi_1.0.6-1_aarch64-linux-gnu.zip)
 
 &nbsp;
 
