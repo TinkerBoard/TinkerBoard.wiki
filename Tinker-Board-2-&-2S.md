@@ -841,39 +841,39 @@ sudo reboot
 **3. Initiale a Repo client**  
    Run repo init to get the latest version of Repo with its most recent bug fixes. You must specify a URL for the manifest, which specifies where the various repositories included in the Android source are placed within your working directory. For different projects, you must also specify the manifest branch or revision with option "-b REVISION".
 ````
-repo init -u https://github.com/TinkerBoard-Android/manifest.git -b REVISION
+repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b REVISION
 ````
 Optionally, you can also specify the initial manifest file with the option "-m NAME.xml" for the specific release for that project.
 ````
-repo init -u https://github.com/TinkerBoard-Android/manifest.git -b REVISION -m NAME.xml
+repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b REVISION -m NAME.xml
 ````
  * **Android 10:**    
     ````
-    repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android10-rk3399
+    repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android10-rk3399
     ````
     or
     ````
-    repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android10-rk3399 -m tinker_board_2-android10-0.0.3.xml
+    repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android10-rk3399 -m tinker_board_2-android10-0.0.3.xml
     ````
     or
     ````
-    repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android10-rk3399 -m tinker_board_2-android10-1.0.0.xml
+    repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android10-rk3399 -m tinker_board_2-android10-1.0.0.xml
     ````
  * **Android 11:**    
     ````
-    repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android11-rockchip
+    repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android11-rockchip
     ````
     or
     ````
-    repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android11-rockchip -m tinker_board-android11-1.0.0.xml
+    repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android11-rockchip -m tinker_board-android11-1.0.0.xml
     ````
     or
     ````
-    repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android11-rockchip -m tinker_board_2-android11-2.0.1.xml
+    repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android11-rockchip -m tinker_board_2-android11-2.0.1.xml
     ````
     or
     ````
-    repo init -u https://github.com/TinkerBoard-Android/manifest.git -b android11-rockchip -m tinker_board_2-android11-2.0.3.xml
+    repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android11-rockchip -m tinker_board_2-android11-2.0.3.xml
     ````
     or
     ````
