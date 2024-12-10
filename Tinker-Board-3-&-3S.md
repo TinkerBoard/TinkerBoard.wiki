@@ -759,7 +759,7 @@ lunch Tinker_Board_3-userdebug
 ```
 
 The image which is able to be flashed to the board via UMS mode will be stored as the following in the directory where you have downloaded the source.
-&nbsp; 
+
 &nbsp;
 ./rockdev/Image-Tinker_Board_3/Tinker_Board_3-raw.img
 
@@ -825,6 +825,32 @@ The image which is able to be flashed to the board via UMS mode will be stored a
    7.After the TinkerOS image is successfully burned, disconnect all cables and remove the sd card from the Tinker Board 3
 
    8.Connect the power supply, keyboard, mouse, and monitor to your Tinker Board 3 to boot up.
+
+## 2.3 How to use adb
+
+1. Prepare an USB micro-B to Type-A cable
+
+2. Enable USB debugging in the device system settings, under Developer options.
+
+3. The Developer options screen is hidden by default. To make it visible, go to Settings > About tablet and tap Build number seven times. Return to the previous screen to find Developer options at the System > Advanced.
+
+4. You can now connect your device with USB. Connect cable micro-B side to Tinker Board 3 and Type-A side to PC.
+
+5. You can verify that your device is connected by check Device Manager.
+
+   ![圖片3](https://github.com/user-attachments/assets/75675f86-e9e0-4cf7-8861-23f871f658e4)
+
+6. If you have ever installed the ASUS_Android_USB_drivers_for_Windows, the device will appear as ASUS Android device.
+
+   ![圖片4](https://github.com/user-attachments/assets/fe120b33-6ce2-4b25-b490-423902ec84cc)
+
+7. Executing adb devices from the android_sdk/platform-tools/ directory. If connected, you'll see the device name listed as a device. The platform-tools can download from android website.
+
+   ![圖片5](https://github.com/user-attachments/assets/6cb5c8ff-9adf-441f-809c-cb3e651fff43)
+
+Ref: Android Debug Bridge (adb)  |  Android Developers (https://developer.android.com/tools/adb)
+
+&nbsp; 
 
 # 3. Hardware Guide
 
