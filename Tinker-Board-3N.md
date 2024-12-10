@@ -908,15 +908,15 @@ $ sudo apt-get install linux-tinkerboard3n
 
 5. You can verify that your device is connected by check Device Manager.
 
-![圖片3](https://github.com/user-attachments/assets/1f83f59f-7a8d-4306-acd0-7118763e1c73)
+   ![圖片3](https://github.com/user-attachments/assets/1f83f59f-7a8d-4306-acd0-7118763e1c73)
 
 6. If you have ever installed the ASUS_Android_USB_drivers_for_Windows, the device will appear as ASUS Android device.
 
-![圖片4](https://github.com/user-attachments/assets/c20ee684-a5e9-4914-bc26-e2f3e2b7e05e)
+   ![圖片4](https://github.com/user-attachments/assets/c20ee684-a5e9-4914-bc26-e2f3e2b7e05e)
 
 7. Executing adb devices from the android_sdk/platform-tools/ directory. If connected, you'll see the device name listed as a device. The platform-tools can download from android website.
 
-![圖片5](https://github.com/user-attachments/assets/a25f35e0-9e5b-45a3-bfb9-f40c15d9721c)
+   ![圖片5](https://github.com/user-attachments/assets/a25f35e0-9e5b-45a3-bfb9-f40c15d9721c)
 
 Ref: Android Debug Bridge (adb)  |  Android Developers (https://developer.android.com/tools/adb)
 
