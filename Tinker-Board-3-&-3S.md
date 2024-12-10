@@ -1022,11 +1022,9 @@ https://developer.android.com/studio/command-line/logcat
    $ adb remount
    $ adb push bootanimation.zip /system/media/bootanimation.zip
    $ adb reboot
-
    ```   
 
 4. After reboot, you can get your own Android boot animation.
-
 
 &nbsp;
 
