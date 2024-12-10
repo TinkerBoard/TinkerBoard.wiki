@@ -1030,9 +1030,26 @@ https://developer.android.com/studio/command-line/logcat
 
 # 3. Hardware Guide
 
-## 3.1 GPIO
+## 3.1 How to set a serial port console log
 
-### 3.1.1 GPIO Driving
+Hardware:
+* Tinker Board 3
+
+* Usb serial cable
+
+1. Connect Tinker Board 3 to PC with a USB serial cable
+
+2. On PC, open Putty and select Serial. 
+
+3. The Serial line can be checked from Windows >Device Manager >Ports (COM & LPT). The speed is 1500000 baud.
+
+4. Click the Open button on Putty and power the board, and some boot logs will be printed on Putty from PC:
+
+&nbsp;
+
+## 3.2 GPIO
+
+### 3.2.1 GPIO Driving
 
 | Chip, line | Current | Drive Strength | PWR | Pull | Name | Physical Pin | Physical Pin | Name | Pull | PWR | Drive strength | Current | Chip, line |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
