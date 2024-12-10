@@ -886,9 +886,9 @@ $ sudo apt-get install linux-tinkerboard3n
 
    4. Connect the Tinker Board 3N to a PC using a USB Type-C® cable.
  
-   5. Connect the power adapter to the Tinker Board 3N.
+   5. Connect the power adapter to the Tinker Board 3N.   
 
-   6. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.
+   6. Download the TinkerOS image from the Tinker Board website (https://tinker-board.asus.com/download.html) and burn it into the Tinker Board 3N using a third-party ISO software, such as Etcher.   
 
    7. After the TinkerOS image is successfully burned, disconnect all cables and remove the sd card from the Tinker Board 3N
 
@@ -896,7 +896,33 @@ $ sudo apt-get install linux-tinkerboard3n
 
 &nbsp; 
 
-## 2.3 Get log file through adb
+## 2.3 How to use adb
+
+1. Prepare an USB Type-C to Type-A cable
+
+2. Enable USB debugging in the device system settings, under Developer options.
+
+3. The Developer options screen is hidden by default. To make it visible, go to Settings > About tablet and tap Build number seven times. Return to the previous screen to find Developer options at the System > Advanced.
+
+4. You can now connect your device with USB. Connect cable Type-C side to Tinker Board 3N and Type-A side to PC.
+
+5. You can verify that your device is connected by check Device Manager.
+
+![圖片3](https://github.com/user-attachments/assets/1f83f59f-7a8d-4306-acd0-7118763e1c73)
+
+6. If you have ever installed the ASUS_Android_USB_drivers_for_Windows, the device will appear as ASUS Android device.
+
+![圖片4](https://github.com/user-attachments/assets/c20ee684-a5e9-4914-bc26-e2f3e2b7e05e)
+
+7. Executing adb devices from the android_sdk/platform-tools/ directory. If connected, you'll see the device name listed as a device. The platform-tools can download from android website.
+
+![圖片5](https://github.com/user-attachments/assets/a25f35e0-9e5b-45a3-bfb9-f40c15d9721c)
+
+Ref: Android Debug Bridge (adb)  |  Android Developers (https://developer.android.com/tools/adb)
+
+&nbsp;
+
+## 2.4 Get log file through adb
 
 * For Logcat:
 
@@ -920,7 +946,7 @@ https://developer.android.com/studio/command-line/logcat
 
 &nbsp;
 
-## 2.4 How to use ASUS debugger
+## 2.5 How to use ASUS debugger
 
 **This file describes behaviors with the new version - AsusdeDugger v3.11**
 
@@ -1026,9 +1052,9 @@ https://developer.android.com/studio/command-line/logcat
 
 &nbsp;
 
-## 2.5 Changing the boot logo
+## 2.6 Changing the boot logo
 
-### 2.5.1 Changing the boot logo
+### 2.6.1 Changing the boot logo
 
 1. Download and Install Tinker Config App
 
@@ -1056,7 +1082,7 @@ https://developer.android.com/studio/command-line/logcat
 
 &nbsp;
 
-### 2.5.2 Changing the boot animation
+### 2.6.2 Changing the boot animation
 
 1. Requirements   
    a. Type-C USB cable
@@ -1080,7 +1106,7 @@ https://developer.android.com/studio/command-line/logcat
 
 &nbsp;
 
-## 2.6 Tinker config application
+## 2.7 Tinker config application
 
 **Introduction**
 
