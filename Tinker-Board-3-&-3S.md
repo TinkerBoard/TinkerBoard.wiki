@@ -859,19 +859,18 @@ For Logcat:
 ```
 adb logcat > logcat.txt
 ```
-
 Logcat will save as logcat.txt
+
 
 For Kernel:
 
 ```
 adb shell dmesg > kernel.txt
 ```
-
 Logcat will save as kernel.txt
 
 Reference:
-https://developer.android.com/studio/command-line/adb
+https://developer.android.com/studio/command-line/adb   
 https://developer.android.com/studio/command-line/logcat
 
 &nbsp;
