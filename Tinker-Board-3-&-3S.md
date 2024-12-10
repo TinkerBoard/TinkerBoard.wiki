@@ -991,7 +991,7 @@ https://developer.android.com/studio/command-line/logcat
 
 2. Press “Boot Logo” button.
 
-   ![圖片2](https://github.com/user-attachments/assets/0cae822e-778a-4fb3-88a2-08e8a58bc8c7)
+   ![圖片2](https://github.com/user-attachments/assets/59afd5c0-9571-4011-9b02-250a1e5a5213)
 
 3. Press “Change Image” button.
 
