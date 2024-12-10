@@ -854,7 +854,7 @@ Ref: Android Debug Bridge (adb)  |  Android Developers (https://developer.androi
 
 ## 2.4 Get log file through adb
 
-For Logcat:
+*For Logcat:
 
 ```
 adb logcat > logcat.txt
@@ -862,7 +862,7 @@ adb logcat > logcat.txt
 Logcat will save as logcat.txt
 
 
-For Kernel:
+*For Kernel:
 
 ```
 adb shell dmesg > kernel.txt
