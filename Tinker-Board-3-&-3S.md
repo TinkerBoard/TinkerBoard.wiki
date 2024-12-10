@@ -1011,7 +1011,7 @@ https://developer.android.com/studio/command-line/logcat
 
    b. bootanimation.zip file
 
-   You can create a bootanimation.zip by yourself or download it from the Internet.
+   (You can create a bootanimation.zip by yourself or download it from the Internet.)
 
 2. Connect Tinker Board 3 to PC with Micro USB cable.
 
