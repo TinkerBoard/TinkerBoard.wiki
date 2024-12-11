@@ -1035,7 +1035,11 @@ https://developer.android.com/studio/command-line/logcat
 Hardware:
 * Tinker Board 3
 
+   ![圖片1](https://github.com/user-attachments/assets/283e179d-afe1-430b-bc7e-ab49605dd712)
+
 * Usb serial cable
+
+   ![圖片2](https://github.com/user-attachments/assets/dd24abdc-9f11-4d46-a40c-4d3465e91555)
 
 1. Connect Tinker Board 3 to PC with a USB serial cable
 
@@ -1043,7 +1047,11 @@ Hardware:
 
 3. The Serial line can be checked from Windows >Device Manager >Ports (COM & LPT). The speed is 1500000 baud.
 
+   ![圖片3](https://github.com/user-attachments/assets/f9b78bfb-0171-4e8b-ae8e-081024dbdd1e)
+
 4. Click the Open button on Putty and power the board, and some boot logs will be printed on Putty from PC:
+
+   ![圖片4](https://github.com/user-attachments/assets/11068c0e-07cf-4200-9186-5200e699c8e8)
 
 &nbsp;
 
