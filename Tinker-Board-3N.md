@@ -1177,8 +1177,7 @@ mipi2lvds2_AM1280800P2TZQW, mipi2lvds2_G185XW01, mipi2lvds2_G240HVT01
 
    ![圖片8](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/2573bd03-4f14-4aad-b826-29c55d34493f)
 
-   *Note: Changes will not take effect immediately, please reboot the board each time after changes are made.*
-
+   
 
 * ***Boot Logo:** This feature allows user to change the image shown when the board is booting.*
 
