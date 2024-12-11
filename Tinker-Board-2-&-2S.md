@@ -1497,9 +1497,6 @@ Governor: simple_ondemand, performance, powersave
 ![6](https://user-images.githubusercontent.com/51226852/159637718-b2077846-f61f-4d1e-9547-5494476fddb2.png)
 ![7](https://user-images.githubusercontent.com/51226852/159637728-4b89c071-fa88-48f7-bf1f-c80ba6f91498.png)
 
-> *Note: Changes will not take effect immediately, please reboot the
-> board each time after changes are made.*
-
 -   ***Boot Logo: This feature allows user to change the image shown
     when the board is booting.***
 
