@@ -1055,9 +1055,14 @@ Hardware:
 
 &nbsp;
 
-## 3.2 GPIO
+## 3.2 How to use GPIO
 
-### 3.2.1 GPIO Driving
+### 3.2.1 GPIO config table
+
+
+&nbsp;
+
+### 3.2.2 GPIO Driving
 
 | Chip, line | Current | Drive Strength | PWR | Pull | Name | Physical Pin | Physical Pin | Name | Pull | PWR | Drive strength | Current | Chip, line |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
