@@ -1082,6 +1082,27 @@ Hardware:
 | 2, 12 | GPIO: /sys/class/gpio/gpio76   UART: /dev/ttyS1 |  |  | UART1_TX_M0 | GPIO2_B4 | 37 | 38 | GPIO3_A6 | I2S3_SDI_M0 |  | GPIO: /sys/class/gpio/gpio102 | 3, 6 |
 |  |  |  |  | GND |  | 39 | 40 | GPIO3_A5 | I2S0_SDO_M0 |  | GPIO: /sys/class/gpio/gpio101 | 3, 5 |
 
+* Input control example
+  
+   ```
+   # Export the GPIO pin (For example. pin#11)
+   echo 11 > /sys/class/gpio/export
+   # Set the GPIO pin to INPUT mode
+   echo in > /sys/class/gpio/gpio11/direction
+   # Get the value
+   cat /sys/class/gpio/gpio11/value
+   ```   
+
+* Output control example
+  
+   ```
+   # Export the GPIO pin (For example. pin#11)
+   echo 11 > /sys/class/gpio/export
+   # Set the GPIO pin to INPUT mode
+   echo out > /sys/class/gpio/gpio11/direction
+   # Pull the GPIO to HIGH (0 for LOW)
+   echo 1 > /sys/class/gpio/gpio11/value
+   ``` 
 
 &nbsp;
 
