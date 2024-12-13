@@ -134,4 +134,4 @@ sudo echo "0" > /sys/class/gpio/gpio158/value
 
 ## 3.1 ASUS IoT API
 
-* [ASUS Connectivity Manager Command Line Interface User Manual V1.0](https://tinker-board.asus.com/tw/documentation/ter.html#api)
+* [ASUS Connectivity Manager Command Line Interface User Manual V1.0](https://tinker-board.asus.com/download/Asus_Connectivity_Manager_v1.0_20220208.pdf)
