@@ -1065,6 +1065,8 @@ Hardware:
 | 0, 12 | GPIO: /sys/class/gpio/gpio12  I2C: /dev/i2c-1 | | | I2C1_SDL | GPIO0_B4 | 3 | 4 | | VCC5V_SYS |  | | |
 | 0, 11 | GPIO: /sys/class/gpio/gpio11  I2C: /dev/i2c-1 | | | I2C1_SCA | GPIO0_B3 | 5 | 6 | | GND |  | | |
 | 0, 8 | GPIO: /sys/class/gpio/gpio8 | | CLK32K_IN | CLK32K_OUT0 | GPIO0_B0 | 7 | 8 | GPIO0_C1 | UART0_TX | PWM2_M0 | GPIO: /sys/class/gpio/gpio17   UART: /dev/ttyS0 | 0, 17 |
+|  |  |  |  | GND |  | 9 | 10 | GPIO0_C0 | UART0_RX | PWM1_M0 | GPIO: /sys/class/gpio/gpio16   UART: /dev/ttyS0 | 0, 16 |
+| 4, 18 | GPIO: /sys/class/gpio/gpio146 |  | PWM14_M1 | SPI3_CLK_M1 | GPIO4_C2 | 11 | 12 | GPIO3_A3 | I2S3_SCLKM0 |  | GPIO: /sys/class/gpio/gpio99 | 3, 3 |
 
 &nbsp;
 
