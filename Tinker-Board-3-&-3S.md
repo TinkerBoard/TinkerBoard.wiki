@@ -1059,6 +1059,9 @@ Hardware:
 
 ### 3.2.1 GPIO config table
 
+| Chip, line | Device Path | Function3 | Function2 | Function1 | GPIO | Pin# | Pin# | GPIO | Function1 | Function2 | Device Path | Chip, line |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| | | | | VCC3.3V_IO | | 1 | 2 | | VCC5V_SYS |  | | |
 
 &nbsp;
 
