@@ -1067,7 +1067,8 @@ Hardware:
 | 0, 8 | GPIO: /sys/class/gpio/gpio8 | | CLK32K_IN | CLK32K_OUT0 | GPIO0_B0 | 7 | 8 | GPIO0_C1 | UART0_TX | PWM2_M0 | GPIO: /sys/class/gpio/gpio17   UART: /dev/ttyS0 | 0, 17 |
 |  |  |  |  | GND |  | 9 | 10 | GPIO0_C0 | UART0_RX | PWM1_M0 | GPIO: /sys/class/gpio/gpio16   UART: /dev/ttyS0 | 0, 16 |
 | 4, 18 | GPIO: /sys/class/gpio/gpio146 |  | PWM14_M1 | SPI3_CLK_M1 | GPIO4_C2 | 11 | 12 | GPIO3_A3 | I2S3_SCLKM0 |  | GPIO: /sys/class/gpio/gpio99 | 3, 3 |
-| 4, 19 | GPIO: /sys/class/gpio/gpio147 |  | PWM15_IR_M1 | SPI3_MOSI_M1 | GPIO4_C3 | 13 | 14 |  | GND |  |  |  |
+| 4, 19 | GPIO: /sys/class/gpio/gpio147   SPI: /dev/spidev3 |  | PWM15_IR_M1 | SPI3_MOSI_M1 | GPIO4_C3 | 13 | 14 |  | GND |  |  |  |
+| 4, 21 | GPIO: /sys/class/gpio/gpio149   SPI: /dev/spidev3 | UART9_TX_M1 | PWM12_M1 | SPI3_MISO_M1 | GPIO4_C5 | 15 | 16 | GPIO0_C7 | UART0_CTSn | PWM0_M1 | GPIO: /sys/class/gpio/gpio23 | 0, 23 |
 
 &nbsp;
 
