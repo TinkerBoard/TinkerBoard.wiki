@@ -87,7 +87,7 @@
 | 3, 30 | GPIO: /sys/class/gpio/gpio126 |  | I2S0_SDO1 | GPIO3_D6 | 29 | 30 |  | GND |  |  |  |
 | 3, 29 | GPIO: /sys/class/gpio/gpio125 |  | I2S0_SDO2 | GPIO3_D5 | 31 | 32 | GPIO4_C2 | PWM0 |  | GPIO: /sys/class/gpio/gpio146   ​PWM: /sys/class/pwm/pwmchip0 | 4, 18 |
 | 4, 22 | GPIO: /sys/class/gpio/gpio150   PWM: /sys/class/pwm/pwmchip1 |  | PWM1 | GPIO4_C6 | 33 | 34 |  | GND |  |  |  |
-|3, 25   3, 26 | GPIO: /sys/class/gpio/gpio121   GPIO: /sys/class/gpio/gpio122 |  | I2S0_RX   I2S0_TX | GPIO3_D1   GPIO3_D2 | 35 | 36 | GPIO2_C2 | UART0_CTSN |  | GPIO: /sys/class/gpio/gpio82   UART: /dev/ttyS0 | 2, 18 |
+| 3, 25   3, 26 | GPIO: /sys/class/gpio/gpio121   GPIO: /sys/class/gpio/gpio122 |  | I2S0_RX   I2S0_TX | GPIO3_D1   GPIO3_D2 | 35 | 36 | GPIO2_C2 | UART0_CTSN |  | GPIO: /sys/class/gpio/gpio82   UART: /dev/ttyS0 | 2, 18 |
 | 4, 21 | GPIO: /sys/class/gpio/gpio149 |  | SPDIF_TX | GPIO4_C5 | 37 | 38 | GPIO3_D3 | I2S1_SDI0 |  | GPIO: /sys/class/gpio/gpio123 | 3, 27 |
 |  |  |  | GND |  | 39 | 40 | GPIO3_D7 | I2S1_SDO0 |  | GPIO: /sys/class/gpio/gpio127 | 3, 31 |
 
