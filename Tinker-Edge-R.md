@@ -69,6 +69,7 @@
 | Chip, line | Device Path | Function2 | Function1 | GPIO | Pin# | Pin# | GPIO | Function1 | Function2 | Device Path | Chip, line |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | VCC3.3V_IO | | 1 | 2 |  | VCC5V_SYS |  |  |  |
+| 2, 9 | GPIO: /sys/class/gpio/gpio73   I2C: /dev/i2c-6 |  | I2C6_SDA | GPIO2_B1 | 3 | 4 |  | VCC5V_SYS |  |  |  |
 
 &nbsp;
 
