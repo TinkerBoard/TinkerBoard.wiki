@@ -62,7 +62,17 @@
 
 # 2. Hardware Guide
 
-## 2.1 GPIO Application note
+## 2.1 How to use GPO
+
+## 2.1.1 GPIO config table
+
+| Chip, line | Device Path | Function2 | Function1 | GPIO | Pin# | Pin# | GPIO | Function1 | Function2 | Device Path | Chip, line |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | VCC3.3V_IO | | 1 | 2 |  | VCC5V_SYS |  |  |  |
+
+&nbsp;
+
+## 2.1.2 GPIO application note
 
 Due to hardware design limitations of certain pins, some designs incorporate level shifters, so there are a few things to keep in mind when using them.
 
