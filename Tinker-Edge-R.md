@@ -72,6 +72,26 @@
 | 2, 9 | GPIO: /sys/class/gpio/gpio73   I2C: /dev/i2c-6 |  | I2C6_SDA | GPIO2_B1 | 3 | 4 |  | VCC5V_SYS |  |  |  |
 | 2, 10 | GPIO: /sys/class/gpio/gpio74   I2C: /dev/i2c-6 |  | I2C6_SCL | GPIO2_B2 | 5 | 6 |  | GND |  |  |  |
 | 2, 25 | GPIO: /sys/class/gpio/gpio89 |  | TEST_CLKOUT1 | GPIO2_D1 | 7 | 8 | GPIO2_C1 | UART0_TXD |  | GPIO: /sys/class/gpio/gpio81   UART: /dev/ttyS0 | 2, 17 |
+|  |  |  | GND |  | 9 | 10 | GPIO2_C0 | UART0_RXD |  | GPIO: /sys/class/gpio/gpio80   UART: /dev/ttyS0 | 2, 16 |
+| 2, 19 | GPIO: /sys/class/gpio/gpio83   UART: /dev/ttyS0 |  | UART0_RTSN | GPIO2_C3 | 11 | 12 | GPIO3_D0 | I2S0_SCLK |  | GPIO: /sys/class/gpio/gpio120 | 3, 24 |
+| 2, 21 | GPIO: /sys/class/gpio/gpio85   SPI: /dev/spidev5 |  | SPI5_TX | GPIO2_C5 | 13 | 14 |  | GND |  |  |  |
+| 2, 20 | GPIO: /sys/class/gpio/gpio84   SPI: /dev/spidev5 |  | SPI5_RX | GPIO2_C4 | 15 | 16 | GPIO2_C6 | SPI5_CLK |  | GPIO: /sys/class/gpio/gpio86  
+ SPI: /dev/spidev5 | 2, 22 |
+|  |  |  | VCC3.3V_IO |  | 17 | 18 | GPIO2_C7 | SPI5_CSN0 |  | GPIO: /sys/class/gpio/gpio87   SPI: /dev/spidev5.0 | 2, 23 |
+| 1, 8 | GPIO: /sys/class/gpio/gpio40   SPI: /dev/spidev1   UART: /dev/ttyS4 | UART4_TXD | SPI1_TXD | GPIO1_B0 | 19 | 20 |  | GND |  |  |  |
+| 1, 7 | GPIO: /sys/class/gpio/gpio39   SPI: /dev/spidev1   UART: /dev/ttyS4 | UART4_RXD | SPI1_RXD | GPIO1_A7 | 21 | 22 | GPIO3_D4 | I2S0_SDO3 |  | GPIO: /sys/class/gpio/gpio124 | 3, 28 |
+| 1, 9 | GPIO: /sys/class/gpio/gpio41   SPI: /dev/spidev1 |  | SPI1_CLK | GPIO1_B1 | 23 | 24 | GPIO1_B2 | SPI1_CSN0 |  | GPIO: /sys/class/gpio/gpio42 
+  SPI: /dev/spidev1.0 | 1, 10 |
+|  |  |  | GND |  | 25 | 26 | GPIO0_A6 | PWM3A_IR |  | GPIO: /sys/class/gpio/gpio6   PWM: /sys/class/pwm/pwmchip3 | 0, 6 |
+| 2, 7 | GPIO: /sys/class/gpio/gpio71   I2C: /dev/i2c-7 |  | I2C7_SDA | GPIO2_A7 | 27 | 28 | GPIO2_B0 | I2C7_SCL |  | GPIO: /sys/class/gpio/gpio72   I2C: /dev/i2c-7 | 2, 8 |
+| 3, 30 | GPIO: /sys/class/gpio/gpio126 |  | I2S0_SDO1 | GPIO3_D6 | 29 | 30 |  | GND |  |  |  |
+| 3, 29 | GPIO: /sys/class/gpio/gpio125 |  | I2S0_SDO2 | GPIO3_D5 | 31 | 32 | GPIO4_C2 | PWM0 |  | GPIO: /sys/class/gpio/gpio146   ​PWM: /sys/class/pwm/pwmchip0 | 4, 18 |
+| 4, 22 | GPIO: /sys/class/gpio/gpio150   PWM: /sys/class/pwm/pwmchip1 |  | PWM1 | GPIO4_C6 | 33 | 34 |  | GND |  |  |  |
+|3, 25   3, 26 | GPIO: /sys/class/gpio/gpio121   GPIO: /sys/class/gpio/gpio122 |  | I2S0_RX   I2S0_TX | GPIO3_D1   GPIO3_D2 | 35 | 36 | GPIO2_C2 | UART0_CTSN |  | GPIO: /sys/class/gpio/gpio82   UART: /dev/ttyS0 | 2, 18 |
+| 4, 21 | GPIO: /sys/class/gpio/gpio149 |  | SPDIF_TX | GPIO4_C5 | 37 | 38 | GPIO3_D3 | I2S1_SDI0 |  | GPIO: /sys/class/gpio/gpio123 | 3, 27 |
+|  |  |  | GND |  | 39 | 40 | GPIO3_D7 | I2S1_SDO0 |  | GPIO: /sys/class/gpio/gpio127 | 3, 31 |
+
+
 
 &nbsp;
 
