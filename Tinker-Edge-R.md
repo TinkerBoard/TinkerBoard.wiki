@@ -70,6 +70,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | VCC3.3V_IO | | 1 | 2 |  | VCC5V_SYS |  |  |  |
 | 2, 9 | GPIO: /sys/class/gpio/gpio73   I2C: /dev/i2c-6 |  | I2C6_SDA | GPIO2_B1 | 3 | 4 |  | VCC5V_SYS |  |  |  |
+| 2, 10 | GPIO: /sys/class/gpio/gpio74   I2C: /dev/i2c-6 |  | I2C6_SCL | GPIO2_B2 | 5 | 6 |  | GND |  |  |  |
+| 2, 25 | GPIO: /sys/class/gpio/gpio89 |  | TEST_CLKOUT1 | GPIO2_D1 | 7 | 8 | GPIO2_C1 | UART0_TXD |  | GPIO: /sys/class/gpio/gpio81   UART: /dev/ttyS0 | 2, 17 |
 
 &nbsp;
 
