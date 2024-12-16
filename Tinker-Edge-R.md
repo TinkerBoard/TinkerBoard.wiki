@@ -75,8 +75,7 @@
 |  |  |  | GND |  | 9 | 10 | GPIO2_C0 | UART0_RXD |  | GPIO: /sys/class/gpio/gpio80   UART: /dev/ttyS0 | 2, 16 |
 | 2, 19 | GPIO: /sys/class/gpio/gpio83   UART: /dev/ttyS0 |  | UART0_RTSN | GPIO2_C3 | 11 | 12 | GPIO3_D0 | I2S0_SCLK |  | GPIO: /sys/class/gpio/gpio120 | 3, 24 |
 | 2, 21 | GPIO: /sys/class/gpio/gpio85   SPI: /dev/spidev5 |  | SPI5_TX | GPIO2_C5 | 13 | 14 |  | GND |  |  |  |
-| 2, 20 | GPIO: /sys/class/gpio/gpio84   SPI: /dev/spidev5 |  | SPI5_RX | GPIO2_C4 | 15 | 16 | GPIO2_C6 | SPI5_CLK |  | GPIO: /sys/class/gpio/gpio86  
- SPI: /dev/spidev5 | 2, 22 |
+| 2, 20 | GPIO: /sys/class/gpio/gpio84   SPI: /dev/spidev5 |  | SPI5_RX | GPIO2_C4 | 15 | 16 | GPIO2_C6 | SPI5_CLK |  | GPIO: /sys/class/gpio/gpio86 SPI: /dev/spidev5 | 2, 22 |
 |  |  |  | VCC3.3V_IO |  | 17 | 18 | GPIO2_C7 | SPI5_CSN0 |  | GPIO: /sys/class/gpio/gpio87   SPI: /dev/spidev5.0 | 2, 23 |
 | 1, 8 | GPIO: /sys/class/gpio/gpio40   SPI: /dev/spidev1   UART: /dev/ttyS4 | UART4_TXD | SPI1_TXD | GPIO1_B0 | 19 | 20 |  | GND |  |  |  |
 | 1, 7 | GPIO: /sys/class/gpio/gpio39   SPI: /dev/spidev1   UART: /dev/ttyS4 | UART4_RXD | SPI1_RXD | GPIO1_A7 | 21 | 22 | GPIO3_D4 | I2S0_SDO3 |  | GPIO: /sys/class/gpio/gpio124 | 3, 28 |
