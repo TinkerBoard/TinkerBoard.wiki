@@ -79,8 +79,7 @@
 |  |  |  | VCC3.3V_IO |  | 17 | 18 | GPIO2_C7 | SPI5_CSN0 |  | GPIO: /sys/class/gpio/gpio87   SPI: /dev/spidev5.0 | 2, 23 |
 | 1, 8 | GPIO: /sys/class/gpio/gpio40   SPI: /dev/spidev1   UART: /dev/ttyS4 | UART4_TXD | SPI1_TXD | GPIO1_B0 | 19 | 20 |  | GND |  |  |  |
 | 1, 7 | GPIO: /sys/class/gpio/gpio39   SPI: /dev/spidev1   UART: /dev/ttyS4 | UART4_RXD | SPI1_RXD | GPIO1_A7 | 21 | 22 | GPIO3_D4 | I2S0_SDO3 |  | GPIO: /sys/class/gpio/gpio124 | 3, 28 |
-| 1, 9 | GPIO: /sys/class/gpio/gpio41   SPI: /dev/spidev1 |  | SPI1_CLK | GPIO1_B1 | 23 | 24 | GPIO1_B2 | SPI1_CSN0 |  | GPIO: /sys/class/gpio/gpio42 
-SPI: /dev/spidev1.0 | 1, 10 |
+| 1, 9 | GPIO: /sys/class/gpio/gpio41   SPI: /dev/spidev1 | | SPI1_CLK | GPIO1_B1 | 23 | 24 | GPIO1_B2 | SPI1_CSN0 | | GPIO: /sys/class/gpio/gpio42 SPI: /dev/spidev1.0 | 1, 10 |
 |  |  |  | GND |  | 25 | 26 | GPIO0_A6 | PWM3A_IR |  | GPIO: /sys/class/gpio/gpio6   PWM: /sys/class/pwm/pwmchip3 | 0, 6 |
 | 2, 7 | GPIO: /sys/class/gpio/gpio71   I2C: /dev/i2c-7 |  | I2C7_SDA | GPIO2_A7 | 27 | 28 | GPIO2_B0 | I2C7_SCL |  | GPIO: /sys/class/gpio/gpio72   I2C: /dev/i2c-7 | 2, 8 |
 | 3, 30 | GPIO: /sys/class/gpio/gpio126 |  | I2S0_SDO1 | GPIO3_D6 | 29 | 30 |  | GND |  |  |  |
