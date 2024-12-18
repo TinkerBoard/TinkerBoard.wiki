@@ -89,8 +89,6 @@
 | 4, 21 | GPIO: /sys/class/gpio/gpio149 |  | SPDIF_TX | GPIO4_C5 | 37 | 38 | GPIO3_D3 | I2S1_SDI0 |  | GPIO: /sys/class/gpio/gpio123 | 3, 27 |
 |  |  |  | GND |  | 39 | 40 | GPIO3_D7 | I2S1_SDO0 |  | GPIO: /sys/class/gpio/gpio127 | 3, 31 |
 
-
-
 &nbsp;
 
 ## 2.1.2 GPIO sample code
@@ -104,10 +102,83 @@ Python is a programming language that lets you work quickly and integrate system
 2. Navigate to folder
 
 ````
-   cd /usr/local/share/gpio_lib_python_rk3399PRO
+cd /usr/local/share/gpio_lib_python_rk3399PRO
 ````
 
+3. Install Python GPIO library for Tinker Board 2 for python and python3
 
+````
+sudo python setup.py install
+sudo python3 setup.py install
+````
+
+4. Reference code. There’re few sample codes under this folder
+
+````
+cd /usr/local/share/gpio_lib_python_rk3399PRO/test
+````
+
+To check the sample code by ‘nano forloop.py’ and you can see the following codes.
+
+Sample forloop functions: set the all gpio value to high and then set all gpio value to low
+
+````
+import ASUS.GPIO as GPIO
+import unittest
+import time
+# to use ASUS tinker board pin numbers
+GPIO.setmode(GPIO.BOARD)
+
+# set up GPIO output channel, we set GPIO4 (Pin 7) to OUTPUT
+
+n = 40
+
+for counter in range (1, n+1):
+        if counter == 1 or \
+           counter == 2 or \
+           counter == 4 or \
+           counter == 6 or \
+           counter == 9 or \
+           counter == 14 or \
+           counter == 17 or \
+           counter == 20 or \
+           counter == 25 or \
+           counter == 30 or \
+           counter == 34 or \
+           counter == 39 :
+                continue
+        GPIO.setup(counter, GPIO.OUT)
+        GPIO.output(counter,GPIO.HIGH)
+        time.sleep(1)
+
+
+for counter in range (1, n+1):
+        if counter == 1 or \
+           counter == 2 or \
+           counter == 4 or \
+           counter == 6 or \
+           counter == 9 or \
+           counter == 14 or \
+           counter == 17 or \
+           counter == 20 or \
+           counter == 25 or \
+           counter == 30 or \
+           counter == 34 or \
+           counter == 39 :
+                continue
+        GPIO.output(counter,GPIO.LOW)
+        time.sleep(1)
+````
+
+To run the python sample code by the following commands:
+
+````
+sudo python forloop.py
+````
+
+Ps: Please reference the pin value by ‘gpio readall’.
+
+&nbsp;
 
 ## 2.1.3 GPIO application note
 
