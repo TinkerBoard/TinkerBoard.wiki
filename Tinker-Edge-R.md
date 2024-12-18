@@ -180,6 +180,12 @@ Ps: Please reference the pin value by ‘gpio readall’.
 
 &nbsp;
 
+**Mraa library for debian**
+
+*Class
+
+&nbsp;
+
 ## 2.1.3 GPIO application note
 
 Due to hardware design limitations of certain pins, some designs incorporate level shifters, so there are a few things to keep in mind when using them.
