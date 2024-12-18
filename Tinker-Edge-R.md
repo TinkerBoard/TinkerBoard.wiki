@@ -99,6 +99,14 @@
 
 Python is a programming language that lets you work quickly and integrate systems more effectively. The default tinker Edge R image have installed the gpio library for python . You can ignore the step 2 and 3.
 
+1. Reference the pin mapping by the above tables
+
+2. Navigate to folder
+
+````
+cd /usr/local/share/gpio_lib_python_rk3399PRO
+````
+
 
 
 ## 2.1.3 GPIO application note
