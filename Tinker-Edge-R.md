@@ -93,7 +93,11 @@
 
 &nbsp;
 
-## 2.1.2 GPIO application note
+## 2.1.2 GPIO sample code
+
+* Python
+
+## 2.1.3 GPIO application note
 
 Due to hardware design limitations of certain pins, some designs incorporate level shifters, so there are a few things to keep in mind when using them.
 
