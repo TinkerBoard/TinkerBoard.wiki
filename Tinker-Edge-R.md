@@ -193,7 +193,7 @@ Ps: Please reference the pin value by ‘gpio readall’.
 * Index Class
 
 - Gpio
-| | Field | Index Value | 
+| TinkerBoard | Field | Index Value | 
 | --- | --- | --- |
 | TinkerBoard | TINKERBOARD_PIN3 | 3 | 
 
