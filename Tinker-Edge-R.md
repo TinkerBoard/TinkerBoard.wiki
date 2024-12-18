@@ -182,7 +182,10 @@ Ps: Please reference the pin value by ‘gpio readall’.
 
 **Mraa library for debian**
 
-*Class
+* Class
+
+| class | constructor | class | constructor |
+| Gpio | Gpio(int pin_index) | Pwm | Pwm (int pin_index) | 
 
 &nbsp;
 
