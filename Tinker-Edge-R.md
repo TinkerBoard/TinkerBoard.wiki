@@ -97,6 +97,10 @@
 
 **Python**
 
+Python is a programming language that lets you work quickly and integrate systems more effectively. The default tinker Edge R image have installed the gpio library for python . You can ignore the step 2 and 3.
+
+
+
 ## 2.1.3 GPIO application note
 
 Due to hardware design limitations of certain pins, some designs incorporate level shifters, so there are a few things to keep in mind when using them.
