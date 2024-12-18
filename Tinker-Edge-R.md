@@ -192,11 +192,59 @@ Ps: Please reference the pin value by ‘gpio readall’.
 
 * Index Class
 
-- Gpio
+-Gpio
 
 | TinkerBoard | Field | Index Value | 
 | --- | --- | --- |
 | TinkerBoard | TINKERBOARD_PIN3 | 3 | 
+| TinkerBoard | TINKERBOARD_PIN5 | 5 |
+| TinkerBoard | TINKERBOARD_PIN7 | 7 |
+| TinkerBoard | TINKERBOARD_PIN8 | 8 |
+| TinkerBoard | TINKERBOARD_PIN10 | 10 |
+| TinkerBoard | TINKERBOARD_PIN11 | 11 |
+| TinkerBoard | TINKERBOARD_PIN12 | 12 |
+| TinkerBoard | TINKERBOARD_PIN13 | 13 |
+| TinkerBoard | TINKERBOARD_PIN15 | 15 |
+| TinkerBoard | TINKERBOARD_PIN16 | 16 |
+| TinkerBoard | TINKERBOARD_PIN18 | 18 |
+| TinkerBoard | TINKERBOARD_PIN19 | 19 |
+| TinkerBoard | TINKERBOARD_PIN21 | 21 |
+| TinkerBoard | TINKERBOARD_PIN22 | 22 |
+| TinkerBoard | TINKERBOARD_PIN23 | 23 |
+| TinkerBoard | TINKERBOARD_PIN24 | 24 |
+| TinkerBoard | TINKERBOARD_PIN26 | 26 |
+| TinkerBoard | TINKERBOARD_PIN27 | 27 |
+| TinkerBoard | TINKERBOARD_PIN28 | 28 |
+| TinkerBoard | TINKERBOARD_PIN29 | 29 |
+| TinkerBoard | TINKERBOARD_PIN31 | 31 |
+| TinkerBoard | TINKERBOARD_PIN32 | 32 |
+| TinkerBoard | TINKERBOARD_PIN33 | 33 |
+| TinkerBoard | TINKERBOARD_PIN35 | 35 |
+| TinkerBoard | TINKERBOARD_PIN36 | 36 |
+| TinkerBoard | TINKERBOARD_PIN37 | 37 |
+| TinkerBoard | TINKERBOARD_PIN38 | 38 |
+| TinkerBoard | TINKERBOARD_PIN40 | 40 |
+
+-I2C
+
+| TinkerBoard2I2C | Field | Index Value | The Uart Interface |
+| --- | --- | --- | --- |
+| TinkerBoard2I2C | TINKEREDGE_R_I2C6 | 0 | I2c6 |
+| TinkerBoard2I2C | TINKEREDGE_R_I2C7 | 1 | I2c7 |
+
+-Spi
+
+| TinkerBoard2UART | Field | Index Value | The Uart Interface |
+| --- | --- | --- | --- |
+| TinkerBoard2UART | TINKEREDGE_R_SPI1 | 0 | Spi1 |
+| TinkerBoard2UART | TINKEREDGE_R_SPI5 | 1 | Spi5 |
+
+-Uart
+
+| TinkerBoard2UART | Field | Index Value | The Uart Interface |
+| --- | --- | --- | --- |
+| TinkerBoard2UART | TINKEREDGE_R_UART0 | 0 | uart0 |
+| TinkerBoard2UART | TINKEREDGE_R_UART4 | 1 | uart4 |
 
 
 &nbsp;
