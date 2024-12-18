@@ -187,6 +187,16 @@ Ps: Please reference the pin value by ‘gpio readall’.
 | class | constructor | class | constructor |
 | --- | --- | --- | --- |
 | Gpio | Gpio(int pin_index) | Pwm | Pwm (int pin_index) | 
+| I2c | I2c (int i2c_index) | Uart | Uart(int uart_index) | 
+| Spi | Spi (int spi_index) |  |  | 
+
+* Index Class
+
+- Gpio
+| | Field | Index Value | 
+| --- | --- | --- |
+| TinkerBoard | TINKERBOARD_PIN3 | 3 | 
+
 
 &nbsp;
 
