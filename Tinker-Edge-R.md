@@ -185,6 +185,7 @@ Ps: Please reference the pin value by ‘gpio readall’.
 * Class
 
 | class | constructor | class | constructor |
+| --- | --- | --- | --- |
 | Gpio | Gpio(int pin_index) | Pwm | Pwm (int pin_index) | 
 
 &nbsp;
