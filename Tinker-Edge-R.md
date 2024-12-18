@@ -95,7 +95,7 @@
 
 ## 2.1.2 GPIO sample code
 
-* Python
+** Python **
 
 ## 2.1.3 GPIO application note
 
