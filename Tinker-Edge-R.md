@@ -104,7 +104,7 @@ Python is a programming language that lets you work quickly and integrate system
 2. Navigate to folder
 
 ````
-cd /usr/local/share/gpio_lib_python_rk3399PRO
+   cd /usr/local/share/gpio_lib_python_rk3399PRO
 ````
 
 
