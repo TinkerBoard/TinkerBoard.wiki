@@ -254,7 +254,70 @@ Ps: Please reference the pin value by ‘gpio readall’.
 -GPIO
 
 -> mraa-gpio tools
-   
+
+````
+Check mraa-gpio tools functions
+root@linaro-alip:/# mraa-gpio --help
+Invalid command, options are:
+list              List pins
+set pin level     Set pin to level (0/1)
+setraw pin level  Set pin to level (0/1) via mmap (if available)
+get pin           Get pin level
+getraw pin        Get pin level via mmap (if available)
+monitor pin       Monitor pin level changes
+version           Get mraa version and board name
+````
+
+````
+List 40 GPIO functions
+root@linaro-alip:/# mraa-gpio list
+01         3V3: 
+02          5V: 
+03 GPIO2B1:I2C: GPIO I2C  
+04          5V: 
+05 GPIO2B2:I2C: GPIO I2C  
+06         GND: 
+07 GPIO2D1:TES: GPIO 
+08 GPIO2C1:UAR: GPIO UART 
+09         GND: 
+10 GPIO2C0:UAR: GPIO UART 
+11 GPIO2C3:UAR: GPIO UART 
+12 GPIO3D0:I2S: GPIO 
+13 GPIO2C5:SPI: GPIO SPI  
+14         GND: 
+15 GPIO2C4:SPI: GPIO SPI  
+16 GPIO2C6:SPI: GPIO SPI  
+17         3V3: 
+18 GPIO2C7:SPI: GPIO SPI  
+19 GPIO1B0:SPI: GPIO SPI  UART 
+20         GND: 
+21 GPIO1A7:SPI: GPIO SPI  UART 
+22 GPIO3D4:I2S: GPIO 
+23 GPIO1B1:SPI: GPIO SPI  
+24 GPIO1B2:SPI: GPIO SPI  
+25         GND: 
+26 GPIO0A6:PWM: GPIO PWM  
+27 GPIO2A7:I2C: GPIO I2C  
+28 GPIO2B0:I2C: GPIO I2C  
+29 GPIO3D6:I2S: GPIO 
+30         GND: 
+31 GPIO3D5:I2S: GPIO 
+32 GPIO4C2:PWM: GPIO PWM  
+33 GPIO4C6:PWM: GPIO PWM  
+34         GND: 
+35 GPIO3D1:I2S: GPIO 
+36 GPIO2C2:UAR: GPIO UART 
+37 GPIO4C5:SPD: GPIO 
+38 GPIO3D3:I2S: GPIO 
+39         GND: 
+40 GPIO3D7:I2S: GPIO 
+````
+
+````
+Set the GPIO PIN3
+root@linaro-alip:/# sudo mraa-gpio set 3 1    //PIN3 pull high
+root@linaro-alip:/# sudo mraa-gpio set 3 0    //PIN3 pull low
+````
 
 &nbsp;
 
