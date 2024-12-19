@@ -319,6 +319,320 @@ root@linaro-alip:/# sudo mraa-gpio set 3 1    //PIN3 pull high
 root@linaro-alip:/# sudo mraa-gpio set 3 0    //PIN3 pull low
 ````
 
+-> Python3 API
+
+````
+root@linaro-alip:/# python3 gpio.py
+
+gpio.py:
+=============================================================================
+# Example Usage: Toggles GPIO 3 and 5 continuously in an alternative pattern
+
+import mraa
+import time
+
+# initialise gpio 3
+gpio_1 = mraa.Gpio(mraa.TINKERBOARD_PIN3)
+
+# initialise gpio 5
+gpio_2 = mraa.Gpio(mraa.TINKERBOARD_PIN5)
+
+# set gpio 3 to output
+gpio_1.dir(mraa.DIR_OUT)
+
+# set gpio 5 to output
+gpio_2.dir(mraa.DIR_OUT)
+
+# toggle both gpio's
+while True:
+    gpio_1.write(1)
+    gpio_2.write(0)
+
+    time.sleep(1)
+
+    gpio_1.write(0)
+    gpio_2.write(1)
+
+    time.sleep(1)
+=============================================================================
+````
+
+- I2C
+
+-> Firstly, modify the /boot/config.txt file as following and then reboot to enable I2C6 and I2C7.
+
+````
+##### Hardware Interface Config #####
+
+## Note: uart4 and spi1 are the same pins. Set the latter one while both on. ##
+
+intf:fiq_debugger=on
+#intf:uart0=off
+#intf:uart4=off
+intf:i2c6=on
+intf:i2c7=on
+#intf:i2s0=off
+#intf:spdif=off
+#intf:spi1=off
+#intf:spi5=off
+#intf:pwm0=off
+#intf:pwm1=off
+#intf:pwm3a=off
+````
+
+-> mraa-i2c tools
+
+````
+Check mraa-i2c tools functions
+root@linaro-alip:/# mraa-i2c --help
+Invalid command, options are:
+version                   Get mraa version and board name
+list                      List available busses
+detect bus                List detected devices on specified bus
+get bus device reg        Get value from specified device register
+set bus device reg value  Set specified device register to value
+````
+
+````
+Test by DS3231 RTC device for i2c6
+root@linaro-alip:/# sudo mraa-i2c detect 0
+00: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+50: -- -- -- -- -- -- -- 57 -- -- -- -- -- -- -- --
+60: -- -- -- -- -- -- -- -- 68 -- -- -- -- -- -- --
+70: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+root@linaro-alip:/# sudo mraa-i2c set 0 0x68 0x7 0x3B
+Device 68, Register = 07, Value = 3B
+root@linaro-alip:/# sudo mraa-i2c get 0 0x68 0x7
+Register 0X7 = 0X3B
+````
+
+- Pwm
+
+-> Firstly, modify the /boot/config.txt file as following and then reboot to enable PWM0, PWM1 and PWM3a.
+
+````
+##### Hardware Interface Config #####
+
+## Note: uart4 and spi1 are the same pins. Set the latter one while both on. ##
+
+intf:fiq_debugger=on
+#intf:uart0=off
+#intf:uart4=off
+#intf:i2c6=off
+#intf:i2c7=off
+#intf:i2s0=off
+#intf:spdif=off
+#intf:spi1=off
+#intf:spi5=off
+intf:pwm0=on
+intf:pwm1=on
+intf:pwm3a=on
+````
+
+-> Python3 API
+
+
+````
+root@linaro-alip:/# python3 pwm.py
+
+pwm.py:
+=============================================================================
+# Example Usage: Generates PWM0 at a step rate of 0.01 continuously.
+
+import mraa
+import time
+
+# initialise PWM
+x = mraa.Pwm(mraa.TINKERBOARD_PIN32)
+
+# set PWM period
+x.period_us(700)
+
+# enable PWM
+x.enable(True)
+
+value= 0.0
+
+while True:
+    # write PWM value
+    x.write(value)
+
+    time.sleep(0.05)
+
+    value = value + 0.01
+    if value >= 1:
+        value = 0.0
+=============================================================================
+````
+
+- Spi
+
+-> Firstly, modify the /boot/config.txt file as following and then reboot to enable SPI1 and SPI5.
+
+````
+##### Hardware Interface Config #####
+
+## Note: uart4 and spi1 are the same pins. Set the latter one while both on. ##
+
+intf:fiq_debugger=on
+#intf:uart0=off
+#intf:uart4=off
+#intf:i2c6=off
+#intf:i2c7=off
+#intf:i2s0=off
+#intf:spdif=off
+intf:spi1=on
+intf:spi5=on
+#intf:pwm0=off
+#intf:pwm1=off
+#intf:pwm3a=off
+````
+
+-> Python3 API
+
+````
+root@linaro-alip:/# python3 spi_loopback.py
+
+spi_loopback.py:
+=============================================================================
+# Example Usage: Loopbacks data between SPI1 MISO and MOSI 100 times
+
+import mraa as m
+import random as rand
+
+# intialise SPI
+dev = m.Spi(m.TINKEREDGE_R_SPI1)
+
+for x in range(0,100):
+    txbuf = bytearray(4)
+    for y in range(0,4):
+        txbuf[y] = rand.randrange(0, 256)
+
+    print("txbuf=",txbuf)
+
+    # send and receive data through SPI
+    rxbuf = dev.write(txbuf)
+    print("rxbuf=",rxbuf)
+    if rxbuf != txbuf:
+        print("Data mismatch!")
+        exit(1)
+=============================================================================
+````
+
+- Uart
+
+-> Firstly, modify the /boot/config.txt file as following and then reboot to enable UART0 and UART4.
+
+````
+##### Hardware Interface Config #####
+
+## Note: uart4 and spi1 are the same pins. Set the latter one while both on. ##
+
+intf:fiq_debugger=on
+intf:uart0=on
+intf:uart4=on
+#intf:i2c6=off
+#intf:i2c7=off
+#intf:i2s0=off
+#intf:spdif=off
+#intf:spi1=off
+#intf:spi5=off
+#intf:pwm0=off
+#intf:pwm1=off
+#intf:pwm3a=off
+````
+
+-> mraa-uart tools
+
+````
+Check mraa-uart tool functions
+root@linaro-alip:/# mraa-uart --help
+Usage: mraa-uart { list | dev device } [ baud bps ] [ databits d ] [ parity p ] [ stopbits s ] [ ctsrts mode ] [ send string ] [ recv timeout ] [ show ]
+
+Simple tool to test UART functionality. Needs either list or dev arguments, the others are optional
+   list     : lists uarts on the system (non intrusive)
+   dev      : select uart device, can be by name, by device name or by index (as listed in list)
+   baud     : set the baudrate to given parameter, in bits per second
+   parity   : set parity mode to given parameter - can be E, O, or N
+   stopbits : set the number of stopbits - can be 1 or 2
+   ctsrts   : set CTS/RTS flow control to either on or off
+   send     : transmits a string
+   recv     : reads data on uart for timeout seconds, and displays the result on stdout
+   show     : show settings of selected uart
+````
+
+````
+List UART device infromation by mraa-uart
+root@linaro-alip:/# mraa-uart list
+0. /dev/ttyS0   <undefined>       115200 8N1 (none) (none) 
+1. /dev/ttyS4   <undefined>         9600 8N1 (none) XONXOFF
+````
+
+````
+est UART0 TX and RX with UART cable and putty app.
+// Wait 10 seconds to listen the "HELLO" String from the Host putty.
+root@linaro-alip:/# mraa-uart dev 0 baud 115200 recv 10
+H
+E
+L
+L
+O
+
+// The Host putty console will print "HELLO_SEND" messages.
+root@linaro-alip:/# mraa-uart dev 0 baud 115200 send HELLO_SEND
+````
+
+-> Python3 API
+
+````
+Test UART0 interface by python3 mraa API.
+root@linaro-alip:/# python3 uart_send_write.py
+
+uart_send_write.py:
+=============================================================================
+# Example Usage: Sends some info messages in the form of bytearray and strings
+#                along with `X` flag and prints the response from other end.
+#                This example requires uart_receiver.py to be running on the
+#                other end.
+
+import mraa
+import sys
+
+sys.stdout.write("Initializing UART...")
+u = mraa.Uart(mraa.TINKEREDGE_R_UART0)
+print("...done")
+
+print("Setting UART parameters: baudrate 115200, 8N1, no flow control")
+u.setBaudRate(115200)
+u.setMode(8, mraa.UART_PARITY_NONE, 1)
+#u.setFlowcontrol(False, False)
+
+msg_b = bytearray("Hello, mraa byte array!", "ascii")
+print("Sending message as a byte array: '{0}'".format(msg_b))
+u.write(msg_b)
+# Make sure the message gets out to the line.
+# It's generally unnecessary (and performance-degrading) to do this explicitly,
+# UART driver normally takes care of that, but it may be useful with specific
+# half-duplex endpoints, like Dynamixel servos.
+u.flush()
+
+print("...sent, awaiting response...")
+while True:
+    if u.dataAvailable():
+        # We are doing 1-byte reads here
+        data_byte = u.readStr(1)
+        print(data_byte)
+
+        # Just a two-way half-duplex communication example, "X" is a flag
+        if data_byte == "X":
+            u.writeStr("Yes, master!")
+=============================================================================
+````
+
 &nbsp;
 
 ## 2.1.3 GPIO application note
