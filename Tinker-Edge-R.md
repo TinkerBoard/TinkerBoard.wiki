@@ -248,6 +248,12 @@ Ps: Please reference the pin value by ‘gpio readall’.
 
 * Reference the Mraa API link:
    https://iotdk.intel.com/docs/master/mraa/python/index.html
+
+* How to test the 40 pin functions
+
+-GPIO
+
+-> mraa-gpio tools
    
 
 &nbsp;
