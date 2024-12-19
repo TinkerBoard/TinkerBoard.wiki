@@ -633,6 +633,11 @@ while True:
 =============================================================================
 ````
 
+mraa_gpio_40pin.py
+[mraa_gpio_40pin.zip](https://github.com/user-attachments/files/18191345/mraa_gpio_40pin.zip)
+
+
+
 &nbsp;
 
 ## 2.1.3 GPIO application note
