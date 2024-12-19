@@ -246,6 +246,9 @@ Ps: Please reference the pin value by ‘gpio readall’.
 | TinkerBoard2UART | TINKEREDGE_R_UART0 | 0 | uart0 |
 | TinkerBoard2UART | TINKEREDGE_R_UART4 | 1 | uart4 |
 
+* Reference the Mraa API link:
+   https://iotdk.intel.com/docs/master/mraa/python/index.html
+   
 
 &nbsp;
 
