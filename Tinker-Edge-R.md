@@ -636,6 +636,17 @@ while True:
 mraa_gpio_40pin.py
 [mraa_gpio_40pin.zip](https://github.com/user-attachments/files/18191345/mraa_gpio_40pin.zip)
 
+gpio.py
+[gpio.zip](https://github.com/user-attachments/files/18191375/gpio.zip)
+
+spi_loopback.py
+[spi_loopback.zip](https://github.com/user-attachments/files/18191378/spi_loopback.zip)
+
+pwm.py
+[pwm.zip](https://github.com/user-attachments/files/18191380/pwm.zip)
+
+uart_send_write.py
+[uart_send_write.zip](https://github.com/user-attachments/files/18191383/uart_send_write.zip)
 
 
 &nbsp;
