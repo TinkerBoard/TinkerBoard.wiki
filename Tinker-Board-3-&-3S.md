@@ -1428,6 +1428,23 @@ Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
    python3 -m pip install python-periphery
    ```
 
+* GPIO
+   - Input control example
+
+   ```
+   from periphery import GPIO
+
+   # Open GPIO /dev/gpiochip0 line 11 with input direction
+   gpio_in = GPIO("/dev/gpiochip0", 11, "in")
+   # Open GPIO /dev/gpiochip0 line 12 with output direction
+   gpio_out = GPIO("/dev/gpiochip0", 12, "out")
+
+   value = gpio_in.read()
+   gpio_out.write(not value)
+
+   gpio_in.close()
+   gpio_out.close()
+   ```
 
 
 &nbsp;
