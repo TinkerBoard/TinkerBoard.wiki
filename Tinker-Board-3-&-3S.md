@@ -1459,8 +1459,95 @@ Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
        - “#intf:pwm13=off” → “intf:pwm13=on”
        - “#intf:pwm14=off” → “intf:pwm14=on”
        - “#intf:pwm15=off” → “intf:pwm15=on”
-      
 
+   - Example.
 
+   ```
+   from periphery import PWM
+
+   # Open PWM chip 0, channel 10
+   pwm = PWM(0, 10)
+
+   # Set frequency to 1 kHz
+   pwm.frequency = 1e3
+   # Set duty cycle to 75%
+   pwm.duty_cycle = 0.75
+
+   pwm.enable()
+
+   # Change duty cycle to 50%
+   pwm.duty_cycle = 0.50
+
+   pwm.close()
+   ```
+
+* UART
+   - Enable UARTs function by modify /boot/config.txt. Then, reboot the device.
+      - “#intf:uart0=off” → “intf:uart0=on”
+      - “#intf:uart1=off” → “intf:uart1=on”
+      - “#intf:uart4=off” → “intf:uart4=on”
+      - “#intf:uart9=off” → “intf:uart9=on”
+
+   - Example.
+
+   ```
+   from periphery import Serial
+
+   # Open /dev/ttyS0 with baudrate 115200, and defaults of 8N1, no flow control
+   serial = Serial("/dev/ttyS0", 115200)
+
+   serial.write(b"Hello World!")
+
+   # Read up to 128 bytes with 500ms timeout
+   buf = serial.read(128, 0.5)
+   print(buf)
+
+   serial.close()
+   ```
+
+* I2C
+
+   - Enable I2C function by modify /boot/config.txt. Then, reboot the device.
+      - “#intf:i2c1=off” → “intf:i2c1=on”
+      - “#intf:i2c5=off” → “intf:i2c5=on”
+
+   - Example.
+
+   ```
+   from periphery import I2C
+
+   # Open i2c-1 controller
+   i2c = I2C("/dev/i2c-1")
+
+   # Read byte at address 0x100 of EEPROM at 0x50
+   msgs = [I2C.Message([0x01, 0x00]), I2C.Message([0x00], read=True)]
+   i2c.transfer(0x50, msgs)
+   print("0x100: 0x{:02x}".format(msgs[1].data[0]))
+
+   i2c.close()
+   ```
+
+* SPI
+
+   - Enable SPI function by modify /boot/config.txt. Then, reboot the device.
+      - “#intf:spi2=off” → “intf:spi2=on”
+      - “#intf:spi3=off” → “intf:spi3=on”
+
+   - Example.
+
+   ```
+   from periphery import SPI
+
+   # Open spidev2.0 with mode 0 and max speed 1MHz
+   spi = SPI("/dev/spidev2.0", 0, 1000000)
+
+   data_out = [0xaa, 0xbb, 0xcc, 0xdd]
+   data_in = spi.transfer(data_out)
+
+   print("shifted out [0x{:02x}, 0x{:02x}, 0x{:02x}, 0x{:02x}]".format(*data_out))
+   print("shifted in  [0x{:02x}, 0x{:02x}, 0x{:02x}, 0x{:02x}]".format(*data_in))
+
+   spi.close()
+   ```
 &nbsp;
 
