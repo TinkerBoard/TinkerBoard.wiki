@@ -1446,6 +1446,21 @@ Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
    gpio_out.close()
    ```
 
+* PWM
+   - Enable PWMs function by modify /boot/config.txt. Then, reboot the device.
+       - “#intf:pwm0=off” → “intf:pwm0=on”
+       - “#intf:pwm1=off” → “intf:pwm1=on”
+       - “#intf:pwm2=off” → “intf:pwm2=on”
+       - “#intf:pwm5=off” → “intf:pwm5=on”
+       - “#intf:pwm7=off” → “intf:pwm7=on”
+       - “#intf:pwm8=off” → “intf:pwm8=on”
+       - “#intf:pwm9=off” → “intf:pwm9=on”
+       - “#intf:pwm12=off” → “intf:pwm12=on”
+       - “#intf:pwm13=off” → “intf:pwm13=on”
+       - “#intf:pwm14=off” → “intf:pwm14=on”
+       - “#intf:pwm15=off” → “intf:pwm15=on”
+      
+
 
 &nbsp;
 
