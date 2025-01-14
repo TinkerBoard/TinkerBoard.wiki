@@ -1244,65 +1244,6 @@ Total current supports up to 600mA for 3V3 power on Pin1,17
 |--- | --- | --- | --- |
 | dir(Dir dir) | Dir | Set input/output | Result |
 | readDir() | void | Read input/output dir | Dir |
-| read() | void | <html>
-<body>
-<!--StartFragment-->
-Set input and read gpio value
---
-
-
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
-
--- GPIO
-
-| Tinker Board | Field | Index Value |
-|--- | --- | --- |
-| Tinker Board | TINKERBOARD_PIN4	 | 4 |
-| Tinker Board | TINKERBOARD_PIN5	 | 5 |
-| Tinker Board | TINKERBOARD_PIN6	 | 6 |
-| Tinker Board | TINKERBOARD_PIN7	 | 7 |
-| Tinker Board | TINKERBOARD_PIN8	 | 8 |
-| Tinker Board | TINKERBOARD_PIN9	 | 9 |
-| Tinker Board | TINKERBOARD_PIN10	 | 10 |
-| Tinker Board | TINKERBOARD_PIN11	 | 11 |
-| Tinker Board | TINKERBOARD_PIN12	 | 12 |
-
--- I2C
-
-| TinkerBoard3NI2C | Field | Index Value | The Uart Interface |
-|--- | --- | --- | --- |
-| TinkerBoard3NI2C | TINKERBOARD_3N_I2C5 | 0 | I2c5 |
-
--- SPI
-
-| TinkerBoard3NSPI | Field | Index Value | The Uart Interface |
-|--- | --- | --- | --- |
-| TinkerBoard3NSPI | TINKERBOARD_3N_SPI3 | 0 | Spi3 |
-
--- Uart
-
-| TinkerBoard3NUART | Field | Index Value | The Uart Interface |
-|--- | --- | --- | --- |
-| TinkerBoard3NUART | TINKERBOARD_3N_UART4 | 0 | Uart4 |
-| TinkerBoard3NUART | TINKERBOARD_3N_UART9 | 1 | Uart9 |
-
--- ADC
-
-| TinkerBoard3NADC | Field | Index Value | The Uart Interface |
-|--- | --- | --- | --- |
-| TinkerBoard3NADC | TINKERBOARD_3N_ADC6 | 0 | Adc6 |
-| TinkerBoard3NADC | TINKERBOARD_3N_ADC7 | 1 | Adc7 |
-
-* **The mraa API Class for Android**
-
--- GPIO
-
-| Methods | Parameter| Description | Return |
-|--- | --- | --- | --- |
-| dir(Dir dir) | Dir | Set input/output | Result |
-| readDir() | void | Read input/output dir | Dir |
 | read() | void | Set input and read gpio value | 0/1 |
 | write(int v) | 0/1 | Set output value | Result |
 
@@ -1365,7 +1306,7 @@ Set input and read gpio value
 | dataAvailable() | void | Check to see if data is available on the device for reading, return immediately | boolean |
 | dataAvailable(long timeout) | 1 - int_max  | Check to see if data is available on the device for reading and time out | boolean |
 | readStr(int length) | 1 - int_max | Read bytes from the device into a String object | String |
-| writeStr(String s) | String | rite bytes in String object to a device | int |
+| writeStr(String s) | String | write bytes in String object to a device | int |
 | read(byte[] data) | byte[] | Check to see if data is available on the device for reading and time out | int(read size) |
 | wrtie(byte[] data) | byte[] | Check to see if data is available on the device for reading and time out | int(write size) |
 
@@ -1393,14 +1334,15 @@ Set input and read gpio value
 
 -- I2C
 
-Enable I2C function by modify /dtoverlay/config.txt. Then, reboot the device.   
+Enable I2C function by modify /dtoverlay/config.txt. Then, reboot the device.
+   - “#intf:i2c1=off” → “intf:i2c1=on”
    - “#intf:i2c5=off” → “intf:i2c5=on”
 
    ```
    import mraa.*;
    
    // Test I2c5 interface
-   I2c i2c = new I2c(TinkerBoard3NI2C.TINKERBOARD_3N_I2C5.swigValue());
+   I2c i2c = new I2c(TinkerBoard3I2C.TINKERBOARD_3_I2C5.swigValue());
    // Test by ADXL345 accelerometer I2c device
    i2c.address((short) 0x53);
    i2c.writeReg((short)0x01, (short) 0x57);
@@ -1417,6 +1359,13 @@ Enable I2C function by modify /dtoverlay/config.txt. Then, reboot the device.
 
 Enable PWMs function by modify /dtoverlay/config.txt. Then, reboot the device.
 
+   - “#intf:pwm0=off” → “intf:pwm0=on”
+   - “#intf:pwm1=off” → “intf:pwm1=on”
+   - “#intf:pwm2=off” → “intf:pwm2=on”
+   - “#intf:pwm5=off” → “intf:pwm5=on”
+   - “#intf:pwm7=off” → “intf:pwm7=on”
+   - “#intf:pwm8=off” → “intf:pwm8=on”
+   - “#intf:pwm9=off” → “intf:pwm9=on”
    - “#intf:pwm12=off” → “intf:pwm12=on”
    - “#intf:pwm13=off” → “intf:pwm13=on”
    - “#intf:pwm14=off” → “intf:pwm14=on”
@@ -1439,13 +1388,14 @@ Enable PWMs function by modify /dtoverlay/config.txt. Then, reboot the device.
 -- SPI
 
 Enable SPI function by modify /dtoverlay/config.txt. Then, reboot the device.
+   - “#intf:spi2=off” → “intf:spi2=on”
    - “#intf:spi3=off” → “intf:spi3=on”
 
    ```
    import mraa.*;
    
    // Test Spi3 interface
-   Spi spi = new Spi(TinkerBoard3NSPI.TINKERBOARD_3N_SPI3.swigValue());
+   Spi spi = new Spi(TinkerBoard3SPI.TINKERBOARD_3_SPI3.swigValue());
    byte[] recv = spi.write(new byte[]{0x41, 0x61});
    Log.d(TAG, String.format("onCreate: recv[0]=0x%x, recv[1]=0x%x", recv[0], recv[1]));
    ```
@@ -1453,29 +1403,19 @@ Enable SPI function by modify /dtoverlay/config.txt. Then, reboot the device.
 -- UART
 
 Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
-   - “#intf:uart4=off” → “intf:uart4=on”
-   - “#intf:uart9=off” → “intf:uart9=on”
+   - “#intf:uart0=off” → “intf:uart0=on”
+   - “#intf:uart1=off” → “intf:uart1=on”
 
    ```
    import mraa.*;
    
-   // Test Uart4 interface
-   Uart uart = new Uart(TinkerBoard3NUART.TINKERBOARD_3N_UART4.swigValue());
+   // Test Uart0 interface
+   Uart uart = new Uart(TinkerBoard3UART.TINKERBOARD_3_UART0.swigValue());
    uart.defaultConfig();
    uart.setBaudRate(115200);
-   uart.writeStr("ASUS Tinker Board 3N");
+   uart.writeStr("ASUS Tinker Board 3");
    String read = uart.readStr(6);
-   Log.d(TAG, "uart4 read: " + read);
-   ```
-
--- ADC
-
-   ```
-   import mraa.*;
-
-   Aio aio6 = new Aio(TinkerBoard3NADC.TINKERBOARD_3N_ADC6.swigValue());
-   float vin_6 = aio6.readFloat();
-   Log.d(TAG, "adc6 read: " + String.valueOf(vin_6));
+   Log.d(TAG, "uart read: " + read);
    ```
 
 &nbsp;
