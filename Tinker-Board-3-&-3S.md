@@ -1420,5 +1420,15 @@ Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
 
 &nbsp;
 
+### 3.2.4 Sample code for Debian
 
+* Program with python-periphery
+
+   ```
+   python3 -m pip install python-periphery
+   ```
+
+
+
+&nbsp;
 
