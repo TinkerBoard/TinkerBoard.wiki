@@ -1042,6 +1042,9 @@ Tinker Board 3 with Android 14 OS v.1.0.1 (or later) installed. For image instal
 Optional: hardware accessories such as LED modules, monitors … etc.   
 Tinker Config is built-in and can be found in the app list.
 
+![圖片2](https://github.com/user-attachments/assets/68789778-1d99-4381-aace-fdf28e76b54e)
+
+
 
 &nbsp;
 
