@@ -1099,6 +1099,9 @@ Tinker Config is built-in and can be found in the app list.
 
    ![圖片10](https://github.com/user-attachments/assets/4fb03bbf-e1ef-49d3-91fa-d68f9d8bc39c)
 
+* ***Boot Logo:** This feature allows user to change the image shown when the board is booting.   
+Select an image (size limit: 233k pixels / 700KB), click “Change image“, and click “Apply”.*
+
 &nbsp;
 
 # 3. Hardware Guide
