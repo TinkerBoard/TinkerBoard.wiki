@@ -1083,15 +1083,15 @@ Tinker Config is built-in and can be found in the app list.
 
 * ***Power Management:** users can scale the CPU and GPU frequency in order to either save power or enhance improvement. Below are the supported options of power policies:*
 
-   *CPU: 
-	Governor: interactive, conservative, ondemand, userspace, powersave, performance, schedutil   
-	Core Frequency: 408000, 600000, 816000, 1104000, 1416000, 1608000, 1800000
+   CPU:   
+      Governor: interactive, conservative, ondemand, userspace, powersave, performance, schedutil   
+      Core Frequency: 408000, 600000, 816000, 1104000, 1416000, 1608000, 1800000
 
-   *GPU:
-	Governor: rknpu_ondemand, dmc_ondemand, vop2_ondemand, vdec2_ondemand, venc_ondemand, userspace, powersave, performance, simple_ondemand
+   GPU:   
+      Governor: rknpu_ondemand, dmc_ondemand, vop2_ondemand, vdec2_ondemand, venc_ondemand, userspace, powersave, performance, simple_ondemand
 
-   *USB:
-        Enable, Disable, and Reset the power of USB3.0 and USB2.0
+   USB:   
+      Enable, Disable, and Reset the power of USB3.0 and USB2.0
 
 
 &nbsp;
