@@ -1046,7 +1046,7 @@ Tinker Config is built-in and can be found in the app list.
 
 **Features**
 
-* ***Interface** : allows users to configure functions for 40 pin GPIO header. The complete GPIO config table can be found on Github wiki. Below are the supported functions:*    
+* ***Interface:** allows users to configure functions for 40 pin GPIO header. The complete GPIO config table can be found on Github wiki. Below are the supported functions:*    
    >UART Settings: UART0, UART1, UART4   
 
    >I2C Settings: I2C1, I2C5   
@@ -1067,7 +1067,7 @@ Tinker Config is built-in and can be found in the app list.
    *Note: Changes will not take effect immediately, please reboot the board each time after changes are made.*
 
 
-* ***Linux Kernel Devicetree Overlays:** : For DSI panel and touch support to change configuration.* 
+* ***Linux Kernel Devicetree Overlays:** For DSI panel and touch support to change configuration.* 
 
    Device tree blob (DTB) supported include: dsi_LKW070N13000-V2, dsi_in_main_display_LKW070N13000-V2, i2c5_ilitek, mipi2edp_G156HAB02
 
@@ -1075,7 +1075,7 @@ Tinker Config is built-in and can be found in the app list.
 
    *Note: Changes will not take effect immediately, please reboot the board each time after changes are made.*
 
-* ***Application Whitelisting:** : allows users to prevent running applications being terminated when out of memory (OOM) occurred. Applications ticked in the Whitelist will be allowed running when OOM.*
+* ***Application Whitelisting:** allows users to prevent running applications being terminated when out of memory (OOM) occurred. Applications ticked in the Whitelist will be allowed running when OOM.*
 
    ![圖片7](https://github.com/user-attachments/assets/cd404d4f-401b-42d9-8c1a-76c9c26af4d1)
 
