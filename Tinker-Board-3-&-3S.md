@@ -1075,7 +1075,7 @@ Tinker Config is built-in and can be found in the app list.
 
    *Note: Changes will not take effect immediately, please reboot the board each time after changes are made.*
 
-* ***Application Whitelisting:** : allows users to prevent running applications being terminated when out of memory (OOM) occurred. Applications ticked in the Whitelist will be allowed running when OOM. *
+* ***Application Whitelisting:** : allows users to prevent running applications being terminated when out of memory (OOM) occurred. Applications ticked in the Whitelist will be allowed running when OOM.*
 
    ![圖片7](https://github.com/user-attachments/assets/cd404d4f-401b-42d9-8c1a-76c9c26af4d1)
 
