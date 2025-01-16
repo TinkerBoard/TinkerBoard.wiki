@@ -1045,6 +1045,10 @@ Tinker Config is built-in and can be found in the app list.
 ![圖片2](https://github.com/user-attachments/assets/68789778-1d99-4381-aace-fdf28e76b54e)
 
 
+**Features**
+
+-**Interface**
+
 
 &nbsp;
 
