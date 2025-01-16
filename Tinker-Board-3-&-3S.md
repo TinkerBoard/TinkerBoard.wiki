@@ -1065,7 +1065,7 @@ Tinker Config is built-in and can be found in the app list.
    Reset the all functions to default setting icon:   
    ![圖片5](https://github.com/user-attachments/assets/07859164-9698-4381-8732-84aacaac0191)
 
-   Note: Changes will not take effect immediately, please reboot the board each time after changes are made.
+   *Note: Changes will not take effect immediately, please reboot the board each time after changes are made.*
 
 
 
