@@ -1110,6 +1110,21 @@ Select an image (size limit: 233k pixels / 700KB), click “Change image“, and
 
    *The boot image change stays even when the board is reset to factory settings. Please wipe and re-flash the OS image to change boot logo back to default settings.*
 
+* ***Power Scheduling:** Allow users to set a scheduler to boot or shutdown the devices, users can be notified by SMS, email or system notification before the scheduler is triggered.*
+
+   ![圖片13](https://github.com/user-attachments/assets/1cbb67a8-ca32-458f-9f60-abc51662fbdb)
+
+   Add scheduler: Click the “+” icon button at the corner, choose the action, execution time, repeat, and notification and press “Save”. 
+
+   ![圖片14](https://github.com/user-attachments/assets/1918ab07-aeae-4c9f-801d-7c3bb29b8767)
+
+   ***Note: The default status of a new scheduler is disable, please remember to enable it by clicking the toggle button on the right side of the scheduler.***
+
+![圖片15](https://github.com/user-attachments/assets/c19f8e7b-58c6-4c70-8b7b-eb3b2887efe2)
+![圖片16](https://github.com/user-attachments/assets/77491bbd-88cd-4ed3-a6d7-4ecd13a0a8fa)
+
+![圖片17](https://github.com/user-attachments/assets/7ea56c1b-016b-49ab-afd1-d81e8e509c7a)
+![圖片18](https://github.com/user-attachments/assets/0db37d7a-387a-49d5-a919-ab16dbe137f0)
 
 &nbsp;
 
