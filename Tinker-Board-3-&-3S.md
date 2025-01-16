@@ -1060,6 +1060,13 @@ Tinker Config is built-in and can be found in the app list.
 
    >OTHER Settings: XIN32K, AUTO_UMS   
 
+   ![圖片4](https://github.com/user-attachments/assets/5d68cba1-e650-4c9a-93f5-4e55431efd32)
+
+   Reset the all functions to default setting icon:   
+   ![圖片5](https://github.com/user-attachments/assets/07859164-9698-4381-8732-84aacaac0191)
+
+   Note: Changes will not take effect immediately, please reboot the board each time after changes are made.
+
 
 
 &nbsp;
