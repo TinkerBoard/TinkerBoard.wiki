@@ -1047,7 +1047,7 @@ Tinker Config is built-in and can be found in the app list.
 
 **Features**
 
--**Interface**
+* **Interface**
 
 
 &nbsp;
