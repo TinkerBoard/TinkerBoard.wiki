@@ -1028,6 +1028,12 @@ https://developer.android.com/studio/command-line/logcat
 
 &nbsp;
 
+## 2.7 Tinker config application
+
+**Introduction**
+
+&nbsp;
+
 # 3. Hardware Guide
 
 ## 3.1 How to set a serial port console log
