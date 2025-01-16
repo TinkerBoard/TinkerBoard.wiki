@@ -1032,6 +1032,19 @@ https://developer.android.com/studio/command-line/logcat
 
 **Introduction**
 
+Tinker Config is an Android-based application that offers flexibility and an easy way to configure I/O interfaces on 40pin header, the MIPI DSI connector as well as Linux kernel Device tree overlays while using Tinker Board 3.
+
+![圖片1](https://github.com/user-attachments/assets/fc8fe6cf-73f2-42fb-a99b-df3944e8e7f6)
+
+**Prerequisites**
+
+Tinker Board 3 with Android 14 OS v.1.0.1 (or later) installed. For image installation, please visit Tinker Board’s [wiki page](https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#flash-image) on Github.
+
+Optional: hardware accessories such as LED modules, monitors … etc. 
+
+Tinker Config is built-in and can be found in the app list.
+
+
 &nbsp;
 
 # 3. Hardware Guide
