@@ -1048,7 +1048,7 @@ Tinker Config is built-in and can be found in the app list.
 **Features**
 
 * **Interface** : allows users to configure functions for 40 pin GPIO header. The complete GPIO config table can be found on Github wiki. Below are the supported functions:    
-UART Settings: UART0, UART1, UART4   
+>UART Settings: UART0, UART1, UART4   
 I2C Settings: I2C1, I2C5   
 AUDIO Settings: I2S3_2CH, SPDIF_8CH   
 SPI Settings: SPI2 SPI3   
