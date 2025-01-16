@@ -1093,6 +1093,11 @@ Tinker Config is built-in and can be found in the app list.
    USB:   
       Enable, Disable, and Reset the power of USB3.0 and USB2.0
 
+   ![圖片8](https://github.com/user-attachments/assets/f326c238-c7c2-4dde-9cee-78bd69fa02a9)
+
+   ![圖片9](https://github.com/user-attachments/assets/abf599c2-2cf4-48e2-89cb-9827b2d8bce6)
+
+   ![圖片10](https://github.com/user-attachments/assets/4fb03bbf-e1ef-49d3-91fa-d68f9d8bc39c)
 
 &nbsp;
 
