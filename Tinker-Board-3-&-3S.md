@@ -1039,9 +1039,7 @@ Tinker Config is an Android-based application that offers flexibility and an eas
 **Prerequisites**
 
 Tinker Board 3 with Android 14 OS v.1.0.1 (or later) installed. For image installation, please visit Tinker Board’s [wiki page](https://github.com/TinkerBoard/TinkerBoard/wiki/User-Guide#flash-image) on Github.
-
 Optional: hardware accessories such as LED modules, monitors … etc. 
-
 Tinker Config is built-in and can be found in the app list.
 
 
