@@ -713,7 +713,7 @@ Use terminal to modify the /boot/config.txt file and reboot the device.
  
 ````
 from #intf:i2c5=off 
-to intf:i2c5=on
+to   intf:i2c5=on
 ````
    
 2. Disable HDMI and Enable DSI0
@@ -722,15 +722,15 @@ to intf:i2c5=on
 from conf:HDMI=on
      conf:DSI0=off
 
-to conf:HDMI=off
-   conf:DSI0=on
+to   conf:HDMI=off
+     conf:DSI0=on
 ````
 
 3. Add panel and touch dtbo
 
 ````
 from overlay=
-to overlay=i2c5_ilitek dsi_LKW070N13000-V2
+to   overlay=i2c5_ilitek dsi_LKW070N13000-V2
 ````     
 
 &nbsp;
