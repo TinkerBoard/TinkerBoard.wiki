@@ -1700,14 +1700,14 @@ After saving the edited file, reboot the device to enable new setting.
 
    a. To turn on an individual function, remove ‘#’ and set the configuration to on, for example:
 
-         Edit #intf:uart0=off to intf:uart0=on
+      *Edit #intf:uart0=off to intf:uart0=on*
 
    b. Similarly, to turn off an individual function to GPIO, remove ‘#’ and set the configuration to off, for example:
 
-         Edit #intf:uart0=off to intf:uart0=off
+      Edit #intf:uart0=off to intf:uart0=off
 
    c. If you want to set a configuration back to default function in original device-tree, add ‘#’ at the front of the configuration line.
 
-         #intf:uart0=off
+      #intf:uart0=off
 
 &nbsp;
