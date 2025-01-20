@@ -1662,3 +1662,53 @@ Enable UARTs function by modify /dtoverlay/config.txt. Then, reboot the device.
    ```
 &nbsp;
 
+### 3.2.5 How to configure GPIO as an individual function
+
+Use the terminal and edit the config file.
+
+After saving the edited file, reboot the device to enable new setting.
+
+1. The path of config file: /boot/config.txt
+
+2. The default configuration of 40 pins in config.txt:
+
+   ```
+   #intf:uart0=off
+   #intf:uart1=off
+   #intf:uart4=off
+   #intf:uart9=off
+   #intf:i2c1=off
+   #intf:i2c5=off
+   #intf:i2s3_2ch=off
+   #intf:spi2=off
+   #intf:spi3=off
+   #intf:spdif_8ch=off
+   #intf:pwm0=off
+   #intf:pwm1=off
+   #intf:pwm2=off
+   #intf:pwm5=off
+   #intf:pwm7=off
+   #intf:pwm8=off
+   #intf:pwm9=off
+   #intf:pwm12=off
+   #intf:pwm13=off
+   #intf:pwm14=off
+   #intf:pwm15=off
+   #intf:xin32k=off
+
+   ```
+3. All configuration with ‘#’ will be set as default function in original device-tree.
+
+   a. To turn on an individual function, remove ‘#’ and set the configuration to on, for example:
+
+      Edit #intf:uart0=off to intf:uart0=on
+
+   b. Similarly, to turn off an individual function to GPIO, remove ‘#’ and set the configuration to off, for example:
+
+      Edit #intf:uart0=off to intf:uart0=off
+
+   c. If you want to set a configuration back to default function in original device-tree, add ‘#’ at the front of the configuration line.
+
+      #intf:uart0=off
+
+&nbsp;
