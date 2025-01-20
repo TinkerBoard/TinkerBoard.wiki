@@ -709,10 +709,14 @@ The default display is HDMI, you can use the following steps to switch to DSI.
 
    Use terminal to modify the /boot/config.txt file and reboot the device.
 
-   1. Enable i2c5   
-   from #intf:i2c5=off to intf:i2c5=on
-
-2. Disable HDMI and Enable DSI0
+   1. Enable i2c5  
+ 
+   ````
+   from #intf:i2c5=off 
+   to intf:i2c5=on
+   ````
+   
+   2. Disable HDMI and Enable DSI0
 
    from conf:HDMI=on
         conf:DSI0=off
