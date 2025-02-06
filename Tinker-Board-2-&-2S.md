@@ -349,7 +349,7 @@ Download [tinker_resize.sh](https://www.asuswebstorage.com/navigate/a/#/s/FD7CBE
 5. Build kernel image and flash kernel image.
 
 
-* **Method 2:**   (**For Debian 10**)
+* **Method 2:**   (**For Debian 10, Debian 11 (Versions after v3.0.16)**)
 
 1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion
 
