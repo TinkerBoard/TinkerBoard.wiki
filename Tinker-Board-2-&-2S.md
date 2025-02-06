@@ -334,7 +334,7 @@ Download [tinker_resize.sh](https://www.asuswebstorage.com/navigate/a/#/s/FD7CBE
 
 ## 1.6 Changing the boot logo
 
-* **For Debian OS**
+* **For Debian 10**
 
 * **Method 1:**
 
