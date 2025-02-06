@@ -349,7 +349,7 @@ Download [tinker_resize.sh](https://www.asuswebstorage.com/navigate/a/#/s/FD7CBE
 5. Build kernel image and flash kernel image.
 
 
-* **Method 2:**   (**For Debian 10 **)
+* **Method 2:**   (**For Debian 10**)
 
 1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion
 
@@ -380,6 +380,20 @@ Download [tinker_resize.sh](https://www.asuswebstorage.com/navigate/a/#/s/FD7CBE
    ````
 
 * **Method 3:**   (**For Debian 11 - Versions after v3.0.16**)
+
+* for eMMC image:
+
+   ````
+   sudo dd if=logo_kernel.bmp of=/dev/mmcblk0p7 bs=1M conv=fsync
+   sudo reboot
+   ````
+
+* for SD card image:
+
+   ````
+   sudo dd if=logo_kernel.bmp of=/dev/mmcblk1p7 bs=1M conv=fsync
+   sudo reboot
+   ````
 
 &nbsp;
 
