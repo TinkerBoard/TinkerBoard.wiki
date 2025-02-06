@@ -334,7 +334,7 @@ Download [tinker_resize.sh](https://www.asuswebstorage.com/navigate/a/#/s/FD7CBE
 
 ## 1.6 Changing the boot logo
 
-* **Method 1:**   (* **For Debian 10, Debian 11**)
+* **Method 1:**   (**For Debian 10, Debian 11**)
 
 1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion.
 
@@ -349,7 +349,7 @@ Download [tinker_resize.sh](https://www.asuswebstorage.com/navigate/a/#/s/FD7CBE
 5. Build kernel image and flash kernel image.
 
 
-* **Method 2:**
+* **Method 2:**   (**For Debian 10 **)
 
 1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion
 
@@ -378,6 +378,8 @@ Download [tinker_resize.sh](https://www.asuswebstorage.com/navigate/a/#/s/FD7CBE
    ````
    fastboot flash splash logo.bmp
    ````
+
+* **Method 3:**   (**For Debian 11 (Versions after v3.0.16) **)
 
 &nbsp;
 
