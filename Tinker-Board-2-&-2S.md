@@ -334,9 +334,7 @@ Download [tinker_resize.sh](https://www.asuswebstorage.com/navigate/a/#/s/FD7CBE
 
 ## 1.6 Changing the boot logo
 
-* **For Debian 10**
-
-* **Method 1:**
+* **Method 1:**   (* **For Debian 10, Debian 11**)
 
 1. Convert the logo file to 24 bit BMP file. It is recommended to use Window Paint for conversion.
 
