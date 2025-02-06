@@ -381,7 +381,7 @@ Download [tinker_resize.sh](https://www.asuswebstorage.com/navigate/a/#/s/FD7CBE
 
 * **Method 3:**   (**For Debian 11 - Versions after v3.0.16**)
 
-- for eMMC image:
+** for eMMC image:
 
   If put the logo upder /home/Downloads, please first ` cd /home/Downloads `, then enter the following commands.
 
@@ -390,7 +390,7 @@ Download [tinker_resize.sh](https://www.asuswebstorage.com/navigate/a/#/s/FD7CBE
    sudo reboot
    ````
 
-- for SD card image:
+** for SD card image:
 
    ````
    sudo dd if=logo_kernel.bmp of=/dev/mmcblk1p7 bs=1M conv=fsync
