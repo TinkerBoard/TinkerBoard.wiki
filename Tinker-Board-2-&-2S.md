@@ -383,6 +383,8 @@ Download [tinker_resize.sh](https://www.asuswebstorage.com/navigate/a/#/s/FD7CBE
 
 * for eMMC image:
 
+  If put the logo upder /home/Downloads, please first ` cd /home/Downloads `, then enter the following commands.
+
    ````
    sudo dd if=logo_kernel.bmp of=/dev/mmcblk0p7 bs=1M conv=fsync
    sudo reboot
