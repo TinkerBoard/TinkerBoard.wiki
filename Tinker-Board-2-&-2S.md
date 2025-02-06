@@ -379,7 +379,7 @@ Download [tinker_resize.sh](https://www.asuswebstorage.com/navigate/a/#/s/FD7CBE
    fastboot flash splash logo.bmp
    ````
 
-* **Method 3:**   (**For Debian 11 - Versions after v3.0.16**)
+* **Method 3:**   (**For Debian 10, Debian 11 (Versions after v3.0.16)**)
 
 * for eMMC image:
 
