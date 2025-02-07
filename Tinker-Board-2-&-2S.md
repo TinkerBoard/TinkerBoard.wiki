@@ -927,6 +927,14 @@ Once it is done. You are in the shell of this newly started Docker container and
 
     ./rockdev/Image-WW_Tinker_Board_2/WW_Tinker_Board_2-raw.img
 
+
+* **Android 12:**  
+    ````
+    source build/envsetup.sh
+    lunch Tinker_Board_2-userdebug
+    ./build.sh -UCKAu
+    ````
+
 &nbsp;
  
 ## 2.2 Flash image
