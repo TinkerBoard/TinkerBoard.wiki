@@ -1295,7 +1295,7 @@ Total current supports up to 600mA for 3V3 power on Pin1,17
 
 * Android Archive file for the IO interface of 14 pins on ASUS Tinker Board 3
 
-   [mraa-2.2.0.zip](https://github.com/user-attachments/files/18406979/mraa-2.2.0.zip)
+   [mraa-2.2.1.zip](https://github.com/user-attachments/files/18857163/mraa-2.2.1.zip)
 
 * The apk of Mraa API for Tinker Board 3
 
@@ -1364,6 +1364,8 @@ Total current supports up to 600mA for 3V3 power on Pin1,17
 |--- | --- | --- | --- |
 | TinkerBoard3UART | TINKERBOARD_3_UART0 | 0 | Uart0 |
 | TinkerBoard3UART | TINKERBOARD_3_UART1 | 1 | Uart1 |
+| TinkerBoard3UART | TINKERBOARD_3_UART0 | 2 | Uart4 |
+| TinkerBoard3UART | TINKERBOARD_3_UART0 | 3 | Uart9 |
 
 -- PWM
 
@@ -1453,7 +1455,6 @@ Total current supports up to 600mA for 3V3 power on Pin1,17
 | readStr(int length) | 1 - int_max | Read bytes from the device into a String object | String |
 | writeStr(String s) | String | write bytes in String object to a device | int |
 | read(byte[] data) | byte[] | Check to see if data is available on the device for reading and time out | int(read size) |
-| wrtie(byte[] data) | byte[] | Check to see if data is available on the device for reading and time out | int(write size) |
 
 -- AIO
 
