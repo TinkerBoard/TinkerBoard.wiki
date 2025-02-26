@@ -1364,8 +1364,8 @@ Total current supports up to 600mA for 3V3 power on Pin1,17
 |--- | --- | --- | --- |
 | TinkerBoard3UART | TINKERBOARD_3_UART0 | 0 | Uart0 |
 | TinkerBoard3UART | TINKERBOARD_3_UART1 | 1 | Uart1 |
-| TinkerBoard3UART | TINKERBOARD_3_UART0 | 2 | Uart4 |
-| TinkerBoard3UART | TINKERBOARD_3_UART0 | 3 | Uart9 |
+| TinkerBoard3UART | TINKERBOARD_3_UART4 | 2 | Uart4 |
+| TinkerBoard3UART | TINKERBOARD_3_UART9 | 3 | Uart9 |
 
 -- PWM
 
