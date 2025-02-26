@@ -1445,7 +1445,6 @@ Total current supports up to 600mA for 3V3 power on Pin1,17
 
 | Methods | Parameter| Description | Return |
 |--- | --- | --- | --- |
-| defaultConfig() | void | Set mraa default config (9600 8N1, no echo or special character) | Result |
 | setBaudRate(long b) | long  | Set uart baudrate max=150000000 | Result |
 | setMode(int bytesize, UartParity parity, int stopbits) | int | Set the transfer mode | Result |
 | setFlowcontrol(boolean xonxoff, boolean rtscts) | true/false | Set the flowcontrol | Result |
@@ -1457,7 +1456,6 @@ Total current supports up to 600mA for 3V3 power on Pin1,17
 | dataAvailable(long timeout) | 1 - int_max  | Check to see if data is available on the device for reading and time out | boolean |
 | readStr(int length) | 1 - int_max | Read bytes from the device into a String object | String |
 | writeStr(String s) | String | write bytes in String object to a device | int |
-| read(byte[] data) | byte[] | Check to see if data is available on the device for reading and time out | int(read size) |
 
 -- AIO
 
