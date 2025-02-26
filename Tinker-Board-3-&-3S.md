@@ -1293,6 +1293,9 @@ Total current supports up to 600mA for 3V3 power on Pin1,17
 
 ### 3.2.3 MRAA library for Android
 
+* MRAA for Java for Tinker Series (Tinker Board, Tinker Board 2, Tinker Board 3, Tinker Edge R, and Tinker Edge T)
+[mraa_java_doc.zip](https://github.com/user-attachments/files/18982138/mraa_java_doc.zip)
+
 * Android Archive file for the IO interface of 14 pins on ASUS Tinker Board 3
 
    [mraa-2.2.1.zip](https://github.com/user-attachments/files/18857163/mraa-2.2.1.zip)
