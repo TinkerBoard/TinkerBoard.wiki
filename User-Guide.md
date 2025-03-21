@@ -502,6 +502,7 @@ $ python3 -c "import cv2; print(cv2.__version__)"
         -D CMAKE_INSTALL_PREFIX=/usr/local \
         -D INSTALL_C_EXAMPLES=ON \
         -D INSTALL_PYTHON_EXAMPLES=ON \
+        -D WITH_GSTREAMER=ON \
         -D OPENCV_GENERATE_PKGCONFIG=ON \
         -D OPENCV_EXTRA_MODULES_PATH=~/opencv_build/opencv_contrib/modules \
         -D BUILD_EXAMPLES=ON ..
