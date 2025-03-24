@@ -697,9 +697,11 @@ This is a sample to print logs into dmesg, to set the applications will automati
 * ASUS API Programming Guide: 
 [Asus_API_Programming_Guide_v1.06_20240516.pdf](https://github.com/user-attachments/files/17674797/Asus_API_Programming_Guide_v1.06_20240516.pdf)
 * ASUS EAPI (Library, header files, and sample code): 
-[asusapi_1.0.6-1_aarch64-linux-gnu.zip](https://github.com/user-attachments/files/17674818/asusapi_1.0.6-1_aarch64-linux-gnu.zip)
+[asusapi_1.0.6-1_aarch64-linux-gnu.tgz.zip](https://github.com/user-attachments/files/19422982/asusapi_1.0.6-1_aarch64-linux-gnu.tgz.zip)
 
 &nbsp;
+
+
 
 ## 1.17 How to switch HDMI or DSI display
 
