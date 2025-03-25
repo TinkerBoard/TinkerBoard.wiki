@@ -685,7 +685,8 @@ $ sudo hwclock -r     => read time from the RTC
    [Asus_API_Programming_Guide_v1.05_20240223.pdf](https://github.com/TinkerBoard/TinkerBoard/files/14976239/Asus_API_Programming_Guide_v1.05_20240223.pdf)
 
 * ASUS API (Library, Header files, Sample code)
-   [asusapi_1.0.5-2_aarch64-linux-gnu.zip](https://github.com/TinkerBoard/TinkerBoard/files/14976262/asusapi_1.0.5-2_aarch64-linux-gnu.zip)
+   [asusapi_1.0.7-1_aarch64-linux-gnu.tgz.zip](https://github.com/user-attachments/files/19442650/asusapi_1.0.7-1_aarch64-linux-gnu.tgz.zip)
+
 
 ## 1.19 Tinker Board 3N - Yocto FOTA Command
 1. List the relevant commands for FOTA
