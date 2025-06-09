@@ -1058,6 +1058,7 @@ https://developer.android.com/studio/command-line/logcat
 ### 2.6.1 Changing the boot logo
 
 Please refer to section 2.7 Tinker config application - Boot Logo.
+
 https://github.com/TinkerBoard/TinkerBoard/wiki/Tinker-Board-3N#27-tinker-config-application
 
 &nbsp;
