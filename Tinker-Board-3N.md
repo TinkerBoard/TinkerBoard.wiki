@@ -1113,7 +1113,7 @@ https://developer.android.com/studio/command-line/logcat
 
 Tinker Config is an Android-based application that offers flexibility and an easy way to configure I/O interfaces on 14pin header, LVDS/EDP connectors as well as Linux kernel Devicetree overlays while using Tinker Board 3N. 
 
-![12](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/7835d49e-0810-4c3b-8729-4ae00f3512ef)
+ ![圖片1](https://github.com/user-attachments/assets/6f49e452-9350-419d-b8ca-3903e6478686)
 
 **Prerequisites**
 
