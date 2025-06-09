@@ -1057,9 +1057,23 @@ https://developer.android.com/studio/command-line/logcat
 
 ### 2.6.1 Changing the boot logo
 
-Please refer to section 2.7 Tinker config application - Boot Logo.
+1. Launch Tinker Config App
 
-https://github.com/TinkerBoard/TinkerBoard/wiki/Tinker-Board-3N#27-tinker-config-application
+   ![圖片1](https://github.com/user-attachments/assets/6f49e452-9350-419d-b8ca-3903e6478686)
+
+2. Press “Boot Logo” button.
+
+   ![圖片2](https://github.com/user-attachments/assets/59afd5c0-9571-4011-9b02-250a1e5a5213)
+
+3. Press “Change Image” button.
+
+   ![圖片3](https://github.com/user-attachments/assets/a20afda2-2c06-4194-9ee6-212280149d87)
+
+4. Select the image you want to set, and press “Apply” button.
+
+   ![圖片4](https://github.com/user-attachments/assets/1c9da45c-d3d4-4b8f-8708-905579616f9c)
+
+5. Reboot the device, you can get your own boot logo.
 
 &nbsp;
 
