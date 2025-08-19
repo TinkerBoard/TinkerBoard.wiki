@@ -1221,7 +1221,7 @@ mipi2lvds2_AM1280800P2TZQW, mipi2lvds2_G185XW01, mipi2lvds2_G240HVT01
 
 > **Enabling root access grants full control of the system. Incorrect operations may cause system instability, data loss, or permanent device damage. Proceed only if you fully understand the risks.**
 
-> **Supported on firmware version v1.0.15(Android 14) and later.**
+> > Supported on firmware version v1.0.15(Android 14) and later.
 
 1. Select "Setting" > "About tablet". Scroll down to find "Build number"
 
