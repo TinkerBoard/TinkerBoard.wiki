@@ -1221,9 +1221,21 @@ mipi2lvds2_AM1280800P2TZQW, mipi2lvds2_G185XW01, mipi2lvds2_G240HVT01
 
 > **Enabling root access grants full control of the system. Incorrect operations may cause system instability, data loss, or permanent device damage. Proceed only if you fully understand the risks.**
 
-1. "Setting" > "About tablet"
+1. Select "Setting" > "About tablet". Scroll down to find "Build number"
 
+![WIN_20250819_11_16_54_Pro](https://github.com/user-attachments/assets/c500cf3e-f603-4b0f-ba39-67bf6363bfbf)
 
+2. Click "Build number" continuously. Until "You are now a developer!" notification pop up.
+
+![WIN_20250819_11_17_21_Pro](https://github.com/user-attachments/assets/4bf352ab-cf20-4613-a730-a6968c6862ea)
+
+3. Select "System" > "Developer options".
+
+![WIN_20250819_11_17_54_Pro](https://github.com/user-attachments/assets/35f1365e-2778-4b40-b105-c4122bb2cb7e)
+
+4. You will see "Get rooted". Enable "Get rooted" to get root permission.
+
+![WIN_20250819_11_18_11_Pro](https://github.com/user-attachments/assets/36189426-d550-44b7-9322-5394572bf424)
 
 
 &nbsp;
