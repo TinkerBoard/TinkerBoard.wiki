@@ -233,30 +233,108 @@ $ sudo bash tinker_3N_read_sn.sh
 
 ## 1.5 Resize image/partition
 
-1. Connect Tinker Board 3N to PC via USB-C
+**Purpose:**
 
-2. Power on Tinker Board 3N and enter UMS mode
+   Providing a method to create a minimized image from an existing storage and this image is also able to restore back to the storage of the next board.
 
-   **Note:** If want to resize eMMC image, please power on Tinker Board 3N and enter SD card UMS mode.   
-   • microSD card: With another Debian installed (It could be flashed an image thru Etcher or Win32DiskImager under Windows environment or dd under Linux.)
+**The environment:**
 
-3. Download tinker_resize.sh and dump image from eMMC with dd command
+ * Board: Tinker Board 3N
 
-   ````
-   sudo dd bs=4M if=/dev/sdX of=/path/xxx.img
-   ````
-    
-4. Use tinker_resize.sh to reduce image size
+ * OS: Tinker_Board_3N-Debian-Bullseye-vx.x.x-debug
 
-   ````
-   chmod +x tinker_resize.sh
-   sudo ./tinker_resize.sh xxx.img 
-   ````
+ * microSD card: With another Debian installed (It could be flashed an image thru Etcher or Win32DiskImager under Windows environment or dd under Linux.)
+
+**Procedures:**
+
+   1. Insert microSD card to the Tinker Board 3N
    
-[tinker_resize.zip](https://github.com/user-attachments/files/16173769/tinker_resize.zip)
+   2. Power on the Tinker Board 3N and it would boot from microSD card
+
+   3. Install gparted by the following command: (Ensure the Ethernet/WIFI is workable)
+
+      ![圖片1](https://github.com/user-attachments/assets/f4c36021-1740-4681-891c-39a21275ca8c)   
+
+      ![圖片2](https://github.com/user-attachments/assets/d8b2d60a-ef38-4c47-a970-3c60d132868c)
+
+   4. There’re 3 methods to run Gparted app:
+   
+      a) Execute it with following command on Terminal:
+
+      ![圖片4](https://github.com/user-attachments/assets/186b8df7-8bd5-49dd-9a6d-5a8b1a7c9b14)
 
 
-&nbsp;
+      b) Execute it from “Run Program…” app and key-in “GParted” on the popped-up window:
+
+      ![圖片5](https://github.com/user-attachments/assets/263df170-7ceb-4bc6-9c69-42a83e9845ac)
+
+      c) Execute it from GParted icon as shown below:
+      
+      ![圖片6](https://github.com/user-attachments/assets/39e1fa63-d70b-4d7e-8816-cc1534081973)
+
+   5. It would pop-up a window to request the permission as below: (the password is **linaro**)
+
+      ![圖片7](https://github.com/user-attachments/assets/6c072e93-1f33-49b9-a7ea-beac85c43465)
+
+   6. Following steps to resize eMMC thru GParted:
+
+      a) Select a partition mmcblk0 (the live partition cannot be resized)
+
+      * Select mmckblk0 which indicates to the eMMC.
+
+      ![圖片8](https://github.com/user-attachments/assets/b17e648b-46b2-4527-a5c5-4b16ed3f8df2)
+
+      b) Click the green arrow
+
+      * Select /dev/mmcblk0p8 and click grey arrow.
+
+      ![圖片9](https://github.com/user-attachments/assets/8f382d25-ad96-41bf-8f35-d81851cbcf18)
+
+      c) Pop-up a resize window
+
+      * You could set the size either one of the ovals.
+
+         (If you set the new size as the minimum size, it might not work. It needs some space to process resizing.)
+      
+      ![圖片10](https://github.com/user-attachments/assets/87433633-6a24-46d5-a3ee-603e975eeb7e)
+
+      d) After setting resize, it would be like below shown, then click “Resize/Move” to confirm the size
+
+      * After setting the size, click “Resize/Move”.
+
+         (This step just confirms the size, not execute resize yet.)
+
+      ![圖片11](https://github.com/user-attachments/assets/f8b2752a-eb26-429d-bf28-282baa60b5c3)
+
+      e) It would like below, then click another green arrow
+
+      * Click another green arrow.
+
+      ![圖片12](https://github.com/user-attachments/assets/de3b1682-2766-4c20-ae36-9ef63a9b5c27)
+
+      f) Pop-up a warning, and click “Apply” to execute resize
+
+      * Click “Apply” into resize processing.
+
+      ![圖片13](https://github.com/user-attachments/assets/863b6597-07b3-42ed-bd07-7ccf5da0cb68)
+
+      g) Resize is processing
+
+      ![圖片14](https://github.com/user-attachments/assets/44f88345-60dc-4826-a765-5f716369bd23)
+
+      h) Click “Close” to finish the procedure
+
+      ![圖片15](https://github.com/user-attachments/assets/50c2d980-d193-45f2-9647-202c3a7aabc8)
+
+      i) Finally, the eMMC capacity was resized from 14.31GB to 4.88GB
+
+      ![圖片16](https://github.com/user-attachments/assets/bf1fac0c-89c1-4d3e-ad24-5c6ac3f887be)
+
+   7. Now, this eMMC is ready to be created as an image by dd/Win32DiskImager/Etcher.
+
+   8. Then the created image could be restored back to the whole storage of the next board, without resizing the capacity again.
+
+&nbsp
 
 ## 1.6 How to change LOGO
 
