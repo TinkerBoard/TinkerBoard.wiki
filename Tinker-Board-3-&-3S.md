@@ -1271,7 +1271,7 @@ Hardware:
 | 4,18 | 5mA | Level 1 *Note1 | 3.3V | down | 40_GP2C2_SPI3_MISO_M0 | 21 | 22 | 40_GP3C5_SPDIF_TX_M1 | down | 3.3V | Level 1 *Note1 | 5mA | 3,21 |
 | 4,17 | 5mA | Level 1 *Note1 | 3.3V | down | 40_GP2C1_SPI3_CLK_M0 | 23 | 24 | 40_GP2C4_SPI_CS0_M0 | down | 3.3V | Level 1 *Note1 | 5mA | 2,20 |
 | | | | 0V | | GND | 25 | 26 | 40_GP2C5_SPI2_CS1_M0 | down | 3.3V | Level 1 *Note1 | 5mA | 2,21 |
-| 3,12 | 5mA | Level 1 *Note1 | 3.3V | up | 40_GP3B4_I2C5_SDA_M0 | 27 | 28 | 40_GP3B3_I2C5_SCL_M0 | down | 3.3V | Level 1 *Note1 | 5mA | 3,11 |
+| 3,12 | 5mA | Level 1 *Note1 | 3.3V | up | 40_GP3B4_I2C5_SDA_M0 | 27 | 28 | 40_GP3B3_I2C5_SCL_M0 | up | 3.3V | Level 1 *Note1 | 5mA | 3,11 |
 | 4,22 | 5mA | Level 1 *Note1 | 3.3V | down | 40_GP4C6_SPI3_CS0_M1 | 29 | 30 | GND | | 0V | | | |
 | 0,22 | 3mA | Level 0 *Note1 | 3.3V | up | 40_GP0C6_PWM7_IR_CN | 31 | 32 | 40_GP3B2_PWM9_M0 | down | 3.3V | Level 1 *Note1 | 5mA | 3,10 |
 | 3,9 | 5mA | Level 1 *Note1 | 3.3V | down | 40_GP3B1_PWM8_M0 | 33 | 34 | GND | | 0V | | | |
