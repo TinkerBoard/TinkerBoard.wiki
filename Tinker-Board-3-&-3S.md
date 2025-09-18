@@ -1279,7 +1279,7 @@ Hardware:
 | 2,12 | 15mA | Level 3 *Note1 | 3.3V | up | | 40_GP2B4_UART1_TX_M0 | 37 | 38 | 40_GP3A6_I2S3_SDI_M0 | | down | 3.3V | Level 1 *Note1 | 5mA | 3,6 |
 | | | | 0V | | | GND | 39 | 40 | 40_GP3A5_I2S3_SDO_M0 | | down | 3.3V | Level 1 *Note1 | 5mA | 3,5 |
 
- ````
+
 **Note1:**
 The following data represents the current corresponding to each drive level. GPIO Drvie strength level can be set by SW.
 Drive level 0 : 3mA
@@ -1291,7 +1291,12 @@ Drive level 5 : 25mA
 
 **Note2:**
 Total current supports up to 600mA for 3V3 power on Pin1,17
- ````
+ 
+**Note3:**
+Total current supports 2A share for 5V power on pin 2,4
+
+
+
 &nbsp;
 
 ### 3.2.3 MRAA library for Android
