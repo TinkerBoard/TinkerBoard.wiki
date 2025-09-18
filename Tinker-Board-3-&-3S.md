@@ -1258,8 +1258,8 @@ Hardware:
 
 | Chip, line | Current | Drive Strength | PWR | Pull | external pull up/down | Name | Physical Pin | Physical Pin | Name | external pull up/down | Pull | PWR | Drive strength | Current | Chip, line |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | 600mA | *Note2 | 3.3V | | | VCC3V3_40PIN | 1 | 2 | VCC5V0_40PIN | | | 5V | | 2A | |
-| 0,11 | 3mA | Level 0 *Note1 | 3.3V | up | 2.2K up 3.3V | 40_GP0B3_I2C1_SDA | 3 | 4 | VCC5V0_40PIN | | | 5V | | 2A | |
+| | 600mA | *Note2 | 3.3V | | | VCC3V3_40PIN | 1 | 2 | VCC5V0_40PIN | | | 5V | *Note3 | 2A | |
+| 0,11 | 3mA | Level 0 *Note1 | 3.3V | up | 2.2K up 3.3V | 40_GP0B3_I2C1_SDA | 3 | 4 | VCC5V0_40PIN | | | 5V | *Note3 | 2A | |
 | 0,12 | 3mA | Level 0 *Note1 | 3.3V | up | 2.2K up 3.3V | 40_GP0B4_I2C1_SCL | 5 | 6 | GND | | | 0V | | | |
 | 0,8 | 3mA | Level 0 *Note1 | 3.3V | up | 10K up 3.3V | 40_GP0B0_CLK32K_OUT0 | 7 | 8 | 40_GP0C1_UART0_TX | | down | 3.3V | Level 0 *Note1 | 3mA | 0,17 |
 | | | | 0V | | | GND | 9 | 10 | 40_GP0C0_UART0_RX | | down | 3.3V | Level 0 *Note1 | 3mA | 0,16 |
@@ -1290,10 +1290,10 @@ Drive level 4 : 20mA
 Drive level 5 : 25mA
 
 **Note2:**
-Total current supports up to 600mA for 3V3 power on Pin1,17
+Total current supports  600mA on Pin1,17 for 3V3 power
  
 **Note3:**
-Total current supports 2A share for 5V power on pin 2,4
+Total current supports 2A share on pin 2,4 for 5V power
 
 
 
