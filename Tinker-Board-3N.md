@@ -1293,6 +1293,19 @@ mipi2lvds2_AM1280800P2TZQW, mipi2lvds2_G185XW01, mipi2lvds2_G240HVT01
 
    ![圖片18](https://github.com/user-attachments/assets/0db37d7a-387a-49d5-a919-ab16dbe137f0)
 
+
+### 2.7.1 Tinker config API
+
+Tinker config SDK supports Powser scheduling and USB Power Control APIs.
+
+> Supported on firmware version v1.0.15(Android 14) and later.
+
+[TinkerConfigSDK-v1.0.0-release.zip](https://github.com/user-attachments/files/22655276/TinkerConfigSDK-v1.0.0-release.zip)
+
+[TestApp.zip](https://github.com/user-attachments/files/22655279/TestApp.zip)
+
+
+
 &nbsp;
 
 ## 2.8 Root Permission Control
