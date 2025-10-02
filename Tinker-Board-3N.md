@@ -1296,7 +1296,7 @@ mipi2lvds2_AM1280800P2TZQW, mipi2lvds2_G185XW01, mipi2lvds2_G240HVT01
 
 ### 2.7.1 Tinker config API
 
-Tinker config SDK supports Powser scheduling and USB Power Control APIs.
+Tinker config SDK supports Powser Scheduling and USB Power Control APIs.
 
 > Supported on firmware version v1.0.15(Android 14) and later.
 
@@ -1305,6 +1305,30 @@ Tinker config SDK supports Powser scheduling and USB Power Control APIs.
 [TestApp.zip](https://github.com/user-attachments/files/22655279/TestApp.zip)
 
 
+1. Add permission to the third-party App AndroidManifest.xml.
+ 
+   <img width="865" height="36" alt="image" src="https://github.com/user-attachments/assets/7f76edd7-84dd-463d-a51e-814c28378942" />
+
+2. The third-party app establishes a connection with the TinkerConfig app service through TinkerConfigHelper and adds a listener to obtain the tinkerConfigService.
+
+   <img width="865" height="572" alt="image" src="https://github.com/user-attachments/assets/96c58a95-0c70-480f-b308-9654d02bef98" />
+
+3. Use tinkerConfigService to search the schedule/contact database and the USB device that the device can use.
+
+   <img width="706" height="298" alt="image" src="https://github.com/user-attachments/assets/9c1ed1bb-2c84-4973-985f-b84da309a993" />
+
+4. Use tinkerConfigService to add new schedule/contact objects to the database.
+
+   <img width="865" height="93" alt="image" src="https://github.com/user-attachments/assets/fc671dba-5804-4215-b725-16c98dc61010" />
+   <img width="865" height="99" alt="image" src="https://github.com/user-attachments/assets/9b807598-d959-42a1-acfd-7ad53143521c" />
+
+5. Use tinkerConfigService to update schedule or contact.
+   
+   <img width="865" height="109" alt="image" src="https://github.com/user-attachments/assets/e8ea4229-b2f6-4797-a227-c61884e281bb" />
+
+6. After obtaining the USB object from tinkerConfigService, use Usb.canUse to confirm that the USB is controllable, and then use Usb.power to obtain or set its power.
+
+   <img width="763" height="792" alt="image" src="https://github.com/user-attachments/assets/56d9de9c-308a-4987-9ff0-42a919a56ab9" />
 
 &nbsp;
 
