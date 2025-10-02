@@ -1176,6 +1176,31 @@ Select an image (size limit: 233k pixels / 700KB), click “Change image“, and
 
 &nbsp;
 
+## 2.8 Root Permission Control
+
+> **Enabling root access grants full control of the system. Incorrect operations may cause system instability, data loss, or permanent device damage. Proceed only if you fully understand the risks.**
+
+> > Supported on firmware version v1.0.9(Android 14) and later.
+
+1. Select "Setting" > "About tablet". Scroll down to find "Build number"
+
+![WIN_20250819_11_16_54_Pro](https://github.com/user-attachments/assets/c500cf3e-f603-4b0f-ba39-67bf6363bfbf)
+
+2. Click "Build number" continuously. Until "You are now a developer!" notification pop up.
+
+![WIN_20250819_11_17_21_Pro](https://github.com/user-attachments/assets/4bf352ab-cf20-4613-a730-a6968c6862ea)
+
+3. Select "System" > "Developer options".
+
+![WIN_20250819_11_17_54_Pro](https://github.com/user-attachments/assets/35f1365e-2778-4b40-b105-c4122bb2cb7e)
+
+4. You will see "Get rooted". Enable "Get rooted" to get root permission.
+
+![WIN_20250819_11_18_11_Pro](https://github.com/user-attachments/assets/36189426-d550-44b7-9322-5394572bf424)
+
+
+&nbsp;
+
 # 3. Hardware Guide
 
 ## 3.1 How to set a serial port console log
