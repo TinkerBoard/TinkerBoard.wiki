@@ -1201,6 +1201,7 @@ Select an image (size limit: 233k pixels / 700KB), click “Change image“, and
 
 ## 2.9 Kiosk Setting APP
 
+![WIN_20251014_13_48_28_Pro](https://github.com/user-attachments/assets/5e79bd14-c3d6-4625-80d3-a102126e8ea9)
 
 1. Kiosk mode: Used to enable/disable Kiosk mode. After enabling kiosk mode, the following options can be selected. Leave this page and the settings will be activated. Press Back key or Home Key to leave this page.
 
