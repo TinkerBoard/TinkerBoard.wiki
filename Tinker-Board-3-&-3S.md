@@ -1201,7 +1201,7 @@ Select an image (size limit: 233k pixels / 700KB), click “Change image“, and
 
 ## 2.9 Kiosk Setting APP
 
-<img width="4400" height="2475" alt="kiosk" src="https://github.com/user-attachments/assets/14b334cf-0a7d-4b6d-b05f-15766d012d4f" />
+
 
 1. Kiosk mode: Used to enable/disable Kiosk mode. After enabling kiosk mode, the following options can be selected. Leave this page and the settings will be activated. Press Back key or Home Key to leave this page.
 
