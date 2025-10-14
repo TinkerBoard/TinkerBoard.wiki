@@ -1199,6 +1199,30 @@ Select an image (size limit: 233k pixels / 700KB), click “Change image“, and
 ![WIN_20250819_11_18_11_Pro](https://github.com/user-attachments/assets/36189426-d550-44b7-9322-5394572bf424)
 
 
+## 2.9 Kiosk Setting APP
+
+<img width="4400" height="2475" alt="kiosk" src="https://github.com/user-attachments/assets/14b334cf-0a7d-4b6d-b05f-15766d012d4f" />
+
+1. Kiosk mode: Used to enable/disable Kiosk mode. After enabling kiosk mode, the following options can be selected. Leave this page and the settings will be activated. Press Back key or Home Key to leave this page.
+
+   If kiosk mode is enabled, the screen will be locked to a fixed app, or several apps you set.
+
+2. Allowed apps: Used to select apps that can be used and switched in the kiosk mode.
+
+3. Auto launch app: Apps to automatically open after leaving the kiosk setting. Only one can be set.
+
+4. Auto Start: Choose whether to automatically start the auto launch app after restarting the device.
+
+5. Password protection: If you set a password, you need to enter the password to enter the Kiosk Setting app.
+
+6. Show navigation bar in app: Whether the app displays the navigation bar when it is in kiosk mode.
+
+7. Display button: If Item 6 is enabled, you can select the key for the navigation bar to display.
+
+8. Exit gesture: When the app is locked in the foreground, you can exit the app using the exit gesture.
+
+
+
 &nbsp;
 
 # 3. Hardware Guide
