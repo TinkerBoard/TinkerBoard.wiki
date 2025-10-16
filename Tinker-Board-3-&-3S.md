@@ -1034,7 +1034,7 @@ https://developer.android.com/studio/command-line/logcat
 
    ![圖片3](https://github.com/user-attachments/assets/a20afda2-2c06-4194-9ee6-212280149d87)
 
-4. Select the image you want to set, and press “Apply” button.
+4. Select the image(size limit: 233k pixels / 700KB) you want to set, and press “Apply” button.
 
    ![圖片4](https://github.com/user-attachments/assets/1c9da45c-d3d4-4b8f-8708-905579616f9c)
 
