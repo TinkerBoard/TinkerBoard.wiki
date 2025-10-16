@@ -1368,7 +1368,7 @@ Support matrix:
 
     ![Tinker Board 2_ChangeBootLogo_3](https://user-images.githubusercontent.com/89904531/154982505-2f8a8abc-d01c-48ee-8752-c110386917b1.png)
 
-5. Select the image you want to set, and press “Apply” button.
+5. Select the image(size limit: 233k pixels / 700KB) you want to set, and press “Apply” button.
 
     ![Tinker Board 2_ChangeBootLogo_4](https://user-images.githubusercontent.com/89904531/154982511-9e8227f8-8fbf-4e8a-bcc3-d3d2e816b20f.png)
 
