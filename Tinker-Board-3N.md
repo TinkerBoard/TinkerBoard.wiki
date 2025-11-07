@@ -855,6 +855,11 @@ $ sudo apt-get install linux-tinkerboard3n
    repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android12-rockchip
    ````
 
+   * **Android 14**
+   ````
+   repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android14-rockchip
+   ````
+
 **4. Download the Android source tree**
 
    To download the Android source tree to your working directory from the repositories as specified in the default manifest, run:
