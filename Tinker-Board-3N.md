@@ -876,7 +876,7 @@ $ sudo apt-get install linux-tinkerboard3n
    ````
    Once it is done. You are in the shell of this newly started Docker container and you are ready to build Android.
 
-   * **Android 12**
+   * **Android 12, Android 14**
    ````
    source build/envsetup.sh
    lunch Tinker_Board_3N-userdebug
