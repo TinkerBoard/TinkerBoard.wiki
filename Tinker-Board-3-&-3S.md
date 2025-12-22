@@ -137,7 +137,7 @@ a third-party ISO software, such as Etcher.
 
 &nbsp;
 
-### 1.2.2 Booting  from  onboard  eMMC
+### 1.2.2 Booting  from  onboard  eMMC (Flash emmc by emmc UMS mode)
 
 * **Requirement:**   
 • 1 x Micro USB cable with data transfer function   
@@ -146,9 +146,6 @@ a third-party ISO software, such as Etcher.
 • 1 x Keyboard and Mouse set   
 
 * **Setting Up:** 
-
-**Way 1: Flash emmc by emmc UMS mode**
-
 1. Keep the dip1 pin of MASK1 to Right  
    
    ![圖片1](https://github.com/TinkerBoard/TinkerBoard/assets/97945168/fd22a46f-656b-4db1-ad8e-ac6cef93d61f)
@@ -163,7 +160,8 @@ a third-party ISO software, such as Etcher.
 
 6. Connect the power supply, keyboard, mouse, and monitor to your Tinker Board 3 to boot up.
 
-**Way 2: Flash emmc by SD card UMS mode**
+
+### 1.2.3 How to recover a failed flash
 
 1. Insert the micro SD card into a Windows® PC.
 
