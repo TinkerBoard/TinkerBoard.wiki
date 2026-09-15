@@ -1802,3 +1802,5 @@ After saving the edited file, reboot the device to enable new setting.
       **#intf:uart0=off**
 
 &nbsp;
+
+## 3.3 CPU Fan 
