@@ -1815,7 +1815,8 @@ echo 1 > /sys/class/hwmon/hwmon2/fan_power --> turn on fan power
 
 **Note:** CPU fan power supply shall be 5V, with current consumption of approximately 0.2A or less.
 
+<img width="625" height="198" alt="下載1" src="https://github.com/user-attachments/assets/340025fe-b3dc-48c5-9cda-07327302bc42" />
 
-<img width="625" height="210" alt="下載1" src="https://github.com/user-attachments/assets/3902d5b8-ea47-4bde-ad12-30fef5578fca" />
+
 
 
