@@ -1805,10 +1805,16 @@ After saving the edited file, reboot the device to enable new setting.
 
 ## 3.3 CPU Fan On/Off
 
-1. Fan speed control
-echo 0 > /sys/class/hwmon/hwmon2/fan_speed --> low fan speed
-echo 1 > /sys/class/hwmon/hwmon2/fan_speed --> high fan speed
+1. Fan speed control   
+echo 0 > /sys/class/hwmon/hwmon2/fan_speed --> low fan speed   
+echo 1 > /sys/class/hwmon/hwmon2/fan_speed --> high fan speed   
 
-2. Fan Power control
-echo 0 > /sys/class/hwmon/hwmon2/fan_power --> turn off fan power
-echo 1 > /sys/class/hwmon/hwmon2/fan_power --> turn on fan power
+2. Fan Power control   
+echo 0 > /sys/class/hwmon/hwmon2/fan_power --> turn off fan power   
+echo 1 > /sys/class/hwmon/hwmon2/fan_power --> turn on fan power   
+
+**Note:** CPU fan power supply shall be 5V, with current consumption of approximately 0.2A or less.
+
+<img width="625" height="610" alt="下載" src="https://github.com/user-attachments/assets/6c77cec5-4836-4610-8e2f-055c20ea17e8" />
+
+
