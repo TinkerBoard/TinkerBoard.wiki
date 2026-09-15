@@ -1803,4 +1803,12 @@ After saving the edited file, reboot the device to enable new setting.
 
 &nbsp;
 
-## 3.3 CPU Fan 
+## 3.3 CPU Fan On/Off
+
+1. Fan speed control
+echo 0 > /sys/class/hwmon/hwmon2/fan_speed --> low fan speed
+echo 1 > /sys/class/hwmon/hwmon2/fan_speed --> high fan speed
+
+2. Fan Power control
+echo 0 > /sys/class/hwmon/hwmon2/fan_power --> turn off fan power
+echo 1 > /sys/class/hwmon/hwmon2/fan_power --> turn on fan power
