@@ -739,63 +739,127 @@ to   overlay=i2c5_ilitek dsi_LKW070N13000-V2
 # 2. Android Development
 ## 2.1 Android Build Instructions
 
-* **Establish a build environment** 
+### Android 14
 
-Please refer to [Install Docker Engine](https://docs.docker.com/engine/install/) to install Docker engine.
+1. **Establish a build environment** 
 
-* **Download the Android source** 
+   Please refer to [Install Docker Engine](https://docs.docker.com/engine/install/) to install Docker engine.
 
-Please refer to [Installing Repo](https://source.android.com/setup/develop#installing-repo) to install the Repo Launcher and [Downloading the Source](https://source.android.com/setup/build/downloading) to understand how to download the Android source.
+2. **Download the Android source** 
+
+   Please refer to [Installing Repo](https://source.android.com/setup/develop#installing-repo) to install the Repo Launcher and [Downloading the Source](https://source.android.com/setup/build/downloading) to understand how to download the Android source.
  
-* **Initiale a Repo client**
+3. **Initialize a Repo client**
 
-Run repo init to get the latest version of Repo with its most recent bug fixes. You must specify a URL for the manifest, which specifies where the various repositories included in the Android source are placed within your working directory. For different projects, you must also specify the manifest branch or revision with option "-b REVISION".
-```
-repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b REVISION
-```
+   Run repo init to get the latest version of Repo with its most recent bug fixes. You must specify a URL for the manifest, which specifies where the various repositories included in the Android source are placed within your working directory. For different projects, you must also specify the manifest branch or revision with option "-b REVISION".
+   ```
+   repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b REVISION
+   ```
 
-Optionally, you can also specify the initial manifest file with "-m NAME.xml" for the specific release for that project.
+   Optionally, you can also specify the initial manifest file with "-m NAME.xml" for the specific release for that project.
 
-```
-repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b REVISION -m NAME.xml
-```
+   ```
+   repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b REVISION -m NAME.xml
+   ```
 
-* **Android 14:**
+   **Android 14:**
 
-```
-repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android14-rockchip
-```
+   ```
+   repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android14-rockchip
+   ```
 
-* **Download the Android source tree**
-To download the Android source tree to your working directory from the repositories as specified in the default manifest, run:
+4. **Download the Android source tree**
+   To download the Android source tree to your working directory from the repositories as specified in the default manifest, run:
 
-```
-repo sync
-```
+   ```
+   repo sync
+   ```
 
-* **Build Android** 
+5. **Build Android** 
 
-Go to to the directory where you have downloaded the Android source and execute the script as the following. This will take a while to install the necessary packages on the host, build the Docker image, and start the container:
+   Go to the directory where you have downloaded the Android source and execute the script as the following. This will take a while to install the necessary packages on the host, build the Docker image, and start the container:
 
-```
-./docker_builder/docker-builder-run.sh
-```
+   ```
+   ./docker_builder/docker-builder-run.sh
+   ```
 
-Once it is done, you are in the shell of this newly started Docker containerm and you are ready to build Android.
+   Once it is done, you are in the shell of this newly started Docker container and you are ready to build Android.
 
-* **Android 14:**
+   ```
+   source build/envsetup.sh
+   lunch Tinker_Board_3-userdebug
+   ./build.sh -UCKAu
+   ```
 
-```
-source build/envsetup.sh
-lunch Tinker_Board_3-userdebug
-./build.sh -UCKAu
-```
+   The image which is able to be flashed to the board via UMS mode will be stored as the following in the directory where you have downloaded the source:
 
-The image which is able to be flashed to the board via UMS mode will be stored as the following in the directory where you have downloaded the source.
+   ```
+   ./rockdev/Image-Tinker_Board_3/Tinker_Board_3-raw.img
+   ```
 
-&nbsp;
-./rockdev/Image-Tinker_Board_3/Tinker_Board_3-raw.img
+### Android 16
 
+The Android 16 image is built from two source trees: the Android 16 tree provides the system, system_ext and product partitions, and an Android 14 tree provides the vendor-side images (vendor, odm, boot, kernel, dtbo). The two trees are merged automatically at the end of the build. Docker and Repo are installed in the same way as steps 1 and 2 of Android 14 above.
+
+1. **Install Git LFS**
+
+   The Android 16 tree stores Chromium.apk in Git LFS. Without Git LFS you only get a text pointer file and the build fails.
+
+   ```
+   sudo apt install git-lfs
+   git lfs install
+   ```
+
+2. **Download the Android source trees**
+
+   Place the two trees side by side in the **same parent directory**, because the Docker builder mounts that parent directory as `/source`.
+
+   ```
+   mkdir -p ~/tinker && cd ~/tinker
+
+   mkdir android16-rockchip && cd android16-rockchip
+   repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android16-rockchip -m tinker_board_3-android16-1.0.1.xml
+   repo sync -c -j8
+   cd ..
+
+   mkdir android14-rockchip && cd android14-rockchip
+   repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android14-rockchip -m tinker_board_3-android16-1.0.1-vendor.xml
+   repo sync -c -j8
+   cd ..
+   ```
+
+   * The Android 14 tree here is only the vendor part for the Android 16 build (the `-vendor.xml` manifest), not the complete Android 14 release.
+   * `Chromium.apk` in the Android 14 tree is a small placeholder file; the real Chromium comes from the Android 16 tree. See the README of the manifest repository for details.
+   * If Git LFS was installed after `repo sync`, run `git lfs pull` in `android16-rockchip/vendor/rockchip/common/apps`.
+
+3. **Start the Docker build environment**
+
+   Run the script from the Android 16 tree:
+
+   ```
+   cd ~/tinker/android16-rockchip
+   ./docker_builder/docker-builder-run.sh
+   ```
+
+   You are now in a shell inside the container. The two trees are available as `/source/android16-rockchip` and `/source/android14-rockchip`.
+
+4. **Build Android**
+
+   ```
+   cd /source/android16-rockchip
+   rkbuild setup -l Tinker_Board_3-userdebug -d rk3566-tinker_board_3 -p /source/android14-rockchip -j 16
+   source build/envsetup.sh
+   lunch ssi_16_arm64-bp2a-userdebug
+   rkbuild_build all 2>&1 | tee build.log
+   ```
+
+   Adjust the `-j 16` option of `rkbuild setup` according to the number of CPU cores of your build machine.
+
+   The image which is able to be flashed to the board will be stored as the following in the directory where you have downloaded the Android 16 source:
+
+   ```
+   ./rockdev/Image-Tinker_Board_3/update.img
+   ```
 ## 2.2 Flash Image
 
 ### 2.2.1 Booting from external Micro SD card
