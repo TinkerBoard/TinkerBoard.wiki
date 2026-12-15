@@ -761,7 +761,6 @@ repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.gi
 ```
 
 * **Android 14:**
-( For Tinker Borad 3 )
 
 ```
 repo init -u https://github.com/TinkerBoard-Android/rockchip-android-manifest.git -b android14-rockchip
@@ -785,7 +784,6 @@ Go to to the directory where you have downloaded the Android source and execute 
 Once it is done, you are in the shell of this newly started Docker containerm and you are ready to build Android.
 
 * **Android 14:**
-( For Tinker Board 3 )
 
 ```
 source build/envsetup.sh
